@@ -1,5 +1,5 @@
 {
-  "version": 268,
+  "version": 272,
   "touristContent": {
     "baseUrl": "https://dronekoll.com"
   },
@@ -1422,11 +1422,11 @@
         "Prohibido volar en áreas prohibidas, restringidas o peligrosas del AIP (ENR 5.1) y en corredores de helicópteros; verifica los NOTAM antes de cada vuelo.",
         "Mantén siempre el drone en línea de visión directa (VLOS), máximo 457 m del operador",
         "Drones de más de 250 g: registro obligatorio ante la AFAC antes de volar (formulario Apéndice K)",
-        "Drones bajo 250 g: exentos de registro, pero se aplican todas las demás reglas",
+        "Drones de hasta 250 g: exentos de registro y pueden operarse sobre personas (NOM-107, 5.1.1 f); las demás reglas se aplican",
         "Categorías por peso: Micro (≤2 kg), Pequeño (>2–25 kg), Grande (>25 kg)",
         "Drones de uso recreativo de más de 2 kg: solo pueden volar dentro de clubes de aeromodelismo autorizados por la AFAC.",
         "Vuelo nocturno requiere autorización específica de la AFAC",
-        "Uso privado no comercial o comercial: seguro de responsabilidad civil vigente obligatorio; Micro (≤2 kg) requiere además autorización especial para espacio aéreo controlado; Pequeño y Grande requieren autorización de operación de la AFAC."
+        "Uso privado no comercial o comercial: seguro de responsabilidad civil vigente obligatorio; Pequeño y Grande requieren además autorización de operación de la AFAC; en espacio aéreo controlado, todas las categorías necesitan autorización especial (NOM-107, 8.4)."
       ],
       "importantNotes": [
         "PILOTOS EXTRANJEROS: la NOM-107-SCT3-2019 prohíbe operar drones con matrícula extranjera o pilotados por extranjeros, salvo que exista un acuerdo bilateral entre México y el país de origen — actualmente no se conoce ningún acuerdo de este tipo vigente.",
@@ -1436,8 +1436,8 @@
         "Puertos turísticos y zonas costeras a menudo restringidas — verifica con autoridad local",
         "El registro AFAC tiene tiempo de respuesta de hasta 10 días hábiles — planifica con antelación"
       ],
-      "lastVerified": "2026-05-03",
-      "verifiedBy": "AFAC (fuentes oficiales) + NOM-107-SCT3-2019",
+      "lastVerified": "2026-12-03",
+      "verifiedBy": "AFAC (fuentes oficiales) + NOM-107-SCT3-2019 + audit 2026-12-03",
       "regulatoryBase": "NOM-107-SCT3-2019",
       "checklist": [
         {
@@ -2025,20 +2025,20 @@
       "lonMin": -75.7,
       "lonMax": -66.4,
       "dataSourceName": "DGAC + AIP Chile",
-      "dataSourceUrl": "https://www.dgac.gob.cl/operacion-de-drones/",
+      "dataSourceUrl": "https://www.dgac.gob.cl/drones",
       "airspaceMapUrl": "https://aipchile.dgac.gob.cl/",
       "airspaceMapLabel": "Abrir AIP Chile (IFIS) ↗",
       "primaryLinks": [
         {
           "id": "dgac_drones_main",
           "title": "DGAC — Operación de drones (página oficial)",
-          "url": "https://www.dgac.gob.cl/operacion-de-drones/",
+          "url": "https://www.dgac.gob.cl/drones",
           "description": "Portal oficial de la Dirección General de Aeronáutica Civil sobre operación de RPA/drones: requisitos, registro, normativa DAN 91 y DAN 151"
         },
         {
           "id": "dgac_como_operar",
           "title": "¿Cómo operar un dron en Chile? (DGAC)",
-          "url": "https://www.dgac.gob.cl/como-operar-un-dron-en-chile/",
+          "url": "https://www.dgac.gob.cl/drones/vuelo-recreacional-trabajos",
           "description": "Guía oficial paso a paso sobre cómo operar un dron en Chile: categorías recreacional vs profesional, requisitos según peso y zona"
         },
         {
@@ -2050,7 +2050,7 @@
         {
           "id": "dgac_registro_proc",
           "title": "Inscripción de drones (RPA) — nueva plataforma DGAC",
-          "url": "https://www.dgac.gob.cl/nueva-plataforma-web-para-la-inscripcion-de-aeronaves-pilotadas-a-distancia/",
+          "url": "https://www.dgac.gob.cl/sala-de-prensa/noticias/nueva-plataforma-web-para-la-inscripcion-de-aeronaves-pilotadas-a-distancia",
           "description": "Inscripción en línea en el Registro Nacional de RPA según DAN 151. La inscripción no constituye por sí misma una autorización para volar."
         }
       ],
@@ -2058,7 +2058,7 @@
         {
           "id": "dgac_servicios",
           "title": "Servicios en línea DGAC",
-          "url": "https://www.dgac.gob.cl/serviciosenlinea/",
+          "url": "https://www.dgac.gob.cl/tramites",
           "description": "Portal de servicios online de la DGAC: trámites, consultas y gestiones aeronáuticas digitales"
         },
         {
@@ -2070,7 +2070,7 @@
         {
           "id": "dgac_normativa",
           "title": "Normativa aeronáutica (DAN)",
-          "url": "https://www.dgac.gob.cl/normativa/reglamentacion-aeronautica/normas-dan-nueva/",
+          "url": "https://www.dgac.gob.cl/normativa/normas-dan",
           "description": "Acceso a la reglamentación aeronáutica completa: DAN 91, DAN 151 y todas las disposiciones aplicables a drones"
         }
       ],
@@ -2095,8 +2095,8 @@
         "🏔️ ZONAS RESTRINGIDAS: prohibido volar sobre La Moneda (zona SC-P28), instalaciones militares, cárceles e instalaciones estratégicas, y en zonas prohibidas, restringidas o peligrosas del AIP Chile (ENR 5.1) o NOTAM.",
         "💰 VIGENCIAS: la credencial de piloto a distancia dura 36 meses y se revalida con un nuevo examen (mín. 75 %); la autorización de operación DAN 151 vale hasta 6 meses. No cumplir la normativa DGAC puede implicar multas, suspensión de operaciones, decomiso del equipo o responsabilidad penal si se pone en peligro la seguridad aérea."
       ],
-      "lastVerified": "2026-05-04",
-      "verifiedBy": "DGAC + DAN 91/DAN 151 fuentes oficiales",
+      "lastVerified": "2026-12-03",
+      "verifiedBy": "DGAC + DAN 91/DAN 151 fuentes oficiales + audit 2026-12-03",
       "regulatoryBase": "DAN 91 (no pobladas) + DAN 151 (pobladas/comercial)",
       "checklist": [
         {
@@ -5368,20 +5368,20 @@
         {
           "id": "dac_faq",
           "title": "DAC — Questions fréquentes sur les drones",
-          "url": "https://dac.gouvernement.lu/fr/drones.html",
+          "url": "https://dac.gouvernement.lu/fr/drones/drones-faq.html",
           "description": "Questions fréquentes sur la réglementation des drones au Luxembourg"
         }
       ],
       "keyRules": [
         "Dans la catégorie ouverte, la hauteur maximale est de 120 m, mesurée comme la distance jusqu'au point le plus proche de la surface terrestre — pas simplement à la verticale, donc près d'une pente le sol à côté de vous peut aussi compter. À moins de 50 m d'un obstacle artificiel élevé (plus de 105 m), la hauteur maximale peut être portée jusqu'à 15 m au-dessus de la hauteur de l'obstacle, à la demande de l'entité responsable de cet obstacle.",
-        "Formation en ligne A1/A3 obligatoire et gratuite via la plateforme LearningZone d'Eurocontrol (FR/DE/EN/LB, accès 3 mois renouvelable), attestation valable 5 ans. L'âge minimum pour opérer un aéronef sans équipage à bord en catégorie « ouverte » est de 14 ans au Luxembourg (art. 2 du règlement grand-ducal du 22 décembre 2025) ; un mineur plus jeune vole sous la supervision d'une personne de plus de 16 ans disposant des qualifications requises. L'examen OPEN A2 se passe dans les locaux de la DAC et coûte 45 €.",
+        "Formation en ligne A1/A3 gratuite via la plateforme LearningZone d'Eurocontrol (FR/DE/EN/LB, accès 3 mois renouvelable), attestation valable 5 ans ; obligatoire en classes C1 à C4 et sans marquage de 250 g à 25 kg, fortement recommandée en C0 et sous 250 g. L'âge minimum pour opérer un aéronef sans équipage à bord en catégorie « ouverte » est de 14 ans au Luxembourg (art. 2 du règlement grand-ducal du 22 décembre 2025) ; un mineur plus jeune vole sous la supervision d'une personne de plus de 16 ans disposant des qualifications requises. L'examen OPEN A2 se passe dans les locaux de la DAC et coûte 45 €.",
         "Assurance responsabilité civile obligatoire (numéro de police requis lors de l’enregistrement)",
         "La CTR de l’aéroport de Luxembourg-Findel couvre une part importante du pays",
         "Dans la catégorie ouverte, gardez le drone dans votre propre champ de vision direct, à l'œil nu (lunettes/lentilles correctives autorisées ; jumelles ou écran ne comptent pas) — ou faites-vous assister par un observateur, avec une communication claire et efficace entre vous à tout moment, afin de surveiller ensemble l'espace aérien et d'éviter les collisions. Le mode « follow-me » est une exception distincte, autorisée jusqu'à 50 m du télépilote.",
         "Ne survolez pas les rassemblements de personnes. Les règles applicables aux personnes non concernées dépendent de la sous-catégorie, de la marque de classe et des conditions d'exploitation ; consultez le tableau officiel.",
-        "Respectez la CTR de Luxembourg-Findel et les zones géographiques UAS publiées sur Geoportail.lu — pas de tampon forfaitaire de 5 km depuis l'harmonisation EASA",
+        "Respectez les zones géographiques UAS de Geoportail.lu, dont celles de l'aéroport de Luxembourg-Findel — seules ces zones sont légalement applicables, pas de tampon forfaitaire de 5 km",
         "Le vol de nuit est autorisé en catégorie Ouverte au Luxembourg, sous réserve des exigences de base de l'AESA. Certaines zones géographiques — notamment autour de Findel — imposent toutefois des conditions ou une autorisation spécifique de nuit : vérifiez les conditions de chaque zone sur g-o.lu/uas.",
-        "Palais grand-ducal, centres pénitentiaires et zones militaires : autorisation préalable obligatoire — stades et aérodromes locaux (Useldange, Noertrange) : vol interdit."
+        "Palais grand-ducal, centres pénitentiaires et zones militaires : autorisation préalable obligatoire — stades et aérodromes locaux (Useldange, Noertrange) : vol interdit lorsque la zone est activée."
       ],
       "importantNotes": [
         "Assurance obligatoire avec numéro de police requis lors de l’enregistrement",
@@ -5390,8 +5390,8 @@
         "Le RGPD s’applique lors de la capture d’images de personnes identifiables",
         "Attention (DAC) : les Geozones fournies par les fabricants d’UAS ne couvrent pas forcément toutes les zones restreintes du territoire luxembourgeois, et il n’y a PAS de transfert automatique d’informations entre le fabricant de l’UAS et le Géoportail. Seules les zones géographiques UAS indiquées sur g-o.lu/uas sont légalement applicables — la géorestriction de votre télécommande ne suffit pas."
       ],
-      "lastVerified": "2026-08-26",
-      "verifiedBy": "DAC (official sources) + audit 2026-08-26",
+      "lastVerified": "2026-12-03",
+      "verifiedBy": "DAC (official sources) + audit 2026-12-03",
       "regulatoryBase": "EU 2019/947 (EASA Open Category) + national enforcement framework",
       "checklist": [
         {
@@ -5414,7 +5414,7 @@
           "color": "FFD600",
           "items": [
             "Espace aérien vérifié sur la carte Geoportail.lu des drones",
-            "Hors de la CTR de l'aéroport de Luxembourg-Findel",
+            "Conditions des zones UAS de Findel respectées",
             "Pas à proximité du Palais grand-ducal ou des institutions de l'UE",
             "Assurance responsabilité civile valide (numéro de police requis)",
             "Enregistrement d'exploitant DAC et attestation A1/A3 emportés",
@@ -6004,7 +6004,7 @@
           "id": "caasi_register",
           "title": "CAA Slovenia — Registracija operatorja",
           "url": "https://uas.caa.si",
-          "description": "Registracija kot operator UAS: 50 € prek spleta ali 70 € (vključuje spletni tečaj ter izpit A1 in A3; tarifa CAA, Ur. l. RS 38/17, 40/17 in 202/20). Registracija se po navedbah CAA predvidoma obnavlja na 2,5 leta (30 mesecev). Velja v vseh državah EU/EASA."
+          "description": "Registracija kot operator UAS: 50 € prek spleta ali 70 € (vključuje spletni tečaj ter izpit A1 in A3; tarifa CAA, Ur. l. RS 38/17, 40/17, 202/20, 82/24, 80/25 in 1994/26). Registracija se po navedbah CAA predvidoma obnavlja na 2,5 leta (30 mesecev). Velja v vseh državah EU/EASA."
         },
         {
           "id": "caasi_map",
@@ -6043,17 +6043,17 @@
         "Nočni let je dovoljen v skladu z osnovnimi zahtevami EASA za odprto kategorijo, če se uporablja predpisana zelena utripajoča luč, razen če veljavna geografska cona ali nacionalni predpis določa strožje pogoje.",
         "Triglavski narodni park: letenje z zrakoplovi pod 1000 čevlji (304,8 m) nad najvišjo trenutno točko oziroma oviro med letenjem je na območju parka prepovedano (ZTNP-1, 13. člen, 40. točka), kar za odprto kategorijo pomeni popolno prepoved. Soglasje upravljavca parka je mogoče le za geodetsko, filmsko, video in dokumentarno snemanje parka; za rekreativno letenje soglasja ni.",
         "Na letališčih, kjer ni zagotovljena letališka kontrola zračnega prometa (npr. Lesce, Celje, Murska Sobota — pa tudi Portorož, Maribor in Cerklje izven obratovalnega časa kontrole), je letenje z droni prepovedano 2600 m od vzletno-pristajalne steze (Uredba, Ur. l. RS 39/24, 13. člen). Prepoved ne velja, če so postopki za letenje sistemov brezpilotnih zrakoplovov posebej opredeljeni v navodilih obratovalca letališča za uporabo letališča ali če operator pridobi predhodno odobritev obratovalca letališča.",
-        "Območje jedrskih objektov (NEK Krško): letenje dovoljeno le z dovoljenjem Uprave RS za jedrsko varnost in MNZ."
+        "Območje jedrskih objektov (NEK Krško): prepovedana cona; izjema le v posebni kategoriji z dovoljenjem Uprave RS za jedrsko varnost."
       ],
       "importantNotes": [
         "Spletni tečaj usposabljanja in izpit A1/A3 sta vključena v ceno registracije operatorja pri CAA Slovenija — nista ločena brezplačna storitev.",
         "Letenje nad naseljenimi območji zahteva dodatna dovoljenja",
-        "Registracija operatorja stane 50,00 € pri spletni registraciji oziroma 70,00 € sicer, in v ceno sta vključena spletni tečaj usposabljanja ter izpit A1 in A3. Znesek 40,00 € velja za izpit A2 (Tarifa CAA, Uradni list RS, št. 38/17, 40/17 – popr. in 202/20).",
+        "Registracija operatorja stane 50,00 € pri spletni registraciji oziroma 70,00 € sicer, in v ceno sta vključena spletni tečaj usposabljanja ter izpit A1 in A3. Znesek 40,00 € velja za izpit A2 (Tarifa CAA, Uradni list RS, št. 38/17, 40/17 – popr., 202/20, 82/24, 80/25 in 1994/26).",
         "Triglavski narodni park ima omejitve za drone",
         "GDPR velja pri zajemanju prepoznavnih oseb"
       ],
-      "lastVerified": "2026-08-26",
-      "verifiedBy": "CAA Slovenia (official sources) + audit 2026-08-26",
+      "lastVerified": "2026-12-03",
+      "verifiedBy": "CAA Slovenia (official sources) + audit 2026-12-03",
       "regulatoryBase": "EU 2019/947 (EASA Open Category) + Uredba o izvajanju izvedbene uredbe Komisije (EU) o pravilih in postopkih za upravljanje brezpilotnih zrakoplovov (Uradni list RS, št. 39/24)",
       "checklist": [
         {
@@ -6076,7 +6076,7 @@
           "color": "FFD600",
           "items": [
             "Zračni prostor preverjen prek karte ArcGIS CAA Slovenia",
-            "Izven 5 km od katerega koli letališča ali vzletišča",
+            "Preverjene prepovedane cone letališč, heliportov in vzletišč",
             "Pridobljeno dovoljenje za naseljeno območje, če je potrebno",
             "Ne v Triglavskem narodnem parku (za rekreativno letenje soglasja ni)",
             "Registracija CAA Slovenia in potrdilo A1/A3 pri sebi",
@@ -7615,8 +7615,8 @@
         "Alpine Hubschrauberrouten sind häufig — stets den Luftraum beobachten",
         "DSG (Schweizer Datenschutzgesetz) gilt bei der Aufnahme identifizierbarer Personen"
       ],
-      "lastVerified": "2026-08-26",
-      "verifiedBy": "FOCA/BAZL (official sources) + audit 2026-08-26",
+      "lastVerified": "2026-12-02",
+      "verifiedBy": "FOCA/BAZL (official sources) + audit 2026-12-02",
       "regulatoryBase": "EU 2019/947 (EASA Open Category, via bilaterales Luftverkehrsabkommen CH–EU) + Verordnung des UVEK über Luftfahrzeuge besonderer Kategorien (VLK, SR 748.941)",
       "checklist": [
         {
@@ -7922,13 +7922,13 @@
       "keyRules": [
         "V otvorenej kategórii je maximálna výška 120 m, meraná ako vzdialenosť k najbližšiemu bodu zemského povrchu — nie jednoducho priamo dole, takže v blízkosti svahu sa môže počítať aj zem vedľa vás. Do 50 m od vysokej umelej prekážky (nad 105 m) sa maximálna výška môže na požiadanie subjektu zodpovedného za túto prekážku zvýšiť až o 15 m nad výšku prekážky.",
         "Musíte sa zaregistrovať ako prevádzkovateľ dronu, ak váš dron váži 250 g alebo viac (alebo by mohol pri náraze preniesť viac ako 80 J kinetickej energie) — platí to aj pre hračky. Pod 250 g je registrácia stále povinná, ak má dron senzor schopný zachytávať osobné údaje, pokiaľ sa nepovažuje za hračku podľa smernice EÚ o bezpečnosti hračiek. Požiadavky na výcvik/preukaz pilota sú samostatné a závisia od triedy a podkategórie dronu.",
-        "Vek minimálne 16 rokov je potrebný na to, aby ste v otvorenej kategórii lietali samostatne — školenie a skúška A1/A3 (40 otázok, online) sú platné 5 rokov a uznávané v celej EÚ. Mladší môžu lietať len pod priamym dohľadom certifikovaného pilota na diaľku.",
-        "Odstupy podľa podkategórie: A1 — nelietajte nad nezúčastnenými osobami, A2 — najmenej 30 m od nezúčastnených osôb (5 m s aktívnou funkciou režimu nízkej rýchlosti ≤ 3 m/s) a vždy aspoň výška letu (pravidlo 1:1), A3 — najmenej 150 m od obytných, obchodných, priemyselných a rekreačných priestorov.",
+        "Vek minimálne 16 rokov je potrebný na to, aby ste v otvorenej kategórii lietali samostatne — školenie a skúška A1/A3 (40 otázok, online) sú platné 5 rokov a uznávané v celej EÚ. Mladší môžu lietať len pod priamym dohľadom spôsobilého pilota, okrem dronov C0, ktoré sú hračkou, a dronov vlastnej výroby do 250 g.",
+        "Odstupy podľa podkategórie: A1 — nelietajte nad zhromaždeniami ľudí a s dronom C1 sa vyhýbajte preletu nad nezúčastnenými osobami, A2 — najmenej 30 m od nezúčastnených osôb (5 m s aktívnou funkciou režimu nízkej rýchlosti ≤ 3 m/s) a vždy aspoň výška letu (pravidlo 1:1), A3 — najmenej 150 m od obytných, obchodných, priemyselných a rekreačných priestorov.",
         "V otvorenej kategórii musíte držať dron v priamom vizuálnom dohľade voľným okom (okuliare/kontaktné šošovky sú v poriadku; ďalekohľad alebo obrazovka sa nepočíta) — alebo si prizvať na pomoc pozorovateľa, s jasnou a účinnou komunikáciou medzi vami po celý čas, aby ste spolu mohli sledovať vzdušný priestor a predchádzať zrážkam. Režim „follow-me“ je samostatná výnimka, povolená do 50 m od pilota.",
         "Nelietajte nad zhromaždeniami ľudí. Pravidlá pre osoby, ktoré nie sú priamo zapojené, závisia od podkategórie, triedy a prevádzkových podmienok; pozrite si oficiálnu tabuľku.",
         "Pri Letisku M. R. Štefánika v Bratislave platí zákaz vykonávania civilných letov s dronmi v okruhu 3 km od vzťažného bodu letiska (48°10'12''N, 17°12'46''E), od povrchu zeme do výšky 500 m nad úrovňou zeme — zóna RUAS098M podľa rozhodnutia ministra č. 104/2026 s platnosťou od 18. augusta 2026, ktoré zrušilo predchádzajúcu zónu PUAS0103M. Zákaz sa nevzťahuje na lety na záchranu ľudského života, sanitné lety a lety pátrania a záchrany (SAR), ani na lety vykonávané na základe predchádzajúceho súhlasu Ministerstva obrany SR, ktoré sú vybavené systémom diaľkovej identifikácie. V okruhu 5 km (zóna RUAS001-LZIBAD-D) je civilná prevádzka UAS povolená len v osobitnej kategórii.",
         "Od 31. marca 2026 platia nové pravidlá v riadených okrskoch (CTR) Štefánik (Bratislava), Košice, Žilina, Piešťany a Tatry (Poprad) podľa rozhodnutia Dopravného úradu č. 1/2026: lietanie bez povolenia je možné len vo vzdialenosti viac ako 5 km od letiska a do maximálnej výšky 30 m, alebo v rámci atypického vzdušného priestoru (vo vzdialenosti viac ako 5 km od letiska, do výšky budovy a len v jej bezprostrednej blízkosti, najviac do horizontálnej vzdialenosti 30 m od budovy). Prevádzku v CTR v zmysle určených zemepisných oblastí možno vykonať len na základe prevádzkového povolenia v osobitnej kategórii.",
-        "Súčasťou predletovej prípravy je overenie, že systém diaľkovej identifikácie dronu je aktívny a aktualizovaný (NSAT).",
+        "Súčasťou predletovej prípravy je overenie, že systém diaľkovej identifikácie dronu je aktívny a aktualizovaný, ak sa požaduje (NSAT).",
         "Nočné lety sú povolené — dron musí mať aktivované zelené blikajúce svetlo.",
         "Národné parky (Tatry, Slovenský raj, Nízke Tatry): platia obmedzenia.",
         "Vojenské letiská Malacky-Kuchyňa (RUAS077M), Sliač (RUAS080M) a Prešov (RUAS081M), každé s polomerom 5 600 m: let len s predchádzajúcim súhlasom Ministerstva obrany SR a s aktívnym systémom diaľkovej identifikácie (rozhodnutie ministra č. 104/2026).",
@@ -7942,8 +7942,8 @@
         "Poistenie je povinné, ak prevádzkujete UAS v otvorenej kategórii A2/A3, v osobitnej kategórii alebo v osvedčenej kategórii (NSAT FAQ).",
         "GDPR platí pri zachytávaní snímok identifikovateľných osôb"
       ],
-      "lastVerified": "2026-08-26",
-      "verifiedBy": "Dopravný úrad (official sources) + audit 2026-08-26",
+      "lastVerified": "2026-12-03",
+      "verifiedBy": "Dopravný úrad (official sources) + audit 2026-12-03",
       "regulatoryBase": "EU 2019/947 (EASA Open Category) + national enforcement framework",
       "checklist": [
         {
@@ -8268,8 +8268,8 @@
       "keyRules": [
         "In de open categorie is de maximale hoogte 120 m, gemeten als de afstand tot het dichtstbijzijnde punt van het aardoppervlak — niet simpelweg recht naar beneden, dus in de buurt van een helling kan de grond naast je ook meetellen. Binnen 50 m van een hoog kunstmatig obstakel (hoger dan 105 m) kan de maximale hoogte, op verzoek van de partij die verantwoordelijk is voor het obstakel, worden verhoogd tot 15 m boven de hoogte van het obstakel.",
         "Je moet je registreren als UAS-exploitant als je drone 250 g of meer weegt (of bij een botsing meer dan 80 J bewegingsenergie zou kunnen overdragen) — dit geldt ook voor speelgoed. Onder 250 g is registratie nog steeds vereist als de drone een sensor heeft die persoonsgegevens kan vastleggen, tenzij deze als speelgoed geldt volgens de EU-Speelgoedrichtlijn. Vereisten voor pilotenopleiding/-certificaat zijn afzonderlijk geregeld en hangen af van de klasse en subcategorie van de drone.",
-        "In Nederland is de minimumleeftijd voor het A1/A3-bewijs 16 jaar. Ben je jonger, dan moet een waarnemer (met een geldig bewijs) de drone steeds in het zicht houden en met je in contact blijven.",
-        "Rond Schiphol, Rotterdam, Groningen (Eelde), Maastricht en Lelystad veranderen de regels op 26 november 2026. Tot die datum is de open categorie in de hele CTR verboden (rond Schiphol: het grootste deel van Amsterdam). Vanaf 26 november 2026 is de CTR verdeeld in zones: in zones 1, 2A en 2B blijft de open categorie verboden; in zone 3 mag je tot 120 m vliegen zonder contact met de luchtverkeersleiding. Raakt je drone daar buiten je controle, bel dan de politie (0900-8844). Raadpleeg vóór elke vlucht de officiële kaart.",
+        "In Nederland is de minimumleeftijd meestal 16 jaar; voor bepaalde C0- en speelgoeddrones geldt geen minimumleeftijd. Ben je jonger dan 16, dan vlieg je onder begeleiding van iemand ouder dan 16 met een vliegbewijs.",
+        "Rond Schiphol, Rotterdam, Groningen (Eelde), Maastricht en Lelystad is de CTR sinds 26 november 2026 verdeeld in zones (Regeling zonering onbemande luchtvaartuigen art. 3a). In zones 1, 2A en 2B is de open categorie verboden. In zone 3 mag je in de open categorie tot 120 m vliegen zonder contact met de luchtverkeersleiding; houd wel voldoende afstand van ander luchtverkeer. Raakt je drone in zone 3 buiten je controle, neem dan direct contact op met de politie (0900-8844). Zone 4 ligt boven 120 m. Raadpleeg vóór elke vlucht de officiële kaart.",
         "In de open categorie moet je de drone binnen je eigen zichtlijn, met het blote oog houden (bril/contactlenzen zijn prima; verrekijker of scherm telt niet) — of vliegen met hulp van een waarnemer, waarbij jullie te allen tijde duidelijk en effectief met elkaar communiceren, zodat jullie samen het luchtruim in de gaten kunnen houden en botsingen kunnen vermijden. Follow-me-modus is een aparte uitzondering, toegestaan tot 50 m van de piloot.",
         "Vlieg niet over mensenmassa’s. De regels voor niet-betrokken personen zijn afhankelijk van de subcategorie, de klasse-aanduiding en de bedrijfsomstandigheden; raadpleeg de officiële matrix.",
         "Restricties rond luchthavens worden gepubliceerd als zones op de officiële dronekaart. Controleer de kaart vóór het vliegen in de buurt van een luchthaven — er is geen enkele vaste afstand die overal geldt.",
@@ -8279,14 +8279,14 @@
         "Afstand tot wegen, spoorlijnen en het hoogspanningsnet (Regeling onbemande luchtvaartuigen art. 6 en 8, open categorie): niet binnen 50 m (A1/A2) of 150 m (A3) van in gebruik zijnde autosnelwegen, autowegen en wegen waar een maximumsnelheid van 80 km/u geldt; niet binnen 25 m (A1/A2) of 150 m (A3) van spoorlijnen; en niet binnen 150 m van objecten of gebieden die deel uitmaken van het transmissiesysteem voor elektriciteit (het hoogspanningsnet)."
       ],
       "importantNotes": [
-        "Let op: de kaart in deze app toont rond Schiphol, Rotterdam, Groningen (Eelde), Maastricht en Lelystad nog de hele CTR als verboden gebied. De nieuwe zone-indeling die op 26 november 2026 ingaat (zone 3: open categorie toegestaan) staat pas op de kaart zodra het nieuwe zonebestand van het ministerie in deze app is verwerkt. Raadpleeg tot die tijd de officiële kaart.",
+        "Let op: rond Schiphol, Rotterdam, Groningen (Eelde), Maastricht en Lelystad toont de kaart de zone-indeling uit het zonebestand van het ministerie: zones 1, 2A en 2B als verboden gebied; zone 3 (open categorie toegestaan tot 120 m) en zone 4 (boven 120 m) staan niet als verboden gebied op de kaart. Raadpleeg vóór elke vlucht de officiële kaart.",
         "Registratie via RDW kost €23 eenmalig + €13/jaar verlenging (sinds 2025) — geldig in alle EU/EASA-landen.",
         "Overtredingen kunnen leiden tot forse boetes, inbeslagname van de drone en bij herhaling zelfs strafvervolging — de bedragen verschillen per overtreding.",
-        "Militaire luchthavens Leeuwarden, Eindhoven en Volkel (CTR): vluchten in de open categorie zijn hier verboden; vluchten in de specifieke categorie vereisen een privilege op de exploitatievergunning (IenW-zonetekst; Regeling onbemande luchtvaartuigen art. 7, vanaf 26 november 2026 Regeling zonering onbemande luchtvaartuigen art. 3b).",
+        "Militaire CTR's (De Kooy, Deelen, De Peel, Eindhoven, Gilze-Rijen, Leeuwarden, Volkel en Woensdrecht): vluchten in de open categorie zijn hier verboden; vluchten in de specifieke categorie vereisen een privilege op de exploitatievergunning (Regeling zonering onbemande luchtvaartuigen art. 3b; IenW-zonetekst).",
         "AVG/GDPR is van toepassing bij het maken van beelden van herkenbare personen."
       ],
-      "lastVerified": "2026-08-26",
-      "verifiedBy": "ILT (official sources) + audit 2026-08-26",
+      "lastVerified": "2026-12-03",
+      "verifiedBy": "ILT (official sources) + audit 2026-12-03",
       "regulatoryBase": "EU 2019/947 (EASA Open Category) + national enforcement framework",
       "checklist": [
         {
@@ -8416,7 +8416,7 @@
       "airspaceLayerNames": [],
       "airspaceSecondaryFeeds": [
         {
-          "url": "https://pappilappi.com/airspace/nl-ed269.geojson?cb=20260603e",
+          "url": "https://pappilappi.com/airspace/nl-ed269.geojson?cb=20261202a",
           "ttlMinutes": 1440,
           "label": "ienw-ed269",
           "sourceLabel": "IenW (Ministerie I&W)",
@@ -8433,7 +8433,7 @@
           "viewportCullMaxDeg": 2.5
         },
         {
-          "url": "https://pappilappi.com/airspace/nl-lvnl-zones.geojson",
+          "url": "https://pappilappi.com/airspace/nl-lvnl-zones.geojson?cb=20261202a",
           "ttlMinutes": 10080,
           "label": "nl-lvnl-zones",
           "sourceLabel": "LVNL (Luchtverkeersleiding Nederland)",
@@ -8564,7 +8564,7 @@
       "sectionLabelPrimary": "OFICIALŪS ŠALTINIAI",
       "sectionLabelSecondary": "PAPILDOMI IŠTEKLIAI",
       "sectionLabelRules": "PAGRINDINĖS TAISYKLĖS (EASA ATVIRA KATEGORIJA)",
-      "disclaimerText": "Prieš skrydį visada pasitikrink oficialius TKA šaltinius ir UTM Lithuania. Ši programėlė yra įrankis – ne teisinė institucija. Lietuva laikosi EASA taisyklių su nacionaliniais papildymais.",
+      "disclaimerText": "Prieš skrydį visada pasitikrink oficialius TKA šaltinius ir „Lithuania Drone Map“. Ši programėlė yra įrankis – ne teisinė institucija. Lietuva laikosi EASA taisyklių su nacionaliniais papildymais.",
       "compassBearings": [
         "Š",
         "ŠŠR",
@@ -8590,7 +8590,7 @@
       "dataSourceName": "TKA",
       "dataSourceUrl": "https://tka.lt/katalogas/bendra-informacija-2/",
       "airspaceMapUrl": "https://utm.ans.lt",
-      "airspaceMapLabel": "Open UTM Lithuania map ↗",
+      "airspaceMapLabel": "Open Lithuania Drone Map ↗",
       "primaryLinks": [
         {
           "id": "tca_drones",
@@ -8606,7 +8606,7 @@
         },
         {
           "id": "utm_lt",
-          "title": "UTM Lithuania – Oro erdvės žemėlapis",
+          "title": "Lithuania Drone Map – Oro erdvės žemėlapis",
           "url": "https://utm.ans.lt",
           "description": "Oficialus UTM oro erdvės žemėlapis su dronų zonomis ir apribojimais"
         },
@@ -8653,8 +8653,8 @@
         "Vilniaus oro uosto CTR apima didelę miesto dalį",
         "BDAR taikomas, kai filmuojami ar fotografuojami atpažįstami asmenys"
       ],
-      "lastVerified": "2026-05-04",
-      "verifiedBy": "TCA (official sources) + audit 2026-05-04",
+      "lastVerified": "2026-12-03",
+      "verifiedBy": "TCA (official sources) + audit 2026-12-03",
       "regulatoryBase": "EU 2019/947 (EASA Open Category) + national enforcement framework",
       "checklist": [
         {
@@ -8676,8 +8676,8 @@
           "icon": "location_on",
           "color": "FFD600",
           "items": [
-            "Oro erdvė patikrinta UTM Lithuania žemėlapyje",
-            "Oro uostų ir aerodromų UAS geografinės zonos patikrintos UTM Lithuania žemėlapyje (zonų dydis skiriasi)",
+            "Oro erdvė patikrinta žemėlapyje „Lithuania Drone Map“",
+            "Oro uostų ir aerodromų UAS geografinės zonos patikrintos žemėlapyje „Lithuania Drone Map“ (zonų dydis skiriasi)",
             "Ne pasienio zonoje su Rusija ar Baltarusija",
             "Ne Kuršių nerijos nacionaliniame parke be leidimo",
             "TKA naudotojo registracija ir A1/A3 pažymėjimas su savimi",
@@ -10223,7 +10223,7 @@
         {
           "id": "iaa_geo_zones",
           "title": "IAA — Geographical zones map",
-          "url": "https://www.iaa.ie/general-aviation/drones/faqs/geographical-zones",
+          "url": "https://www.iaa.ie/general-aviation/drones/uas-geographic-zones",
           "description": "Official IAA UAS geographical zones, published as an ED-269/ED-318 data file — reference only, not for navigation. Check before every flight."
         },
         {
@@ -10256,24 +10256,24 @@
       "keyRules": [
         "In the open category, the maximum height is 120 m measured as the distance to the closest point of the earth's surface — not simply straight down, so near a slope the ground beside you can count too. Within 50 m of a tall artificial obstacle (over 105 m), the maximum height may be increased up to 15 m above the obstacle's height at the request of the entity responsible for it.",
         "You must register as a drone operator if your drone weighs 250 g or more (or could transfer more than 80 J of impact energy) — this applies even to toys. Below 250 g, registration is still required if the drone has a sensor able to capture personal data, unless it qualifies as a toy under the EU Toy Safety Directive. Pilot training/certificate requirements are separate and depend on the drone's class and subcategory.",
-        "In Ireland, you must be at least 16 to register as a drone operator; a parent or guardian may register on behalf of someone younger, who may then fly only under that adult's direct supervision. The A1/A3 online training and exam are required to fly independently in the open category.",
+        "In Ireland, you must be at least 16 to register as a drone operator; a parent or guardian may register on behalf of someone younger, and must then train and supervise them at all times. The A1/A3 online training and exam are required to fly a drone of 250 g or more in the open category.",
         "A2 certificate for close-to-people operations (exam + practical test via approved training provider)",
         "Irish EASA registration is valid across all EU member states",
         "In the open category, keep the drone within your own unaided visual line of sight (glasses/contacts are fine; binoculars or a screen don't count) — or fly with an observer's help, keeping clear and effective communication between you at all times, so together you can watch the airspace and avoid collisions. Follow-me mode is a separate exception, allowed up to 50 m from the pilot.",
-        "There is no single blanket distance from people in Ireland. What applies depends on your drone's class marking and subcategory: in A1 you may fly close to people but must avoid overflying uninvolved persons; in A2 you must keep at least 30 m horizontally from uninvolved persons (5 m in low-speed mode with a C2 drone); in A3 you must be at least 150 m from residential, commercial, industrial and recreational areas with no uninvolved persons in the operating area. Never fly over assemblies of people.",
-        "There is no single EU-wide distance you must keep from airports. Restrictions near airports are published as geographic zones (Article 15) whose shape and size vary from airport to airport. Before flying anywhere near an airport, airfield or heliport, check the official drone-zone map; flying inside a control zone (CTR) normally requires prior authorisation from air traffic control.",
-        "Phoenix Park (Dublin): drone flight requires prior permission from the Department of Justice (coflights@justice.ie) — it cannot be granted in the air",
+        "There is no single blanket distance from people in Ireland. What applies depends on your drone's class marking and subcategory: in A1 you may fly close to people — a C0 or sub-250 g drone may even overfly uninvolved persons, while a C1 drone must avoid it; in A2 you must keep at least 30 m horizontally from uninvolved persons (5 m in low-speed mode with a C2 drone); in A3 you must be at least 150 m from residential, commercial, industrial and recreational areas with no uninvolved persons in the operating area. Never fly over assemblies of people.",
+        "There is no single EU-wide distance you must keep from airports. Restrictions near airports are published as geographic zones (Article 15) whose shape and size vary from airport to airport. Before flying anywhere near an airport, airfield or heliport, check the official drone-zone map; in Irish control zones (CTR), green and amber zones cap your height (90 m; 15–30 m) and red zones are closed to the open category.",
+        "Phoenix Park (Dublin): the OPW does not permit drones in the park, and its airspace is a UAS zone — request access in advance from the Department of Justice (coflights@justice.ie)",
         "Ireland's national parks are State land where, on top of the EASA/IAA aviation rules that apply everywhere, the park's own visitor rules apply: flying is not permitted without a permit from the park, and Killarney does not allow recreational drone flying at all."
       ],
       "importantNotes": [
-        "Gardaí can issue on-the-spot fines of €500+ for violations (from August 2025)",
+        "Gardaí can order you not to fly and detain the drone; breaches are prosecuted in court",
         "Northern Ireland is part of the UK — completely different rules (UK CAA, not IAA/EASA)",
         "Restriction zones around airports vary in size; the zone around Dublin Airport covers significant portions of the city. Check the official Irish drone map before flying near an airport.",
         "Flying without authorization in red zones is a criminal offence",
         "GDPR applies when capturing images of identifiable individuals — you are a data controller"
       ],
-      "lastVerified": "2026-08-26",
-      "verifiedBy": "IAA (official sources) + audit 2026-08-26",
+      "lastVerified": "2026-12-03",
+      "verifiedBy": "IAA (official sources) + audit 2026-12-03",
       "regulatoryBase": "EU 2019/947 (EASA Open Category) + Irish national enforcement framework",
       "checklist": [
         {
@@ -10296,7 +10296,7 @@
           "color": "FFD600",
           "items": [
             "Airspace checked via IAA Geographical Zones map or SafeDrone",
-            "Not in a red zone (prohibited without IAA authorization)",
+            "Not in a red zone (no open category; access via the zone authority)",
             "Permission obtained for any zone that requires it (Phoenix Park: Department of Justice)",
             "National park visitor rules checked — a permit from the park is required for drones (Killarney: no recreational flying)",
             "EASA operator registration and A1/A3 certificate carried",
@@ -10544,7 +10544,7 @@
           "id": "anac_register",
           "title": "ANAC — Registar como operador",
           "url": "https://www.anac.pt/vPT/Generico/drones/registo_uas/Paginas/OperadoresdeUAS.aspx",
-          "description": "Registo gratuito como operador de UAS (válido 3 anos, reconhecido em todos os países da UE/EASA). O registo faz-se em uas.anac.pt e exige NIF português e Chave Móvel Digital ativa."
+          "description": "Registo como operador de UAS (válido 3 anos, reconhecido em todos os países da UE/EASA). O registo faz-se em uas.anac.pt e exige NIF português e Chave Móvel Digital ativa."
         },
         {
           "id": "nav_portugal",
@@ -10582,7 +10582,7 @@
       "keyRules": [
         "Na categoria aberta, a altura máxima é de 120 m, medida como a distância ao ponto mais próximo da superfície terrestre — não simplesmente na vertical para baixo, pelo que perto de uma encosta o terreno ao seu lado também pode contar. A menos de 50 m de um obstáculo artificial alto (acima de 105 m), a altura máxima pode ser aumentada até 15 m acima da altura do obstáculo, a pedido da entidade responsável pelo obstáculo.",
         "Deve registar-se como operador de drone se o seu drone pesar 250 g ou mais (ou puder transferir mais de 80 J de energia de impacto) — isto aplica-se mesmo a brinquedos. Abaixo de 250 g, o registo continua a ser exigido se o drone tiver um sensor capaz de captar dados pessoais, a menos que seja considerado um brinquedo nos termos da Diretiva Europeia de Segurança de Brinquedos. Os requisitos de formação/certificado de piloto são separados e dependem da classe e subcategoria do drone.",
-        "Em Portugal, a idade mínima para pilotar de forma independente na categoria aberta é de 16 anos. A formação e o exame A1/A3 são gratuitos, realizados online, e válidos por 5 anos.",
+        "Em Portugal, a idade mínima para pilotar de forma independente na categoria aberta é de 16 anos. A formação e o exame A1/A3 são realizados online e válidos por 5 anos.",
         "Seguro de responsabilidade civil obrigatório para drones com MTOM superior a 900 g (Decreto-Lei n.º 58/2018); as coberturas, condições e capitais mínimos constam da Portaria n.º 2/2021.",
         "Proibido sobrevoar órgãos de soberania, embaixadas e consulados, instalações militares, instalações das forças e serviços de segurança e estabelecimentos prisionais, salvo autorização da entidade responsável (Regulamento n.º 1093/2016 da ANAC, mantido em vigor pelo Decreto-Lei n.º 87/2021). O Parque Natural de Sintra-Cascais exige autorização do ICNF.",
         "Na categoria aberta, deve manter o drone dentro do seu próprio contacto visual direto, a olho nu (óculos/lentes de contacto são aceitáveis; binóculos ou ecrã não contam) — ou voar com a ajuda de um observador, mantendo uma comunicação clara e eficaz entre vocês em todos os momentos, para que possam juntos vigiar o espaço aéreo e evitar colisões. O modo «follow-me» é uma exceção separada, permitida até 50 m do piloto.",
@@ -10594,14 +10594,14 @@
       ],
       "importantNotes": [
         "Portugal tem um sistema duplo: a ANAC regula o voo, a AAN autoriza a captação de imagens aéreas.",
-        "O registo é gratuito e válido em todos os países da UE/EASA",
+        "O registo é válido em todos os países da UE/EASA",
         "Seguro obrigatório para drones com mais de 900 g",
         "É proibido sobrevoar instalações militares, prisões e embaixadas; o voo em áreas sob jurisdição militar carece de autorização da AAN.",
         "Época de fogos florestais: podem aplicar-se restrições adicionais ao uso de drones",
         "O RGPD aplica-se à captação de imagens de pessoas identificáveis"
       ],
-      "lastVerified": "2026-08-26",
-      "verifiedBy": "ANAC (official sources) + audit 2026-08-26",
+      "lastVerified": "2026-12-03",
+      "verifiedBy": "ANAC (official sources) + audit 2026-12-03",
       "regulatoryBase": "EU 2019/947 (EASA Open Category) + national enforcement framework",
       "checklist": [
         {
@@ -10625,7 +10625,7 @@
           "items": [
             "Espaço aéreo verificado através das fontes da ANAC e NAV Portugal",
             "Fora da zona militar de Sintra ou de outras áreas restritas",
-            "A mais de 5 km de qualquer aeroporto ou aeródromo",
+            "Fora das zonas de aeroportos e heliportos (ver dnt.anac.pt)",
             "Seguro válido se o drone tiver mais de 900 g",
             "Registo de operador da ANAC e certificado A1/A3 no local",
             "Visibilidade e condições de luz suficientes (ao operar à noite, o drone tem ativada uma luz intermitente verde)",
@@ -11231,7 +11231,7 @@
         {
           "id": "isavia",
           "title": "Isavia — Flugleiðsögn",
-          "url": "https://www.isavia.is",
+          "url": "https://www.avians.is/",
           "description": "Íslensk flugleiðsöguþjónusta og upplýsingar um loftrými"
         },
         {
@@ -11249,7 +11249,7 @@
         "Í opna flokknum er hámarkshæð 120 m mæld sem fjarlægð að næsta punkti jarðyfirborðsins — ekki einfaldlega beint niður, svo nálægt halla getur jörðin við hliðina á þér líka talist með. Innan 50 m frá hárri manngerðri hindrun (yfir 105 m) má, að beiðni þess aðila sem ber ábyrgð á hindruninni, hækka hámarkshæðina í allt að 15 m yfir hæð hindrunarinnar.",
         "Þú verður að skrá þig sem stjórnanda dróna ef dróninn þinn vegur 250 g eða meira (eða gæti flutt meira en 80 J hreyfiorku við árekstur) — þetta á einnig við um leikföng. Undir 250 g er skráning samt sem áður nauðsynleg ef dróninn er með skynjara sem getur safnað persónuupplýsingum, nema hann teljist leikfang samkvæmt leikfangaöryggistilskipun ESB. Kröfur um flugmannsþjálfun/skírteini eru aðskildar og fara eftir flokki og undirflokki drónans.",
         "Á Íslandi er lágmarksaldur 16 ár — undantekningar gilda fyrir C0-flokkaðan dróna í undirflokki A1, undir 250 g heimasmíðaðan dróna, eða flug undir eftirliti vottaðs fjarstýringarmanns.",
-        "Í eldgosum geta Almannavarnir/Samgöngustofa sett tímabundnar takmarkanir á drónaflug — hæðartakmörk geta hækkað upp í 1.500 fet, og heilu svæði (t.d. Reykjanesskaginn í gosinu í júlí 2025) geta verið alfarið lokuð meðan á virkni stendur. Athugaðu ávallt núverandi eldvirkni fyrir flug.",
+        "Í eldgosum getur Samgöngustofa, að beiðni Almannavarna, bannað drónaflug yfir og umhverfis eldgosasvæðið — t.d. 31. júlí 2025 á Reykjanesskaga innan tveggja sjómílna radíuss, frá yfirborði upp í 1.500 fet yfir sjávarmáli. Stærð, hæð og gildistími bannsvæða eru breytileg. Athugaðu ávallt núverandi eldvirkni og NOTAM fyrir flug.",
         "Frá 17. maí 2026 gefur Náttúruverndarstofnun (ekki flugmálayfirvöld) einungis út leyfi fyrir drónaflug í atvinnuskyni á 27 friðlýstum svæðum. Takmarkanirnar eru þrískiptar: 15 svæði allt árið (m.a. Gullfoss, Geysir, Goðafoss, Skógafoss, Dyrhólaey, Látrabjarg og verndarsvæði Mývatns og Laxár), 11 svæði frá 1. maí til 15. september (m.a. Snæfellsjökulsþjóðgarður, Dimmuborgir, Hornstrandir og Dynjandi) og Friðlandið að Fjallabaki frá 15. júní til 15. september. Leyfi fyrir rannsóknir, vöktun, kvikmyndatöku, atvinnuljósmyndun og leyfisskylda viðburði eru enn veitt. Þingvellir og Vatnajökulsþjóðgarður eru ekki á þessum lista og hafa sínar eigin reglur.",
         "Óheimilt er að fljúga nær en 150 m frá viðkvæmum mannvirkjum: orkuverum, spennuvirkjum, Alþingi, forsetasetrinu, ráðuneytum, sendiráðum, lögreglustöðvum, fangelsum og sjúkrahúsum, nema með heimild eigenda eða umráðenda.",
         "Í opna flokknum verður þú að halda drónanum innan þíns eigin, óstudda sjónsviðs (gleraugu/linsur eru í lagi; sjónauki eða skjár telur ekki með) — eða fljúga með aðstoð eftirlitsmanns, með skýrum og skilvirkum samskiptum ykkar á milli allan tímann, svo þið getið saman fylgst með loftrýminu og forðast árekstra. Follow-me-stilling er sérstök undanþága, leyfð allt að 50 m frá flugmanninum.",
@@ -11265,8 +11265,8 @@
         "Fuglavarpstími (maí–ágúst): viðbótartakmarkanir á mörgum svæðum",
         "Ísland er í EES en ekki ESB — EASA-reglur gilda í gegnum EES-samninginn"
       ],
-      "lastVerified": "2026-08-26",
-      "verifiedBy": "ICETRA (official sources) + audit 2026-08-26",
+      "lastVerified": "2026-12-03",
+      "verifiedBy": "ICETRA (official sources) + audit 2026-12-03",
       "regulatoryBase": "EU 2019/947 (EASA Open Category) + national enforcement framework",
       "checklist": [
         {
@@ -11289,7 +11289,7 @@
           "color": "FFD600",
           "items": [
             "Loftrými skoðað á drónakortinu",
-            "Ekki innan 5 km frá neinum flugvelli",
+            "Utan bannsvæða flugvalla (sjá drónakortið)",
             "Staða eldvirkra svæða skoðuð (engin virk eldgos)",
             "Leyfi fyrir þjóðgarði fengið ef á við",
             "Takmarkanir á varpsvæðum fugla skoðaðar (maí–ágúst)",
@@ -11945,8 +11945,8 @@
         "Alpine Gebiete: auf Flugrouten von Rettungshubschraubern achten",
         "DSGVO gilt bei der Aufnahme identifizierbarer Personen"
       ],
-      "lastVerified": "2026-08-26",
-      "verifiedBy": "Austro Control (official sources) + audit 2026-08-26",
+      "lastVerified": "2026-12-02",
+      "verifiedBy": "Austro Control (official sources) + audit 2026-12-02",
       "regulatoryBase": "EU 2019/947 (EASA Open Category) + national enforcement framework",
       "checklist": [
         {
@@ -12330,7 +12330,7 @@
       "keyRules": [
         "I den åbne kategori er maksimumshøjden 120 m målt som afstanden til nærmeste punkt på jordoverfladen — ikke bare lige nedad, så tæt på en skråning kan jorden ved siden af dig også tælle med. Inden for 50 m fra en høj kunstig forhindring (over 105 m) kan maksimumshøjden efter anmodning fra den ansvarlige for forhindringen forøges til op til 15 m over forhindringens højde.",
         "Du skal registrere dig som droneoperatør, hvis din drone vejer 250 g eller mere (eller kan overføre mere end 80 J bevægelsesenergi ved en kollision) — dette gælder selv for legetøj. Under 250 g kræves registrering stadig, hvis dronen har en sensor, der kan indsamle personoplysninger, medmindre den betragtes som legetøj i henhold til EU's legetøjsdirektiv. Krav til pilotuddannelse/-certifikat er separate og afhænger af dronens klasse og underkategori.",
-        "I Danmark skal du være fyldt 15 år for at flyve med en drone over 250 g. Er du fyldt 12 år, må du flyve med en drone under 250 g. Er du yngre, må du kun flyve under opsyn af en person på mindst 15 år, som opfylder kravene til dronecertifikat.",
+        "I Danmark skal du være fyldt 15 år for at flyve med en drone over 250 g. Er du fyldt 12 år, må du flyve med en drone under 250 g. Er du yngre, må du kun flyve under direkte opsyn af en fjernpilot på mindst 16 år, som opfylder kravene til dronecertifikat.",
         "Obligatorisk ansvarsforsikring (lov om luftfart og EU-forordning 785/2004) med en forsikringssum på mindst 0,75 mio. SDR — samme beløb uanset dronens vægt. Mikrodroner er kun undtaget fra minimumsbeløbet, ikke fra forsikringspligten, og kun når alle tre betingelser er opfyldt: startvægt under 250 g, en maksimal hastighed, der ikke kan overstige 19 m/s, og udelukkende personlig eller hobbyrelateret brug. Helt fritaget er legetøjsdroner med C0-mærke, legetøjsdroner under 250 g og under 19 m/s bragt i omsætning før 1. januar 2024, samt selvforsikrede offentlige myndigheder (§ 4 i dronebekendtgørelsen, BEK 1649/2023 som ændret ved BEK 527/2025).",
         "Københavns Lufthavns CTR dækker det meste af centrale København — tjek Droneregler.dk før flyvning i området.",
         "I den åbne kategori skal du holde dronen inden for din egen synsvidde, med det blotte øje (briller/kontaktlinser er fint; kikkert eller skærm tæller ikke) — eller flyve med hjælp fra en observatør, med tydelig og effektiv kommunikation mellem jer hele tiden, så I sammen kan holde øje med luftrummet og undgå kollisioner. Follow-me-tilstand er en separat undtagelse, tilladt op til 50 m fra piloten.",
@@ -12345,7 +12345,7 @@
         "Grønland og Færøerne: særskilt regulering gælder.",
         "Bøder og strafferetlig forfølgelse er mulige ved overtrædelser.",
         "GDPR gælder, når der optages billeder af genkendelige personer.",
-        "Kommende krav: Trafikstyrelsen har sendt en ændring af dronebekendtgørelsen i høring, som stiller krav om Remote-ID eller anden fjernidentifikation for alle droner over 250 g — og for droner under 250 g med sensor i visse dronezoner. Forventet ikrafttræden 1. januar 2027."
+        "Nye krav fra 1. januar 2027: Den nye dronebekendtgørelse (BEK nr. 1025 af 20. november 2026) kræver, at droner med en eller flere sensorer og en startvægt på mindst 250 g flyver med direkte fjernidentifikation (Remote-ID) aktiveret overalt i Danmark. Droner under 250 g med sensor må ikke flyve i flyvesikringskritiske og sikringskritiske dronezoner, medmindre de har direkte fjernidentifikation aktiveret og der er givet tilladelse til at flyve i zonen."
       ],
       "lastVerified": "2026-08-26",
       "verifiedBy": "Trafikstyrelsen (official sources) + audit 2026-08-26",
@@ -12942,7 +12942,7 @@
       "lonMax": 30.0,
       "dataSourceName": "AACR",
       "dataSourceUrl": "https://www.caa.ro/ro/pages/drone",
-      "airspaceMapUrl": "https://www.romatsa.ro",
+      "airspaceMapUrl": "https://flightplan.romatsa.ro/init/drones",
       "airspaceMapLabel": "Open ROMATSA airspace info ↗",
       "primaryLinks": [
         {
@@ -12955,7 +12955,7 @@
           "id": "aacr_register",
           "title": "AACR — Înregistrare ca operator",
           "url": "https://www.caa.ro/ro/pages/drone",
-          "description": "Înregistrare online ca operator UAS pe platforma AACR (taxă 20 €, cont necesar)"
+          "description": "Înregistrare online ca operator UAS pe platforma AACR (taxă 23 €, cont necesar)"
         },
         {
           "id": "romatsa",
@@ -12986,26 +12986,26 @@
       ],
       "keyRules": [
         "În categoria deschisă, înălțimea maximă este de 120 m, măsurată ca distanța până la cel mai apropiat punct al suprafeței terestre — nu pur și simplu vertical în jos, astfel încât în apropierea unei pante terenul de lângă tine poate conta și el. În limita a 50 m de un obstacol artificial înalt (peste 105 m), la cererea entității responsabile de obstacol, înălțimea maximă poate fi mărită cu până la 15 m peste înălțimea obstacolului.",
-        "Înregistrarea ca operator UAS este obligatorie pentru drone de 250 g sau mai grele (sau sub 250 g cu senzor de date personale). Înregistrarea se face online pe platforma AACR (uas.caa.ro), iar taxa este de 20 € (Ordinul MTI nr. 1280/2021). Numărul unic de operator (ROU-…) trebuie afișat pe toate dronele tale.",
-        "În România, vârsta minimă pentru un pilot la distanță este de 16 ani, sau 12 ani sub supravegherea directă a unui pilot autorizat de cel puțin 16 ani; nu există vârstă minimă pentru o dronă sub 250 g în subcategoria A1.",
+        "Înregistrarea ca operator UAS este obligatorie pentru drone de 250 g sau mai grele (sau sub 250 g cu senzor de date personale). Înregistrarea se face online pe platforma AACR (uas.caa.ro), iar taxa este de 23 € (Ordinul MTI nr. 1305/2012, cu modificările ulterioare). Numărul unic de operator (ROU-…) trebuie afișat pe toate dronele tale.",
+        "În România, vârsta minimă pentru un pilot la distanță este de 16 ani; un pilot mai tânăr poate zbura doar sub supravegherea directă a unui pilot autorizat. Nu există vârstă minimă pentru o dronă C0 care este jucărie (A1) sau construită în regie proprie sub 250 g.",
         "Nicio lege românească nu interzice, în general, zborul cu drona în localități: Codul aerian (Legea 21/2020, art. 15 alin. (2) lit. d)) exceptează dronele care respectă regulile europene, iar în categoria deschisă se aplică regulile EASA. Rămâne însă interzis zborul deasupra obiectivelor structurilor din sistemul național de apărare, ordine publică și securitate națională fără acordul scris al conducătorilor acestora (art. 15 alin. (3)). Deasupra majorității centrelor urbane există însă zone restricționate ROMATSA de la sol (GND–120 m AGL), fiecare cu calea de acces indicată în datele zonei — de regulă aviz MApN (aerofoto@mapn.ro) sau contact ATC. Verifică zona pe hartă înainte de decolare.",
-        "Zonă de excludere de 30 km la granița cu UCRAINA (Dobrogea de Nord, Sulina–Galați) — zbor interzis prin ordin comun al ministrului apărării naționale și al ministrului transporturilor (Codul aerian, art. 15 alin. (4))",
+        "Granița cu UCRAINA: AACR a instituit o zonă temporar restricționată de 10 km, unde zborul cere notificarea ATC și a MApN; în Dobrogea de Nord și la Galați, NOTAM-uri active închid pentru drone zone mai largi.",
         "În categoria deschisă, trebuie să menții drona în raza ta directă de vedere, cu ochiul liber (ochelarii/lentilele de contact sunt permise; binoclul sau ecranul nu contează) — sau să zbori cu ajutorul unui observator, menținând o comunicare clară și eficientă între voi tot timpul, astfel încât împreună să puteți supraveghea spațiul aerian și să evitați coliziunile. Modul «follow-me» este o excepție separată, permisă până la 50 m de pilot.",
         "Nu zburați deasupra adunărilor de persoane. Regulile aplicabile persoanelor neimplicate depind de subcategorie, de marca de clasă și de condițiile de operare; consultați matricea oficială.",
-        "Zborul în apropierea aeroporturilor este interzis — zonele de protecție (de exemplu în jurul Aeroportului Henri Coandă din București) se întind pe mai mulți kilometri. Verifică harta oficială a zonelor pentru drone înainte de a zbura lângă un aeroport.",
+        "Lângă aeroporturi există zone restricționate ROMATSA (de exemplu în jurul Aeroportului Henri Coandă din București) de mai mulți kilometri — zborul este permis doar în condițiile zonei (de regulă cu contactarea ROMATSA sau a turnului). Verifică harta oficială a zonelor pentru drone înainte de zbor.",
         "Zborul pe timp de noapte este permis în conformitate cu cerințele de bază ale EASA pentru categoria deschisă, cu condiția utilizării luminii verzi intermitente obligatorii, cu excepția cazului în care o reglementare națională sau specifică unei zone geografice în vigoare impune o condiție mai strictă.",
         "Delta Dunării: survolul rezervației cu drona se face pe baza unui permis eliberat de Administrația Rezervației Biosferei Delta Dunării — pe permise.ddbra.ro, la «Permise fotografiere-filmare», există «Permis survol dronă de mici dimensiuni (sub 500 g)» (50 RON); pentru drone mai grele întreabă ARBDD. Este un permis de acces/fotografiere al administrației, nu o restricție de spațiu aerian. În parcurile naționale se aplică regulile administrației parcului."
       ],
       "importantNotes": [
         "Înregistrarea se face 100% online pe portalul AACR (uas.caa.ro) — nu este necesară deplasarea la București",
-        "Taxa de înregistrare ca operator UAS este de 20 € conform Ordinului MTI nr. 1280/2021; AACR nu publică tariful pe pagina principală — plata se face în platforma online uas.caa.ro.",
+        "Taxa de înregistrare ca operator UAS este de 23 € conform Ordinului MTI nr. 1305/2012, cu modificările ulterioare; AACR nu publică tariful pe pagina principală — plata se face în platforma online uas.caa.ro.",
         "Zborul recreativ în oraș nu este interzis prin lege, dar în practică majoritatea centrelor urbane se află într-o zonă restricționată ROMATSA care începe de la sol (GND–120 m AGL) — planifică cererea de autorizare (de regulă aviz MApN, aerofoto@mapn.ro) din timp.",
-        "Zona de excludere de 30 km vizează granița cu Ucraina (Dobrogea de Nord), prin ordin comun MApN–MTI din septembrie 2023",
+        "Zona temporar restricționată de 10 km de la granița cu Ucraina (AACR, septembrie 2023) cere notificare; NOTAM-uri pot închide zone mai largi",
         "GDPR se aplică la capturarea de imagini cu persoane identificabile",
         "Certificatele de înregistrare și A1/A3 emise de un alt stat membru UE/SEE sunt valabile în România, fără a fi necesară o nouă înregistrare — conform principiului de recunoaștere reciprocă din Regulamentul UE 2019/947."
       ],
-      "lastVerified": "2026-08-26",
-      "verifiedBy": "AACR (official sources) + audit 2026-08-26",
+      "lastVerified": "2026-12-03",
+      "verifiedBy": "AACR (official sources) + audit 2026-12-03",
       "regulatoryBase": "EU 2019/947 (EASA Open Category) + national enforcement framework",
       "checklist": [
         {
@@ -13029,7 +13029,7 @@
           "items": [
             "Spațiul aerian verificat prin sursele ROMATSA și AACR",
             "Zonele restricționate din oraș verificate și autorizarea obținută acolo unde este necesar (aviz MApN / contact ATC)",
-            "Restricțiile de la granița cu Ucraina verificate (zona de excludere prin ordin comun MApN–MTI și NOTAM-urile active)",
+            "Restricțiile de la granița cu Ucraina verificate (zona temporar restricționată de 10 km, notificarea și NOTAM-urile active)",
             "Zonele de protecție ale aeroporturilor și aerodromurilor verificate pe harta oficială a zonelor pentru drone",
             "Înregistrarea operatorului AACR și certificatul A1/A3 asupra dvs.",
             "Vizibilitate și condiții de lumină suficiente (la zborul de noapte drona are lumina verde intermitentă activată; o zonă geografică poate impune o condiție mai strictă)",
@@ -13680,7 +13680,7 @@
         "Innerhalb von 100 m (seitlich und darüber) von Bundesfernstraßen, Bundeswasserstraßen und Bahnanlagen ist der Betrieb nur zulässig, wenn EINE der Voraussetzungen des § 21h Abs. 3 Nr. 5 LuftVO erfüllt ist: a) Überflug von Straße oder Bahnanlage in der „speziellen“ Kategorie mit einer Risikobewertung, die die besonderen Gefahren des Überflugs berücksichtigt; b) ausdrückliche Zustimmung der zuständigen Stelle oder des Betreibers der Einrichtung; c) die Flughöhe über Grund ist stets kleiner als der seitliche Abstand zur Infrastruktur und dieser Abstand stets größer als 10 m; oder d) bei Bundeswasserstraßen: Querung auf dem kürzesten Weg in mindestens 100 m Höhe, ohne Schiffe oder Schifffahrtsanlagen zu überfliegen. Für Industrieanlagen, Justizvollzugsanstalten, militärische Anlagen und Energieanlagen gilt der 100-m-Abstand ohne ausdrückliche Zustimmung der zuständigen Stelle oder des Betreibers (Nr. 3). Für Bahnanlagen hat die DB InfraGO AG die Anforderungen für einen eisenbahnverträglichen UAS-Betrieb in NfL 1-2026-3788 veröffentlicht.",
         "Naturschutzgebiete, Nationalparks und Natura-2000-Gebiete: der Überflug ist verboten (§ 21h Abs. 3 Nr. 6 LuftVO), außer die zuständige Naturschutzbehörde stimmt ausdrücklich zu oder Landesrecht regelt den Betrieb abweichend. Außerhalb von Nationalparks ist der Betrieb zusätzlich zulässig, wenn alle vier Bedingungen zugleich erfüllt sind: kein Sport- oder Freizeitzweck, Flughöhe über 100 m, Kenntnis und angemessene Berücksichtigung des Schutzzwecks, und der Überflug ist für den Betriebszweck unumgänglich erforderlich.",
         "ED-R 146: dauerhaftes Flugbeschränkungsgebiet über dem Berliner Regierungsviertel — Genehmigung erforderlich. Prüfen Sie den aktuellen Status auf dipul.de vor dem Flug.",
-        "Seit dem 6. August 2026 gilt an 24 Flughäfen das Zonenmodell für UAS-Flüge in Kontrollzonen (DFS: NfL 2026-1-3960, die NfL 2023-1-2705 aufhebt; DFS Aviation Services: NfL 2026-1-3981). Zone 1 — über dem Flughafen, innerhalb von 1 km um seine Begrenzung sowie in den um 5 km verlängerten Bahnkorridoren (je 1 km links und rechts der Bahnmittellinie) — kennt keine allgemeine Freigabe: dort ist immer eine individuelle Flugverkehrskontrollfreigabe erforderlich, Antrag über ais.dfs.de mit rund 14 Tagen Vorlaufzeit. In den Zonen 2 und 3 gilt eine allgemeine Freigabe bis 25 m bzw. 45 m über Flugplatzhöhe oder über Grund (der niedrigere Wert ist maßgeblich); in Zone 4 bis 100 m über Flugplatzhöhe oder 50 m über Grund (der höhere Wert ist maßgeblich; liegt der Aufstiegsort unter der Flugplatzhöhe, gelten 100 m über Grund). Die allgemeine Freigabe gilt nur für UAS bis 25 kg (Flugmodelle bis 5 kg), setzt mindestens 800 m Bodensicht voraus und schließt autonome Flüge aus. Prüfen Sie Ihre Teilzone und die Geländehöhe vor dem Flug im Maptool von dipul.",
+        "Seit dem 6. August 2026 gilt an 24 Flughäfen das Zonenmodell für UAS-Flüge in Kontrollzonen (DFS: NfL 2026-1-3960, die NfL 2023-1-2705 aufhebt; DFS Aviation Services: NfL 2026-1-4091). Zone 1 — über dem Flughafen, innerhalb von 1 km um seine Begrenzung sowie in den um 5 km verlängerten Bahnkorridoren (je 1 km links und rechts der Bahnmittellinie) — kennt keine allgemeine Freigabe: dort ist immer eine individuelle Flugverkehrskontrollfreigabe erforderlich, Antrag über ais.dfs.de mit rund 14 Tagen Vorlaufzeit. In den Zonen 2 und 3 gilt eine allgemeine Freigabe bis 25 m bzw. 45 m über Flugplatzhöhe oder über Grund (der niedrigere Wert ist maßgeblich); in Zone 4 bis 100 m über Flugplatzhöhe oder 50 m über Grund (der höhere Wert ist maßgeblich; liegt der Aufstiegsort unter der Flugplatzhöhe, gelten 100 m über Grund). Die allgemeine Freigabe gilt nur für UAS bis 25 kg (Flugmodelle bis 5 kg), setzt mindestens 800 m Bodensicht voraus und schließt autonome Flüge aus. Prüfen Sie Ihre Teilzone und die Geländehöhe vor dem Flug im Maptool von dipul.",
         "Direct Remote ID seit 1.1.2024 EU-weit Pflicht für Klassendrohnen C1, C2, C3"
       ],
       "importantNotes": [
@@ -14290,7 +14290,7 @@
       "keyRules": [
         "En la categoría abierta, la altura máxima es de 120 m medidos como la distancia al punto más cercano de la superficie terrestre — no simplemente en vertical hacia abajo, por lo que cerca de una pendiente el terreno junto a usted también puede contar. A menos de 50 m de un obstáculo artificial alto (más de 105 m), la altura máxima puede incrementarse hasta 15 m por encima de la altura del obstáculo a petición de la entidad responsable del mismo.",
         "Debes registrarte como operador de drones si tu dron pesa 250 g o más (o puede transferir más de 80 J de energía de impacto) — esto se aplica incluso a los juguetes. Por debajo de 250 g, el registro sigue siendo obligatorio si el dron lleva un sensor capaz de captar datos personales, salvo que se considere un juguete según la Directiva de Seguridad de los Juguetes de la UE. Los requisitos de formación/certificado de piloto son independientes y dependen de la clase y subcategoría del dron.",
-        "En España, la edad mínima según el RD 517/2024 (art. 7) es de 12 años para drones C0 en subcategoría A1, y de 14 años para C1/C2 y A3 sin supervisión directa; en ambos casos se requiere completar la formación y el examen A1/A3 en línea.",
+        "En España, la edad mínima según el RD 517/2024 (art. 7) es de 12 años para drones C0 en subcategoría A1, y de 14 años para C1/C2 y A3 sin supervisión directa; con C0 basta conocer el manual del fabricante; en los demás casos se requiere la formación y el examen A1/A3 en línea.",
         "Vuelos en entorno urbano o sobre concentraciones de personas: los operadores de UAS sujetos a la obligación de registrarse deben comunicarlo previamente al Ministerio del Interior con una antelación mínima de cinco días naturales respecto a la fecha prevista para el inicio de la operación (art. 40 del RD 517/2024).",
         "En la categoría abierta, debe mantener el dron dentro de su alcance visual (VLOS), a simple vista (gafas/lentillas correctoras están bien; prismáticos o pantalla no cuentan) — o volar con la ayuda de un observador, manteniendo una comunicación clara y eficaz entre ustedes en todo momento, para que juntos puedan vigilar el espacio aéreo y evitar colisiones. El modo «follow-me» es una excepción independiente, permitida hasta 50 m del piloto.",
         "No sobrevuele concentraciones de personas. Las normas para las personas no participantes dependen de la subcategoría, la marca de clase y las condiciones de funcionamiento; consulte la matriz oficial.",
@@ -14302,12 +14302,12 @@
       "importantNotes": [
         "El seguro de responsabilidad civil es obligatorio a nivel de la UE para drones de más de 20 kg; muchos Estados miembros —incluida España— lo exigen también para la subcategoría A2 y las categorías específica y certificada. No suele ser obligatorio a nivel de la UE para A1/A3 por debajo de 20 kg, aunque conviene verificar la normativa nacional vigente.",
         "El registro en AESA es gratuito y válido en todos los países de la UE/EASA.",
-        "Las multas oscilan entre 60 € y 225 000 € según la gravedad (Ley 21/2003 de Seguridad Aérea).",
-        "Bases militares y edificios gubernamentales: zonas de exclusión aérea absolutas.",
+        "Multas de 60 € a 225 000 € según la gravedad; hasta 4 500 000 € en actividad comercial (Ley 21/2003, art. 55).",
+        "Bases militares e instalaciones de seguridad del Estado: solo con permiso previo y expreso.",
         "Se aplica el RGPD al captar imágenes de personas identificables."
       ],
-      "lastVerified": "2026-08-26",
-      "verifiedBy": "AESA (official sources) + audit 2026-08-26",
+      "lastVerified": "2026-12-03",
+      "verifiedBy": "AESA (official sources) + audit 2026-12-03",
       "regulatoryBase": "EU 2019/947 (EASA Open Category) + RD 517/2024",
       "checklist": [
         {
@@ -14962,7 +14962,7 @@
           "id": "alphatango",
           "title": "AlphaTango — S'enregistrer comme exploitant",
           "url": "https://alphatango.aviation-civile.gouv.fr",
-          "description": "Enregistrement gratuit en tant qu’exploitant d’UAS (valable 5 ans, reconnu dans tous les pays de l’UE/EASA)"
+          "description": "Enregistrement en tant qu’exploitant d’UAS (reconnu dans tous les pays de l’UE/EASA)"
         },
         {
           "id": "geoportail",
@@ -14996,7 +14996,7 @@
         "Vous devez vous enregistrer en tant qu'exploitant de drone si votre drone pèse 250 g ou plus (ou pourrait transférer plus de 80 J d'énergie cinétique lors d'un impact) — cela s'applique même aux jouets. En dessous de 250 g, l'enregistrement reste obligatoire si le drone est équipé d'un capteur capable de capturer des données personnelles, sauf s'il est considéré comme un jouet au sens de la directive européenne sur la sécurité des jouets. Les exigences de formation/certificat de télépilote sont distinctes et dépendent de la classe et de la sous-catégorie du drone.",
         "En France, deux enregistrements distincts coexistent : l'enregistrement de l'exploitant (à partir de 250 g ou avec capteur de données personnelles) et l'enregistrement de l'aéronef lui-même sur AlphaTango dès que sa masse dépasse 800 g et/ou qu'il est équipé d'un dispositif de signalement électronique. Le numéro d'enregistrement doit être apposé sur l'aéronef.",
         "En France, l'âge minimum pour piloter seul en catégorie ouverte est de 14 ans (formation et examen A1/A3 gratuits en ligne via AlphaTango, valables 5 ans, reconnus dans toute l'UE). Il n'y a pas d'âge minimum : en A1 avec un aéronef de classe C0 conforme à la directive jouets 2009/48/CE ; avec un aéronef construit à titre privé de moins de 250 g ; ou sous la supervision directe d'un télépilote âgé d'au moins 16 ans, tous deux détenteurs de la formation et des examens requis. Cet âge abaissé ne s'applique qu'en France — dans un autre pays de l'UE, c'est l'âge minimum de ce pays qui prévaut.",
-        "Assurance responsabilité civile fortement recommandée pour le loisir (obligatoire pour usage professionnel ou commercial)",
+        "Assurance responsabilité civile fortement recommandée : vérifiez que votre contrat couvre le drone ou souscrivez une assurance spécifique",
         "Paris et Île-de-France : vastes zones d’interdiction de vol — consultez la carte officielle DGAC (cartes.gouv.fr)",
         "Règle nationale (arrêté « Espace », art. 5 et 6) : en catégorie Ouverte, le vol au-dessus de l'espace public en agglomération — rues, places, parcs et jardins publics, plages, promenades — n'est autorisé que (i) dans le cadre de l'activité professionnelle de l'exploitant, avec en zone peuplée une déclaration préalable au préfet via AlphaTango (CERFA 15476) au moins dix jours ouvrables avant le vol, pouvant entraîner une interdiction ou une restriction ; ou (ii) aux lieux où le préfet autorise les vols en catégorie ouverte ou en aéromodélisme. Pour le loisir, cela exclut de fait l'espace public des villes et villages — pas seulement Paris.",
         "Dans la catégorie ouverte, gardez le drone dans votre propre champ de vision direct, à l'œil nu (lunettes/lentilles correctives autorisées ; jumelles ou écran ne comptent pas) — ou faites-vous assister par un observateur, avec une communication claire et efficace entre vous à tout moment, afin de surveiller ensemble l'espace aérien et d'éviter les collisions. Le mode « follow-me » est une exception distincte, autorisée jusqu'à 50 m du télépilote.",
@@ -15007,14 +15007,14 @@
         "Parcs nationaux et réserves naturelles : les parcs et réserves interdits de survol sont publiés par la voie de l'information aéronautique (AIP ENR 5.7.3) et figurent sur la carte Géoportail. Dans le cœur d'un parc national, le survol à une hauteur inférieure à 1 000 m du sol est interdit par la réglementation propre à chaque parc, et la dérogation relève du directeur du parc — ni de la préfecture ni du contrôle aérien (code de l'environnement art. L331-4-1). En dehors de ces parcs et réserves, le survol d'autres espaces protégés (Espaces Naturels Sensibles, zones Natura 2000, etc.) n'est habituellement pas interdit ; il peut l'être de façon temporaire par arrêté préfectoral."
       ],
       "importantNotes": [
-        "L’enregistrement AlphaTango est gratuit et valable dans tous les pays de l’UE/EASA",
+        "L’enregistrement AlphaTango est valable dans tous les pays de l’UE/EASA",
         "Paris : tous les vols en extérieur sont interdits, même dans les espaces privés — Paris est à la fois une agglomération et un espace aérien « interdit » (zone P 23)",
         "Amendes jusqu’à 75 000 € et 1 an d’emprisonnement pour les infractions graves",
         "Le survol des sites nucléaires, zones militaires et prisons constitue une infraction pénale",
         "Le RGPD s’applique lors de la capture d’images de personnes identifiables — vous êtes responsable du traitement des données"
       ],
-      "lastVerified": "2026-08-26",
-      "verifiedBy": "DGAC + Service Public.fr + Géoportail + audit 2026-08-26",
+      "lastVerified": "2026-12-03",
+      "verifiedBy": "DGAC + Service Public.fr + Géoportail + audit 2026-12-03",
       "regulatoryBase": "EU 2019/947 (EASA Open Category) + national enforcement framework",
       "checklist": [
         {
@@ -15037,7 +15037,7 @@
           "color": "FFD600",
           "items": [
             "Espace aérien vérifié sur la carte officielle DGAC des restrictions UAS (cartes.gouv.fr)",
-            "Hors zone restreinte ou interdite (vérifier AlphaTango)",
+            "Hors zone restreinte ou interdite (vérifier la carte DGAC)",
             "Hors du volume interdit autour des aérodromes et hélistations (dimensions variables selon l'aérodrome et la piste — vérifier la carte DGAC)",
             "Hors zone interdite de Paris ou d'autres zones urbaines restreintes",
             "Restrictions des parcs nationaux et réserves naturelles vérifiées",
@@ -15700,7 +15700,7 @@
       },
       "keyRules": [
         "Avoimessa kategoriassa suurin sallittu korkeus on 120 m, mitattuna etäisyytenä lähimpään maanpinnan kohtaan — ei suoraan alaspäin, joten rinteen lähellä myös vieressä oleva maasto voidaan laskea mukaan. 50 m säteellä korkeasta keinotekoisesta esteestä (yli 105 m) enimmäiskorkeutta voidaan esteestä vastaavan tahon pyynnöstä nostaa enintään 15 m esteen korkeuden yläpuolelle.",
-        "Suomessa etäohjaajan vähimmäisikä on 12 vuotta yli 250 gramman painoisille droneille (Traficom); alle 250 gramman C0-luokan tai itse rakennetuille droneille ei ole ikä- eikä koulutusvaatimusta. Huomaa, että rekisteröityvän operaattorin (käyttäjän) on aina oltava täysi-ikäinen — alaikäisen lennättäjän puolesta operaattoriksi rekisteröityy huoltaja.",
+        "Suomessa etäohjaajan vähimmäisikä on 12 vuotta (Traficom). Ikäraja ei koske leludirektiivin mukaisia C0-leludroneja eikä itse rakennettuja alle 250 gramman droneja; C0-droneilla ja itse rakennetuilla alle 250 gramman droneilla ei ole koulutusvaatimusta. Huomaa, että rekisteröityvän operaattorin (käyttäjän) on aina oltava täysi-ikäinen — alaikäisen lennättäjän puolesta operaattoriksi rekisteröityy huoltaja.",
         "Avoimessa kategoriassa dronen on pysyttävä omassa, apuvälineettömässä näköyhteydessäsi (silmälasit/piilolinssit käyvät; kiikari tai näyttö ei kelpaa) — tai voit lentää tarkkailijan avustamana pitäen jatkuvasti selkeän ja tehokkaan yhteydenpidon hänen kanssaan, jotta voitte yhdessä tarkkailla ilmatilaa ja välttää yhteentörmäykset. Follow-me-tila on erillinen poikkeus, sallittu enintään 50 m etäisyydellä ohjaajasta.",
         "Älä lennä ihmisjoukkojen yli. Ulkopuolisia henkilöitä koskevat säännöt riippuvat alaluokasta, luokkamerkistä ja toimintaolosuhteista; tarkista virallinen taulukko.",
         "Noudata lentoasemien CTR-alueiden ja UAS-ilmatilavyöhykkeiden rajoituksia. Vyöhykkeet on määritelty Traficomin määräyksessä OPS M1-29, jonka uusin versio tuli voimaan 16.4.2026 — tarkista ajantasainen tilanne Fintraffic Sky -kartalta (sky.fintraffic.fi).",
@@ -15716,8 +15716,8 @@
         "Yötön yö: pitkät lentoajat, mutta tarkista rajoitusalueet",
         "Tietosuojalainsäädäntö (GDPR) koskee tunnistettavien henkilöiden kuvaamista"
       ],
-      "lastVerified": "2026-08-26",
-      "verifiedBy": "Traficom (official sources) + audit 2026-08-26",
+      "lastVerified": "2026-12-03",
+      "verifiedBy": "Traficom (official sources) + audit 2026-12-03",
       "regulatoryBase": "EU 2019/947 (EASA Open Category) + national enforcement framework",
       "checklist": [
         {
@@ -16996,7 +16996,7 @@
       "keyRules": [
         "I öppna kategorin är maxhöjden 120 m räknat som avståndet till närmaste punkt på markytan — inte bara rakt nedåt, så nära en sluttning kan marken bredvid dig räknas med. Inom 50 m från ett högt konstgjort hinder (över 105 m) får maxhöjden, på begäran av den som ansvarar för hindret, höjas till högst 15 m ovanför hindrets höjd.",
         "Operatören ska normalt registreras om drönaren väger minst 250 g eller har kamera/sensor som kan samla in personuppgifter, om den inte omfattas av leksaksundantaget. Krav på drönarkort och avstånd beror på drönarens klass, vikt och underkategori.",
-        "I Sverige krävs 15 års ålder för att flyga självständigt med A1/A3-drönarkort (webbaserat teoriprov hos Transportstyrelsen, avgiftsbelagt, giltigt 5 år). Den som är under 15 år får flyga endast under direkt uppsikt av en fjärrpilot som är minst 16 år och själv har giltigt drönarkort.",
+        "I Sverige krävs 15 års ålder för att flyga självständigt med A1/A3-drönarkort (webbaserat teoriprov hos Transportstyrelsen, avgiftsbelagt, giltigt 5 år). Den som är under 15 år måste själv ha giltigt drönarkort och får då flyga endast under övervakning av en fjärrpilot som är minst 16 år och också har giltigt drönarkort.",
         "Operatörsnummer ska vara synligt märkt på drönaren.",
         "I öppna kategorin ska du hålla drönaren inom ditt eget, obehjälpta synhåll (glasögon/linser är okej; kikare eller skärm räknas inte) — eller flyga med hjälp av en observatör, med tydlig och effektiv kommunikation er emellan hela tiden, så att ni tillsammans kan avläsa luftrummet och undvika kollisioner. Follow-me-läge är ett separat undantag, tillåtet upp till 50 m från piloten.",
         "A1: drönare under 250 g — får flygas över oinvolverade personer, men aldrig över folksamlingar.",
@@ -17012,8 +17012,8 @@
         "Alla som flyger drönare måste rapportera händelser där någon skadats allvarligt, en dödsolycka inträffat eller ett bemannat luftfartyg varit inblandat. Andra krav kan gälla för tillståndspliktig verksamhet. Transportstyrelsen uppmuntrar även frivillig rapportering av andra säkerhetshändelser.",
         "Försäkring rekommenderas starkt — vissa hemförsäkringar täcker drönarflygning, andra inte."
       ],
-      "lastVerified": "2026-08-26",
-      "verifiedBy": "LFV, Transportstyrelsen + audit 2026-08-26",
+      "lastVerified": "2026-12-03",
+      "verifiedBy": "LFV, Transportstyrelsen + audit 2026-12-03",
       "regulatoryBase": "EU 2019/947 + nationella svenska regler",
       "checklist": [
         {
@@ -17320,21 +17320,21 @@
         "Stay at least 10 km from any aerodrome — airports, airfields and helipads (including private lodge airstrips). Strictly enforced in South Africa.",
         "No flying in controlled, restricted or prohibited airspace, or near/over prisons, police stations, crime scenes, courts, nuclear plants or national key points",
         "Flying below 2,500 ft above the highest point of any national park (including Kruger), special nature reserve or World Heritage Site requires prior written permission from that area's own management authority (Protected Areas Act s47) — not only in SANParks parks. Separately, breaking civil aviation rules can bring a fine and/or up to 10 years' imprisonment.",
-        "Daylight only — clear weather conditions required",
-        "No registration or licence needed for private, non-commercial flying with drones under 7 kg (restricted VLOS only)",
+        "Clear weather required — at night only in restricted VLOS",
+        "No registration needed for private flying with drones under 7 kg (restricted VLOS only) — ask SACAA if you need a Remote Pilot Certificate",
         "Private flights only over property you own or have the owner's permission to fly over",
-        "Any non-private use (commercial, corporate or non-profit) requires a Remote Pilot Certificate (RPC, formerly RPL), a UAS Operating Certificate (UASOC, formerly ROC), an RPAS Letter of Approval (RLA) and SACAA registration (C of R); commercial use also needs an Air Service Licence (ASL)",
-        "Insurance is generally required for commercial operations only — verify current SACAA requirements before commercial use.",
+        "Any non-private use (commercial, corporate or non-profit) requires a Remote Pilot Certificate (RPC, formerly RPL), a UAS Operating Certificate (UASOC, formerly ROC), a UAS Letter of Approval (UASLA, formerly RLA) and SACAA registration (C of R); commercial use also needs an Air Service Licence (ASL)",
+        "Third-party insurance is required for all non-private use (commercial, corporate, non-profit) — Part 101 does not require it for private flying.",
         "Do not fly over gatherings of people or public events"
       ],
       "importantNotes": [
         "Flying below 2,500 ft over any national park (including Kruger) without prior written permission from the park's management authority is an offence under the Protected Areas Act — up to R5 million and/or 5 years' imprisonment for a first offence (R10 million and/or 10 years for a repeat offence). Breaking civil aviation rules can separately bring a fine and/or up to 10 years' imprisonment.",
         "South Africa's 10 km airport zone is much stricter than most countries' (typically 3-9 km) — verify the current distance with SACAA.",
-        "Corporate and non-profit operators need the same approvals as commercial ones — RPC, UASOC (formerly ROC), RLA and C of R; only the Air Service Licence (ASL) is for commercial use alone",
+        "Corporate and non-profit operators need the same approvals as commercial ones — RPC, UASOC (formerly ROC), UASLA (formerly RLA) and C of R; only the Air Service Licence (ASL) is for commercial use alone",
         "Penalties for violations can include criminal prosecution"
       ],
-      "lastVerified": "2026-04-06",
-      "verifiedBy": "SACAA (official sources)",
+      "lastVerified": "2026-12-03",
+      "verifiedBy": "SACAA (official sources) + audit 2026-12-03",
       "regulatoryBase": "South African Civil Aviation Regulations Part 101",
       "checklist": [
         {
@@ -17359,7 +17359,7 @@
             "Not within 10 km of any aerodrome (airport, airfield or helipad)",
             "Not over a national park, nature reserve or World Heritage Site without prior written permission from its management authority",
             "50 m clearance from people, public roads and buildings confirmed — not directly over anyone",
-            "Daylight conditions confirmed — no night flying",
+            "If flying at night: restricted VLOS only — confirmed",
             "Clear weather conditions confirmed",
             "Visibility and light conditions sufficient",
             "Surroundings assessed (people, animals, buildings, traffic)",
@@ -17648,11 +17648,11 @@
       "keyRules": [
         "I den åpne kategorien er maksimal høyde 120 m, målt som avstanden til nærmeste punkt på jordoverflaten — ikke bare rett ned, så nær en skråning kan bakken ved siden av deg også telle med. Innenfor 50 m fra en høy kunstig hindring (over 105 m) kan maksimal høyde, etter anmodning fra den som er ansvarlig for hindringen, økes til opptil 15 m over hindringens høyde.",
         "Du må registrere deg som droneoperatør hvis dronen din veier 250 g eller mer (eller kan overføre mer enn 80 J bevegelsesenergi ved en kollisjon) — dette gjelder selv for leker. Under 250 g kreves registrering likevel hvis dronen har en sensor som kan fange opp personopplysninger, med mindre den regnes som leke etter EUs leketøysdirektiv. Krav til pilotopplæring/sertifikat er separate og avhenger av dronens klasse og underkategori.",
-        "I Norge er aldersgrensen 16 år for å fly på egen hånd. Unntak gjelder for C0-droner klassifisert som leketøy og for egenbygde droner under 250 g med maksfart under 19 m/s. Er du under 16, kan du fly under direkte oppsyn av en fjernpilot som er minst 16 år og selv har gyldig kompetansebevis.",
+        "I Norge er aldersgrensen 16 år for å fly på egen hånd. Unntak gjelder for C0-droner klassifisert som leketøy og for egenbygde droner under 250 g med maksfart under 19 m/s. Er du under 16 og selv har tatt kurs og eksamen, kan du fly under direkte oppsyn av en fjernpilot som er minst 16 år og også har gyldig kompetansebevis.",
         "EU-registrering fra hjemlandet er gyldig – ingen ny norsk registrering nødvendig",
         "Ansvarsforsikring kreves normalt fra 250 g (ikke krav under 250 g i åpen kategori)",
         "Det kreves klarering fra tårnet for å fly innenfor 5 km fra en lufthavn — kontakt lufttrafikktjenesten per telefon eller e-post, eller søk via NinoxDrone2-appen (Avinor) der den er i bruk. Appen er ikke et krav.",
-        "Sentrum av Oslo (R102) er et permanent restriksjonsområde — flyging krever forhåndstillatelse fra Luftfartstilsynet (søknad via Altinn eller postmottak@caa.no, ca. to ukers behandlingstid, avgiftsbelagt). Politiet gir normalt ikke tillatelse på nyttårsaften/-dagen, 17. mai, Stortingets åpningsdag eller 10. desember.",
+        "Sentrum av Oslo (R102) er et permanent restriksjonsområde — flyging krever forhåndstillatelse fra Luftfartstilsynet (søknad via Altinn, ca. to ukers behandlingstid, avgiftsbelagt). Politiet gir normalt ikke tillatelse på nyttårsaften/-dagen, 17. mai, Stortingets åpningsdag eller 10. desember.",
         "Fjernidentifikasjon (Remote ID) kreves for droner i klasse C1–C3",
         "Kontroller alltid vernede områder og nasjonalparker separat"
       ],
@@ -17661,8 +17661,8 @@
         "Svalbard har egne og svært strenge regler – se Sysselmesterens nettside",
         "Norge følger EASA-reglene for åpen kategori (A1/A2/A3) fullt ut"
       ],
-      "lastVerified": "2026-08-26",
-      "verifiedBy": "Luftfartstilsynet, Avinor (offisielle kilder) + audit 2026-08-26",
+      "lastVerified": "2026-12-03",
+      "verifiedBy": "Luftfartstilsynet, Avinor (offisielle kilder) + audit 2026-12-03",
       "regulatoryBase": "EU 2019/947 (EASA Open Category) – Norge er EØS-medlem",
       "checklist": [
         {
@@ -18762,7 +18762,7 @@
           "id": "faa_b4ufly",
           "title": "B4UFLY — Airspace check",
           "url": "https://www.faa.gov/uas/getting_started/b4ufly",
-          "description": "Official FAA app for checking airspace restrictions before flight"
+          "description": "FAA's B4UFLY service in FAA-approved apps — check airspace before flight"
         },
         {
           "id": "faa_laanc",
@@ -18799,21 +18799,21 @@
       ],
       "keyRules": [
         "Max 400 ft (122 m) above ground level: 14 CFR 107.51 for Part 107 pilots, 49 USC 44809 for recreational flyers in Class G airspace — in controlled airspace the LAANC grid ceiling is often lower. Part 107 only: you may fly up to 400 ft above a structure while within a 400-foot radius of it; the recreational 400 ft rule has no such exception.",
-        "Register drones 250g+ on FAA DroneZone ($5, valid 3 years)",
+        "Register 250g+ drones (Part 107: all) on FAA DroneZone ($5, 3 years)",
         "Recreational: pass the free TRUST safety test — carry proof while flying",
         "Commercial: obtain FAA Remote Pilot Certificate (Part 107 exam)",
         "Remote ID is required for any drone that must be registered with the FAA. A sub-250g drone flown purely for recreation, and not itself registered, is exempt from Remote ID everywhere — not just inside a FRIA. FRIAs (FAA-Recognized Identification Areas) exist for a different case: flying a drone that IS otherwise subject to Remote ID within a limited, specifically designated area. Any drone flown commercially under Part 107 must be registered and meet Remote ID regardless of weight.",
-        "LAANC authorization required to fly in controlled airspace near airports",
+        "FAA authorization (LAANC or DroneZone) required in controlled airspace near airports",
         "Always maintain visual line of sight (VLOS) — no FPV without visual observer",
-        "Do not fly over people or moving vehicles without authorization",
+        "Fly over people or moving vehicles only if Part 107 Categories 1–4 allow it",
         "Night flying allowed with anti-collision lights visible for 3 statute miles (Part 107 pilots: 2021 training update required, waiver no longer needed; recreational pilots must follow CBO safety guidelines)",
         "State and local laws may add restrictions — always check before flying"
       ],
       "importantNotes": [
         "Remote ID is fully enforced for every drone that must be registered. A drone that is subject to Remote ID but lacks it may only fly inside an FAA-Recognized Identification Area (FRIA)."
       ],
-      "lastVerified": "2026-08-26",
-      "verifiedBy": "FAA (official sources) + audit 2026-08-26",
+      "lastVerified": "2026-12-03",
+      "verifiedBy": "FAA (official sources) + audit 2026-12-03",
       "regulatoryBase": "14 CFR Part 107 + 49 USC 44809 (recreational)",
       "checklist": [
         {
@@ -18836,7 +18836,7 @@
           "color": "FFD600",
           "items": [
             "Airspace checked via B4UFLY or LAANC provider",
-            "LAANC authorization obtained if in controlled airspace",
+            "LAANC/DroneZone authorization obtained if in controlled airspace",
             "Remote ID active and broadcasting",
             "TRUST completion proof or Part 107 certificate carried",
             "FAA registration number displayed on drone",
@@ -19679,7 +19679,7 @@
       "hasAirspaceOverlay": false,
       "hasNotam": true,
       "verificationWord": "Перевірено",
-      "lastVerified": "2026-06-11",
+      "lastVerified": "2026-12-03",
       "sectionLabelPrimary": "ОФІЦІЙНІ ДЖЕРЕЛА",
       "sectionLabelRules": "ВАЖЛИВА ІНФОРМАЦІЯ",
       "sectionLabelSecondary": "ДОДАТКОВО",
@@ -19738,7 +19738,7 @@
           "id": "easa_czib_ua",
           "title": "EASA — бюлетень зон конфлікту (CZIB-2022-01)",
           "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs/czib-2022-01r14",
-          "description": "Повітряний простір України — активна зона конфлікту; згідно з NOTAM A0021/26 закритий для польотів цивільної авіації"
+          "description": "Повітряний простір України — активна зона конфлікту; згідно з NOTAM України закритий для польотів цивільної авіації"
         }
       ],
       "checklist": [
@@ -19809,7 +19809,7 @@
         }
       ],
       "airspaceButtonLabel": "Посилання",
-      "verifiedBy": "DroneKoll",
+      "verifiedBy": "DroneKoll + audit 2026-12-03",
       "airspaceMapLabel": "EASA — зона конфлікту ↗",
       "airspaceMapUrl": "https://www.easa.europa.eu/en/domains/air-operations/czibs/czib-2022-01r14",
       "dataSourceName": "Державіаслужба України",
