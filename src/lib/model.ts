@@ -5,7 +5,8 @@
  */
 import { readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
-import { loadCountries, englishContent, translatedContent } from './ingest';
+import { loadCountries, englishContent, translatedContent, loadOverlaysFor } from './ingest';
+import { isCellStale } from './staleness';
 import { SlugsFileSchema } from './schema';
 import { t } from './i18n';
 import type { Country } from './schema';
@@ -109,6 +110,14 @@ export interface PageEntry {
   displayName: string; // landsnamn på sidans språk
   cluster: Alternate[]; // hreflang-kluster inkl. självreferens + x-default
   country: Country; // innehåll PÅ SIDANS SPRÅK (EN-overlay tillämpad för EN-sidor)
+  /** Cellvakten (vakt/celler): översättningen är inaktuell mot källan
+   *  (samma isCellStale som appens /api/cell, inklusive kedjeregeln). Sidan
+   *  finns kvar, men regellistan, noterna och FAQ:ns regelsammanfattning
+   *  döljs; i stället visas en rad med länkar till currentRules. */
+  cellStale?: boolean;
+  /** Färska versioner av samma land: landets eget språk först, sedan
+   *  engelska när EN-cellen är färsk. Tom när sidan inte är stale. */
+  currentRules?: { lang: string; urlPath: string }[];
 }
 
 /** Lokaliserat varumärke per språk (appName ur countries.json; en → DroneKoll). */
@@ -184,9 +193,11 @@ export function allCountryPages(): PageEntry[] {
     name: string;
     isLocalLang: boolean;
     country: Country;
+    stale: boolean;
   }
   const cells: Cell[] = [];
   const clusterByIso = new Map<string, Alternate[]>();
+  const freshByIso = new Map<string, { lang: string; urlPath: string }[]>();
 
   for (const country of loadCountries()) {
     const iso = country.isoCode.toUpperCase();
@@ -204,6 +215,13 @@ export function allCountryPages(): PageEntry[] {
 
       const sp = slugFor(iso, lang, country);
       if (!sp) continue;
+      // Cellvakten: bara översatta celler kan vara inaktuella. Saknas overlayn
+      // (EN i lokal dev) visar sidan landets eget innehåll — inget att dölja.
+      let stale = false;
+      if (lang !== country.languageCode) {
+        const overlay = loadOverlaysFor(lang).get(iso);
+        if (overlay) stale = isCellStale(overlay, country, lang);
+      }
       isoCells.push({
         iso,
         lang,
@@ -211,6 +229,7 @@ export function allCountryPages(): PageEntry[] {
         name: sp.name,
         isLocalLang: lang === country.languageCode,
         country: content,
+        stale,
       });
     }
     // Kluster: alla språk som gav en sida för landet + x-default=en
@@ -221,6 +240,10 @@ export function allCountryPages(): PageEntry[] {
     }));
     if (enCell) alts.push({ hreflang: 'x-default', href: SITE + countryUrl('en', enCell.slug) });
     clusterByIso.set(iso, alts);
+    freshByIso.set(iso, [
+      ...isoCells.filter((x) => x.isLocalLang),
+      ...isoCells.filter((x) => x.lang === 'en' && !x.isLocalLang && !x.stale),
+    ].map((x) => ({ lang: x.lang, urlPath: countryUrl(x.lang, x.slug) })));
     cells.push(...isoCells);
   }
 
@@ -234,6 +257,8 @@ export function allCountryPages(): PageEntry[] {
     displayName: c.name,
     cluster: clusterByIso.get(c.iso)!,
     country: c.country,
+    cellStale: c.stale,
+    currentRules: c.stale ? freshByIso.get(c.iso)!.filter((x) => x.lang !== c.lang) : [],
   }));
 
   // Slug-kollisionsvakt per språk

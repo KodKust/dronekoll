@@ -267,8 +267,10 @@ export function buildFaq(page: PageEntry, opts: { interactiveMap?: boolean } = {
     items.push({ id: 'visitor', q: t('faq.q.visitor', lang, { ...cp }), a });
   }
 
-  // 3. Viktigaste reglerna — SAMMANFATTNING av tre, aldrig hela listan igen
-  if (c.keyRules.length >= 3) {
+  // 3. Viktigaste reglerna — SAMMANFATTNING av tre, aldrig hela listan igen.
+  //    Inte när cellvakten slagit till: då är keyRules en inaktuell översättning
+  //    och får inte heller nå FAQ:n eller FAQPage-schemat (vakt/celler).
+  if (c.keyRules.length >= 3 && !page.cellStale) {
     items.push({
       id: 'rules',
       q: t('faq.q.rules', lang, { ...cp }),

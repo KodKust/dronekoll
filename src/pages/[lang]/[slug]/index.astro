@@ -21,7 +21,7 @@ import FreshnessBadge from '../../../components/FreshnessBadge.astro';
 import MapSection from '../../../components/MapSection.astro';
 import AppCta from '../../../components/AppCta.astro';
 import CountryGrid from '../../../components/CountryGrid.astro';
-import { allCountryPages, relatedCountries, enArticle, hubPath, type PageEntry } from '../../../lib/model';
+import { allCountryPages, relatedCountries, enArticle, hubPath, LANGUAGES, type PageEntry } from '../../../lib/model';
 import { countryParams, splitCountryHeading } from '../../../lib/country-forms.mjs';
 import { zoneCountByIso } from '../../../lib/ingest';
 import { mapConfigFor } from '../../../lib/mapconfig';
@@ -79,6 +79,14 @@ const h1 = splitCountryHeading(t('hero.h1.country', lang), {
   lang,
   displayName: page.displayName,
 });
+
+// Cellvakten (vakt/celler): en inaktuell översättning visar varken regellistan
+// eller noterna — bara en rad om att reglerna har ändrats, med länkar till de
+// färska versionerna (landets eget språk, och engelska när den är färsk).
+// Länkarna sätts in där språkets mall har {links}.
+const [stalePre, stalePost = ''] = page.cellStale
+  ? t('rules.stale', lang, { ...countryParams(page.iso, lang, page.displayName), links: '__LINKS__' }).split('__LINKS__')
+  : ['', ''];
 
 const sections = [
   'rules',
@@ -175,10 +183,20 @@ const ldBlocks = [
   </section>
 
   {/* ── Regler ───────────────────────────────────────────────────────── */}
-  <section class="band band--paper" id="rules" aria-labelledby="rules-heading">
+  <section class="band band--paper" id="rules" aria-labelledby="rules-heading" data-cell-stale={page.cellStale ? page.iso : undefined}>
     <div class="content">
       <h2 class="overline" id="rules-heading">{c.sectionLabelRules ?? t('anchor.rules', lang)}</h2>
-      <RuleList rules={c.keyRules} />
+      {page.cellStale ? (
+        <Callout kind="warn">
+          {stalePre}
+          {(page.currentRules ?? []).map((r, i) => (
+            <>{i > 0 && ' · '}<a href={r.urlPath} lang={r.lang} hreflang={r.lang}>{LANGUAGES[r.lang] ?? r.lang}</a></>
+          ))}
+          {stalePost}
+        </Callout>
+      ) : (
+        <RuleList rules={c.keyRules} />
+      )}
     </div>
   </section>
 
@@ -218,7 +236,7 @@ const ldBlocks = [
       direkta griddbarn av .sources-band ändras inte en enda pixel. */}
   <section class="band band--canvas" id="sources">
     <div class="content sources-band">
-      {c.importantNotes.length > 0 && (
+      {!page.cellStale && c.importantNotes.length > 0 && (
         <section class="notes" aria-labelledby="notes-heading">
           <h2 class="section-title" id="notes-heading">{t('notes.title', lang)}</h2>
           <div class="notes__list">

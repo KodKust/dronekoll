@@ -10,7 +10,7 @@
  *     är identiska med originalen
  *  5. Kollisionsvakt körs implicit via modellen (kastar vid dubblett)
  */
-import { readFileSync, existsSync, readdirSync, statSync } from 'node:fs';
+import { readFileSync, existsSync, readdirSync, statSync, appendFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { checkWebStrings } from './check-web-strings.mjs';
@@ -228,7 +228,10 @@ for (const f of ['privacy.html', 'google7779d86ca4c6fa72.html']) {
     'meta.title.country', 'meta.title.country.map', 'meta.title.country.mapShort',
     'meta.title.country.notam', 'meta.title.country.notamShort',
     'meta.desc.country', 'meta.desc.country.map',
-    'meta.desc.country.notam'];
+    'meta.desc.country.notam',
+    // Cellvaktens rad (vakt/celler): visas på sidan i stället för en inaktuell
+    // regellista — på engelska vore den precis den blandspråkssida vakten finns för.
+    'rules.stale'];
   const ws = JSON.parse(readFileSync(join(ROOT, 'data', 'web-strings', 'web_strings.json'), 'utf8'));
   // countryIn/countryGen är KASUSVARIANTER av samma landsnamn (finskan böjer
   // namnet i stället för att sätta preposition framför — se
@@ -328,7 +331,7 @@ for (const f of ['privacy.html', 'google7779d86ca4c6fa72.html']) {
   // vakten dem inte. Bevisat 2026-07-29: {overlay}/{notam}/{notamExtra}/{langs}
   // infördes, läckte rått på 27 sidor, och bygget gick GRÖNT eftersom namnen
   // saknades i listan. En vakt med allowlist är tyst om det den inte känner.
-  const RAW = /\{(country|countryIn|countryGen|year|brand|n|overlay|notam|notamExtra|langs|date|regulator|aviation|credential|note|r1|r2|r3)\}/;
+  const RAW = /\{(country|countryIn|countryGen|year|brand|n|overlay|notam|notamExtra|langs|date|regulator|aviation|credential|note|r1|r2|r3|links)\}/;
   const leaks = [];
   for (const [url, html] of pageByUrl) {
     const m = html.match(RAW);
@@ -618,6 +621,52 @@ for (const f of ['privacy.html', 'google7779d86ca4c6fa72.html']) {
     fail(`Tile-adress hårdkodad i klientskript (${literal.join(', ')}) — baskartan ska komma ur cfg.basemap (src/lib/basemap.ts)`);
   if (checked && !bad.length && !literal.length)
     ok(`Baskarta ur datan: ${checked} zonkartor med giltig basemap (${[...hosts].join(', ')}), inga tile-adresser i klientskripten`);
+}
+
+// ── 12. Cellvakten: inaktuella översättningar (vakt/celler) ─────────────────
+// En landssida vars cell är inaktuell mot källan (isCellStale i
+// src/lib/staleness.ts, samma kedjeregel som appens /api/cell) visar inte
+// regellistan, noterna eller FAQ:ns regelsammanfattning, utan raden rules.stale
+// med länkar till landets eget språk (och engelska när den är färsk). Här räknas
+// sidorna i renderad HTML. FÄLLER ALDRIG bygget — en källändring ska inte hålla
+// tillbaka andra rättningar. Antalet står i byggloggen och, i Actions, i
+// jobbsammanfattningen.
+console.log('\nCellvakt:');
+try {
+  const byIso = new Map();
+  const leaky = [];
+  for (const [url, html] of pageByUrl) {
+    const m = html.match(/data-cell-stale="([A-Z]{2})"/);
+    if (!m) continue;
+    const lang = new URL(url).pathname.split('/')[1] || 'en';
+    if (!byIso.has(m[1])) byIso.set(m[1], []);
+    byIso.get(m[1]).push(lang);
+    // Vakten ska kunna se sitt eget fel: en stale-sida får inte bära listan.
+    if (/<ol class="rules"|id="notes-heading"|id="faq-rules"/.test(html)) leaky.push(url);
+  }
+  const total = [...byIso.values()].reduce((n, l) => n + l.length, 0);
+  const detail = [...byIso.entries()]
+    .sort(([a], [b]) => a.localeCompare(b))
+    .map(([iso, langs]) => `${iso} (${langs.length}: ${langs.sort().join(', ')})`);
+  if (total === 0) console.log('ℹ Cellvakt: 0 landssidor med inaktuell översättning — alla visar sin regellista');
+  else console.log(`ℹ Cellvakt: ${total} landssidor visar »reglerna har ändrats« i stället för regellistan — ${detail.join(' · ')}`);
+  if (leaky.length) console.log(`⚠ Cellvakt: ${leaky.length} stale-sidor bär ändå regellistan eller noterna: ${leaky.slice(0, 5).join(' · ')}`);
+  if (process.env.GITHUB_STEP_SUMMARY) {
+    const md = [
+      '### Cellvakt (dronekoll)',
+      '',
+      total === 0
+        ? 'Inga landssidor med inaktuell översättning.'
+        : `**${total} landssidor** visar raden »reglerna har ändrats« i stället för regellistan. Stämpla om cellerna (cellpatch) när översättningen är kontrollerad.`,
+      '',
+      ...detail.map((d) => `- ${d}`),
+      ...(leaky.length ? ['', `⚠ ${leaky.length} stale-sidor bär ändå regellistan eller noterna.`] : []),
+      '',
+    ].join('\n');
+    appendFileSync(process.env.GITHUB_STEP_SUMMARY, md);
+  }
+} catch (err) {
+  console.log(`ℹ Cellvakt kunde inte räknas (${err?.message ?? err}) — bygget påverkas inte`);
 }
 
 // ── 6. Sträng-/notvakt: visitor-notes struktur + platshållare/skriftsystem ───
