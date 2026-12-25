@@ -15,7 +15,7 @@
  * native) — detta script är siktdjup, inte grind. Exit 0 alltid.
  */
 import { createHash } from 'node:crypto';
-import { existsSync, readFileSync, readdirSync } from 'node:fs';
+import { appendFileSync, existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 
 const ROOT = process.cwd();
@@ -60,7 +60,7 @@ function canonical(value) {
 /** translate_en.py source_payload → EN-overlayns förväntade hash. */
 const enHash = (c) => createHash('sha256').update(canonical(fieldsFromCountry(c)), 'utf8').digest('hex');
 
-function enOverlayStale(iso) {
+function enOverlayStale(iso, countriesByIso) {
   const country = countriesByIso.get(iso);
   if (!country || country.languageCode === 'en') return false;
   const p = join(EN_DIR, `${iso}.json`);
@@ -68,13 +68,14 @@ function enOverlayStale(iso) {
   return JSON.parse(readFileSync(p, 'utf8')).meta?.sourceHash !== enHash(country);
 }
 
-const countriesByIso = new Map(
-  loadCountries().countries
-    .filter((c) => c.isoCode !== 'OTHER')
-    .map((c) => [c.isoCode.toUpperCase(), c]),
-);
+const byIso = (file) =>
+  new Map(
+    file.countries
+      .filter((c) => c.isoCode !== 'OTHER')
+      .map((c) => [c.isoCode.toUpperCase(), c]),
+  );
 
-function expectedHash(iso) {
+function expectedHash(iso, countriesByIso) {
   const country = countriesByIso.get(iso);
   if (!country) return null;
   if (country.languageCode !== 'en') {
@@ -85,31 +86,38 @@ function expectedHash(iso) {
   return matrixHash(fieldsFromCountry(country));
 }
 
-let cells = 0;
-let stale = 0;
-const staleByLang = {};
-
-for (const lang of readdirSync(CONTENT)) {
-  const dir = join(CONTENT, lang);
-  if (lang === 'en' || lang === 'faq-overrides') continue;
-  let entries;
-  try {
-    entries = readdirSync(dir);
-  } catch {
-    continue; // fil, inte katalog
-  }
-  for (const f of entries) {
-    if (!f.endsWith('.json') || f.startsWith('_')) continue;
-    const iso = f.replace(/\.json$/, '').toUpperCase();
-    cells++;
-    const cell = JSON.parse(readFileSync(join(dir, f), 'utf8'));
-    const expected = expectedHash(iso);
-    if ((expected !== null && cell.meta?.sourceHash !== expected) || enOverlayStale(iso)) {
-      stale++;
-      (staleByLang[lang] ??= []).push(iso);
+/** Alla matrisceller mot en landsfil. keys = "lang:ISO" för varje inaktuell
+ *  sida, inklusive EN-sidan när EN-overlayn själv är inaktuell. */
+function evaluate(countriesByIso) {
+  let cells = 0;
+  const staleByLang = {};
+  const keys = new Set();
+  for (const lang of readdirSync(CONTENT)) {
+    const dir = join(CONTENT, lang);
+    if (lang === 'en' || lang === 'faq-overrides') continue;
+    let entries;
+    try {
+      entries = readdirSync(dir);
+    } catch {
+      continue; // fil, inte katalog
+    }
+    for (const f of entries) {
+      if (!f.endsWith('.json') || f.startsWith('_')) continue;
+      const iso = f.replace(/\.json$/, '').toUpperCase();
+      cells++;
+      const cell = JSON.parse(readFileSync(join(dir, f), 'utf8'));
+      const expected = expectedHash(iso, countriesByIso);
+      if ((expected !== null && cell.meta?.sourceHash !== expected) || enOverlayStale(iso, countriesByIso)) {
+        (staleByLang[lang] ??= []).push(iso);
+        keys.add(`${lang}:${iso}`);
+      }
     }
   }
+  for (const iso of countriesByIso.keys()) if (enOverlayStale(iso, countriesByIso)) keys.add(`en:${iso}`);
+  return { cells, staleByLang, stale: Object.values(staleByLang).reduce((n, l) => n + l.length, 0), keys };
 }
+
+const { cells, staleByLang, stale, keys: liveKeys } = evaluate(byIso(loadCountries()));
 
 if (stale === 0) {
   console.log(`✅ Matris-staleness: ${cells} celler, 0 stale`);
@@ -119,5 +127,33 @@ if (stale === 0) {
     console.log(`   ${lang}: ${isos.join(', ')}`);
   }
   console.log('   Cellerna flaggas stale i /api/cell/ (appen visar native). Kör om matris-översättningen för listan ovan.');
+}
+
+// Reservläget (GRANSKNING_CELLER_3 L1): svarar inte Gisten vid bygget läser
+// sajten data/snapshots/. Är den kopian äldre än cellernas stämpel döljer
+// webbens cellvakt översättningar som är färska mot live. Det går bara att
+// mäta när båda filerna finns, alltså här och inte i reservbygget självt.
+const snapPath = join(ROOT, 'data', 'snapshots', 'countries.json');
+if (existsSync(join(ROOT, 'data', 'live', 'countries.json')) && existsSync(snapPath)) {
+  try {
+    const live = JSON.parse(readFileSync(join(ROOT, 'data', 'live', 'countries.json'), 'utf8'));
+    const snap = JSON.parse(readFileSync(snapPath, 'utf8'));
+    const exposed = [...evaluate(byIso(snap)).keys].filter((k) => !liveKeys.has(k));
+    if (exposed.length === 0) {
+      console.log(`ℹ Reservläget: snapshoten v${snap.version} döljer inga sidor som är färska mot live v${live.version}`);
+    } else {
+      const perIso = {};
+      for (const k of exposed) perIso[k.split(':')[1]] = (perIso[k.split(':')[1]] ?? 0) + 1;
+      const list = Object.entries(perIso).sort(([a], [b]) => a.localeCompare(b)).map(([iso, n]) => `${iso} ${n}`).join(', ');
+      const msg =
+        `Reservläget: snapshoten v${snap.version} är äldre än cellernas stämpel — ${exposed.length} sidor som är färska ` +
+        `mot live v${live.version} skulle döljas om Gisten inte svarar vid bygget (${list}). ` +
+        'Förnya data/snapshots: kör refresh-snapshots (Run workflow), eller kopiera in data/live i samma commit som cellerna stämplas.';
+      console.log(`⚠ ${msg}`);
+      if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY, `### Reservläget (dronekoll)\n\n⚠ ${msg}\n\n`);
+    }
+  } catch (err) {
+    console.log(`ℹ Reservläget kunde inte mätas (${err?.message ?? err})`);
+  }
 }
 process.exit(0);

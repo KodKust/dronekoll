@@ -10,7 +10,11 @@
  *                             först när web-optimize-workflowen körts, fas 4)
  *
  * Vakter:
- *  - misslyckad hämtning/parse → varning + snapshot-fallback (data/snapshots/)
+ *  - misslyckad hämtning/parse → nytt försök (högst 3 per källa, inom en
+ *    gemensam tidsram på 2 min) → därefter varning + snapshot-fallback
+ *    (data/snapshots/). Reservläget döljer celler som stämplats mot en nyare
+ *    landsfil än snapshoten (GRANSKNING_CELLER_3 L1), så ett tillfälligt
+ *    fel ska inte räcka för att hamna där.
  *  - countries.version < snapshot-version → REGRESSION → snapshot vinner
  *    (skyddar mot stale CDN-svar som annars skulle skriva över nyare innehåll)
  *
@@ -68,13 +72,33 @@ function snapshotVersion(name) {
   }
 }
 
+const ATTEMPTS = 3;
+const RETRY_BUDGET_MS = 120_000; // alla omförsök tillsammans; jobbet har 15 min
+const retryDeadline = Date.now() + RETRY_BUDGET_MS;
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+/** Hämtar och JSON-validerar. Valfria källor (kan saknas) försöks bara en gång. */
+async function fetchJson(src) {
+  const attempts = src.optional ? 1 : ATTEMPTS;
+  for (let i = 1; ; i++) {
+    try {
+      const res = await fetch(src.url, { signal: AbortSignal.timeout(20_000) });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const text = await res.text();
+      return { text, parsed: JSON.parse(text) }; // validerar att det är JSON alls
+    } catch (err) {
+      const pause = 3_000 * i;
+      if (i >= attempts || Date.now() + pause > retryDeadline) throw err;
+      console.warn(`… ${src.name}: ${err.message} — nytt försök (${i + 1}/${attempts}) om ${pause / 1000} s`);
+      await sleep(pause);
+    }
+  }
+}
+
 let failures = 0;
 for (const src of SOURCES) {
   try {
-    const res = await fetch(src.url, { signal: AbortSignal.timeout(20_000) });
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    const text = await res.text();
-    const parsed = JSON.parse(text); // validerar att det är JSON alls
+    const { text, parsed } = await fetchJson(src);
 
     if (src.versionGuard) {
       const snapVer = snapshotVersion(src.name);
