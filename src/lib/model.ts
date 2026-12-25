@@ -113,7 +113,9 @@ export interface PageEntry {
   /** Cellvakten (vakt/celler): översättningen är inaktuell mot källan
    *  (samma isCellStale som appens /api/cell, inklusive kedjeregeln). Sidan
    *  finns kvar, men regellistan, noterna och FAQ:ns regelsammanfattning
-   *  döljs; i stället visas en rad med länkar till currentRules. */
+   *  döljs; i stället visas en rad med länkar till currentRules. Länkarna,
+   *  behörighetsnamnet och friskrivningen kommer då inte ur cellen
+   *  (staleSafeContent; friskrivningen blir sajtens mall i index.astro). */
   cellStale?: boolean;
   /** Färska versioner av samma land: landets eget språk först, sedan
    *  engelska när EN-cellen är färsk. Tom när sidan inte är stale. */
@@ -176,6 +178,28 @@ function countryUrl(lang: string, slug: string): string {
   return `/${lang}/${slug}/`;
 }
 
+/**
+ * Cellvakten, del 2 (M1 i GRANSKNING_CELLER_3): en inaktuell cell bär gamla
+ * regelfakta även utanför regellistan och noterna — länkbeskrivningarna
+ * (avgifter, viktgränser), behörighetsnamnet och friskrivningen. Sidan får
+ * därför landets EGNA värden (färska, på landets språk) i stället:
+ *  - länkarna: landets titlar och ingen beskrivning. Cellens titlar sitter på
+ *    index och kan ha hamnat på fel adress när länklistan ändrats.
+ *  - behörighetsnamnet: landets (snabbfakta, FAQ-svaret och FAQPage).
+ *  - friskrivningen: ingen ur cellen; index.astro visar sajtens mall.
+ * /api/cell bygger eget innehåll och påverkas inte.
+ */
+function staleSafeContent(content: Country, native: Country): Country {
+  const bare = (l: Country['primaryLinks'][number]) => ({ ...l, description: null });
+  return {
+    ...content,
+    primaryLinks: native.primaryLinks.map(bare),
+    secondaryLinks: native.secondaryLinks.map(bare),
+    dronePilotCredentialName: native.dronePilotCredentialName,
+    disclaimerText: null,
+  };
+}
+
 let _pages: PageEntry[] | null = null;
 /**
  * Alla landssidor — MATRISEN (it4): en sida per (land × språk) DÄR innehåll finns.
@@ -222,6 +246,7 @@ export function allCountryPages(): PageEntry[] {
         const overlay = loadOverlaysFor(lang).get(iso);
         if (overlay) stale = isCellStale(overlay, country, lang);
       }
+      if (stale) content = staleSafeContent(content, country);
       isoCells.push({
         iso,
         lang,

@@ -15,7 +15,7 @@ interface Props {
 const { page, zoneCount } = Astro.props;
 const c = page.country;
 
-const facts: Array<{ label: string; value: string; tnum?: boolean }> = [];
+const facts: Array<{ label: string; value: string; tnum?: boolean; lang?: string }> = [];
 // Myndighet ur regulators.json — ALDRIG dataSourceName (teknisk feedkälla/licenssträng)
 const reg = loadRegulators()[page.iso.toUpperCase()];
 if (reg) facts.push({ label: t('facts.regulator', page.lang), value: reg.regulator });
@@ -24,8 +24,13 @@ if (c.regulatoryBase)
     label: t('facts.framework', page.lang),
     value: frameworkText(c.regulatoryBase, page.lang),
   });
+// Inaktuell cell: namnet är landets eget (model.ts staleSafeContent) — märk språket.
 if (c.dronePilotCredentialName)
-  facts.push({ label: t('facts.credential', page.lang), value: c.dronePilotCredentialName });
+  facts.push({
+    label: t('facts.credential', page.lang),
+    value: c.dronePilotCredentialName,
+    lang: page.cellStale && c.languageCode !== page.lang ? c.languageCode : undefined,
+  });
 if (zoneCount && zoneCount > 0)
   facts.push({ label: t('facts.zones', page.lang), value: zoneCount.toLocaleString(page.lang), tnum: true });
 // v8-revision: ingen sid-nivå "VERIFIERAD {datum}"-chip. Den gick i god för HELA
@@ -38,7 +43,7 @@ if (zoneCount && zoneCount > 0)
     {facts.map((f) => (
       <div class="card facts__item">
         <p class="overline">{f.label}</p>
-        <p class={`facts__value ${f.tnum ? 'tnum' : ''}`}>{f.value}</p>
+        <p class={`facts__value ${f.tnum ? 'tnum' : ''}`} lang={f.lang}>{f.value}</p>
       </div>
     ))}
   </div>

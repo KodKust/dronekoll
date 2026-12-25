@@ -88,6 +88,10 @@ const [stalePre, stalePost = ''] = page.cellStale
   ? t('rules.stale', lang, { ...countryParams(page.iso, lang, page.displayName), links: '__LINKS__' }).split('__LINKS__')
   : ['', ''];
 
+// På en inaktuell sida är länktitlarna landets egna (model.ts staleSafeContent):
+// märk dem med landets språk när det skiljer sig från sidans.
+const nativeLang = page.cellStale && c.languageCode !== lang ? c.languageCode : undefined;
+
 const sections = [
   'rules',
   'map',
@@ -249,17 +253,21 @@ const ldBlocks = [
 
       <section aria-labelledby="sources-heading">
         <h2 class="overline sources-label" id="sources-heading">{c.sectionLabelPrimary ?? t('anchor.sources', lang)}</h2>
-        <SourceLinks links={c.primaryLinks} />
+        <SourceLinks links={c.primaryLinks} titleLang={nativeLang} />
       </section>
 
       {c.secondaryLinks.length > 0 && (
         <section aria-labelledby="sources-secondary-heading">
           <h2 class="overline sources-label" id="sources-secondary-heading">{c.sectionLabelSecondary}</h2>
-          <SourceLinks links={c.secondaryLinks} />
+          <SourceLinks links={c.secondaryLinks} titleLang={nativeLang} />
         </section>
       )}
 
-      {c.disclaimerText && <p class="small disclaimer">{webDisclaimer(c.disclaimerText, lang)}</p>}
+      {page.cellStale ? (
+        <p class="small disclaimer">{t('sources.disclaimer', lang)}</p>
+      ) : (
+        c.disclaimerText && <p class="small disclaimer">{webDisclaimer(c.disclaimerText, lang)}</p>
+      )}
     </div>
   </section>
 

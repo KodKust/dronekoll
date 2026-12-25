@@ -627,22 +627,44 @@ for (const f of ['privacy.html', 'google7779d86ca4c6fa72.html']) {
 // En landssida vars cell är inaktuell mot källan (isCellStale i
 // src/lib/staleness.ts, samma kedjeregel som appens /api/cell) visar inte
 // regellistan, noterna eller FAQ:ns regelsammanfattning, utan raden rules.stale
-// med länkar till landets eget språk (och engelska när den är färsk). Här räknas
-// sidorna i renderad HTML. FÄLLER ALDRIG bygget — en källändring ska inte hålla
-// tillbaka andra rättningar. Antalet står i byggloggen och, i Actions, i
-// jobbsammanfattningen.
+// med länkar till landets eget språk (och engelska när den är färsk). Inte heller
+// cellens länkbeskrivningar, friskrivning eller behörighetsnamn visas (model.ts
+// staleSafeContent). Här räknas sidorna i renderad HTML. FÄLLER ALDRIG bygget —
+// en källändring ska inte hålla tillbaka andra rättningar. Antalet står i
+// byggloggen och, i Actions, i jobbsammanfattningen.
 console.log('\nCellvakt:');
 try {
   const byIso = new Map();
   const leaky = [];
+  const ws12 = JSON.parse(readFileSync(join(ROOT, 'data', 'web-strings', 'web_strings.json'), 'utf8'));
+  const nativeByIso = new Map(
+    (countriesFile?.countries ?? []).map((c) => [String(c.isoCode).toUpperCase(), c]),
+  );
+  const unescape = (s) =>
+    s.replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
+  const escape = (s) =>
+    s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+  const cellCredential = (lang, iso) => {
+    const p = join(ROOT, 'src', 'content', lang, `${iso}.json`);
+    return existsSync(p) ? JSON.parse(readFileSync(p, 'utf8')).fields?.dronePilotCredentialName ?? null : null;
+  };
   for (const [url, html] of pageByUrl) {
     const m = html.match(/data-cell-stale="([A-Z]{2})"/);
     if (!m) continue;
     const lang = new URL(url).pathname.split('/')[1] || 'en';
     if (!byIso.has(m[1])) byIso.set(m[1], []);
     byIso.get(m[1]).push(lang);
-    // Vakten ska kunna se sitt eget fel: en stale-sida får inte bära listan.
-    if (/<ol class="rules"|id="notes-heading"|id="faq-rules"/.test(html)) leaky.push(url);
+    // Vakten ska kunna se sitt eget fel: en stale-sida får inte bära cellens text.
+    const why = [];
+    if (/<ol class="rules"|id="notes-heading"|id="faq-rules"/.test(html)) why.push('regellistan/noterna');
+    if (html.includes('class="sources__desc')) why.push('länkbeskrivningar');
+    const disc = html.match(/<p class="small disclaimer"[^>]*>([\s\S]*?)<\/p>/);
+    const discTpl = ws12['sources.disclaimer']?.[lang];
+    if (disc && discTpl && unescape(disc[1]).trim() !== discTpl) why.push('friskrivningen');
+    const cred = cellCredential(lang, m[1]);
+    if (cred && cred !== nativeByIso.get(m[1])?.dronePilotCredentialName && html.includes(escape(cred)))
+      why.push('behörighetsnamnet');
+    if (why.length) leaky.push(`${url} (${why.join(', ')})`);
   }
   const total = [...byIso.values()].reduce((n, l) => n + l.length, 0);
   const detail = [...byIso.entries()]
@@ -650,7 +672,7 @@ try {
     .map(([iso, langs]) => `${iso} (${langs.length}: ${langs.sort().join(', ')})`);
   if (total === 0) console.log('ℹ Cellvakt: 0 landssidor med inaktuell översättning — alla visar sin regellista');
   else console.log(`ℹ Cellvakt: ${total} landssidor visar »reglerna har ändrats« i stället för regellistan — ${detail.join(' · ')}`);
-  if (leaky.length) console.log(`⚠ Cellvakt: ${leaky.length} stale-sidor bär ändå regellistan eller noterna: ${leaky.slice(0, 5).join(' · ')}`);
+  if (leaky.length) console.log(`⚠ Cellvakt: ${leaky.length} stale-sidor bär ändå cellens text: ${leaky.slice(0, 5).join(' · ')}`);
   if (process.env.GITHUB_STEP_SUMMARY) {
     const md = [
       '### Cellvakt (dronekoll)',
@@ -660,7 +682,7 @@ try {
         : `**${total} landssidor** visar raden »reglerna har ändrats« i stället för regellistan. Stämpla om cellerna (cellpatch) när översättningen är kontrollerad.`,
       '',
       ...detail.map((d) => `- ${d}`),
-      ...(leaky.length ? ['', `⚠ ${leaky.length} stale-sidor bär ändå regellistan eller noterna.`] : []),
+      ...(leaky.length ? ['', `⚠ ${leaky.length} stale-sidor bär ändå cellens text: ${leaky.slice(0, 5).join(' · ')}`] : []),
       '',
     ].join('\n');
     appendFileSync(process.env.GITHUB_STEP_SUMMARY, md);

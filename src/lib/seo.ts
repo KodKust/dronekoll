@@ -232,7 +232,8 @@ export function buildFaq(page: PageEntry, opts: { interactiveMap?: boolean } = {
   const reg = loadRegulators()[page.iso.toUpperCase()];
   const items: FaqItem[] = [];
 
-  // 1. Behörighet/licens
+  // 1. Behörighet/licens. På en inaktuell sida är namnet landets eget
+  //    (model.ts staleSafeContent), även i FAQPage-schemat.
   if (c.dronePilotCredentialName && reg) {
     const easa = page.iso.toUpperCase() !== 'GB' && /EASA|2019\/947/i.test(c.regulatoryBase ?? '');
     items.push({
