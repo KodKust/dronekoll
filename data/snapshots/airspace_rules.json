@@ -2,9 +2,9 @@
   "version": "2026-09-06",
   "zones": {
     "AT:ATZ": {
-      "rule": "Bedingte Zone (ATZ), oft bei Großveranstaltungen. Ein Flug ist nur mit einer Betriebsbewilligung der Austro Control GmbH für diese Zone erlaubt — bescheidpflichtig. Eine Dronespace-Flugplanaktivierung bestätigt diese Bewilligung NICHT.",
+      "rule": "Zone rund um einen Flugplatz oder Hubschrauberlandeplatz (ATZ). Während der Betriebszeiten des Flugplatzes ist ein Flug nur mit einer Betriebsgenehmigung der Austro Control GmbH zulässig. Bei Hubschrauberlandeplätzen ist zu erwarten, dass sie ganztägig in Betrieb sind. Die Betriebszeiten sind vor dem Flug zu erfragen: in der AIP, in NOTAMs sowie beim Flugplatzhalter bzw. bei der Flugplatzbetriebsleitung. In den Flugplatzzonen Graz, Innsbruck, Klagenfurt, Salzburg und Wien ist eine Betriebsbewilligung der Austro Control GmbH erforderlich. An einzelnen Militärflugplätzen ist stattdessen die Zustimmung der örtlich zuständigen Militärflugleitung nötig. Was gilt, steht in den Angaben der Zone. Eine Dronespace-Flugplanaktivierung bestätigt diese Bewilligung NICHT.",
       "source": "Austro Control — UAS-Geozonen (dronespace.at)",
-      "verified": "2026-08-01"
+      "verified": "2026-12-24"
     },
     "AT:CTR": {
       "rule": "Kontrollzone (CTR). Der Betrieb von unbemannten Luftfahrzeugen ist innerhalb von Kontrollzonen nur mit Zustimmung der in Betracht kommenden Flugverkehrskontrollstelle zulässig. Die Zustimmung für die zivilen Kontrollzonen holst du über die Flugplanabgabe im Austro Control Dronespace System ein; UAS mit einer höchstzulässigen Startmasse von weniger als 250 g, die bis zu einer maximalen Flughöhe von 30 Meter über Grund genutzt werden, sind von dieser Zustimmungspflicht in den zivilen Kontrollzonen ausgenommen. Bei den militärischen Kontrollzonen Langenlebarn und Zeltweg ist die Zustimmung der örtlich zuständigen Militärflugleitung einzuholen — dort gilt die 250-g-Ausnahme nicht. Betriebszeiten und zonenspezifische Vorgaben stehen in der AIP und in den Angaben der Zone.",
@@ -22,9 +22,9 @@
       "verified": "2026-08-01"
     },
     "AT:RSTA": {
-      "rule": "Flugbeschränkungsgebiet (RSTA), bescheidpflichtig. Ein Flug ist nur mit einer Betriebsbewilligung der Austro Control GmbH für Flugbeschränkungsgebiete erlaubt. Eine Dronespace-Flugplanaktivierung bestätigt diese Bewilligung NICHT.",
+      "rule": "Flugbeschränkungsgebiet (RSTA). Ein Flug ist nur mit Bewilligung oder Zustimmung der zuständigen Stelle erlaubt. Welche das ist, steht in den Angaben der Zone: bei vielen Gebieten der Bundesminister für Landesverteidigung, bei anderen die Austro Control GmbH (z. B. Wien, LO R 15). In den Sicherheitszonen der Militärflugplätze ist die Zustimmung der Militärflugleitung nötig. Einige Gebiete sind nur zeitweise aktiv und werden per NOTAM aktiviert; dann ist der Flug verboten. Eine Dronespace-Flugplanaktivierung bestätigt eine solche Bewilligung NICHT.",
       "source": "Austro Control — UAS-Geozonen (dronespace.at)",
-      "verified": "2026-08-01"
+      "verified": "2026-12-24"
     },
     "AT:TMA": {
       "rule": "Militärischer Nahkontrollbezirk (MTMA) Langenlebarn bzw. Zeltweg — freigabepflichtig. Der Zonentext von Austro Control lautet: «Holen Sie eine Zustimmung der örtlich zuständigen Militärflugleitung ein» (Militärflugleitung Langenlebarn bzw. Militärflugleitung Zeltweg). Rechtsgrundlage laut Datensatz: Luftverkehrsregeln 2014 i.d.g.F., § 18b Abs. 6. Der Nahkontrollbezirk beginnt laut Datensatz erst mehrere hundert Meter über Grund — die genaue Unter- und Obergrenze steht in den Angaben der Zone.",
@@ -67,9 +67,9 @@
       "verified": "2026-08-08"
     },
     "CH:P": {
-      "rule": "Flugplatz-Kernzone. Laut BAZL sind hier alle Drohnen unabhängig vom Gewicht ohne Bewilligung verboten. Strengste Zone rund um Schweizer Flugplätze — halte dich fern.",
+      "rule": "Flugplatzperimeter oder besonders empfindliche Anlage. Laut BAZL sind hier alle Drohnen unabhängig vom Gewicht ohne Bewilligung verboten. Um welche Art von Gebiet es sich handelt, steht in den Angaben der Zone — halte dich fern.",
       "source": "BAZL — Einschränkungen für Drohnen (geo.admin.ch)",
-      "verified": "2026-08-01"
+      "verified": "2026-12-24"
     },
     "CH:RSTA": {
       "rule": "Naturschutzgebiet mit Drohneneinschränkung (BAZL-Kategorie «Natur»). Die Drohnenkarte des BAZL hält für diese Gebiete fest: «Der Betrieb von unbemannten Luftfahrzeugen ist verboten.» Das Verbot gilt dauerhaft und für alle Drohnen, unabhängig vom Gewicht. Ausnahmebewilligungen können bei der zuständigen — meist kantonalen — Fachstelle beantragt werden; welche Stelle das ist und wie viel Vorlauf sie verlangt, steht in den Angaben der Zone.",
@@ -357,14 +357,14 @@
       "verified": "2026-03-27"
     },
     "EE:ATZ": {
-      "rule": "Lennuvälja liiklustsoon (ATZ), tingimuslik (CONDITIONAL) tsoonitüüp. Droonilend eeldab tavaliselt kooskõlastamist lennuväljaga, sest tegevus võib mõjutada teisi õhusõidukeid. Kontrolli tsooni tingimusi äpist enne lendu.",
-      "source": "EANS / Transpordiamet droonikaart (utm.eans.ee) — ED-269 CONDITIONAL",
-      "verified": "2026-08-01"
+      "rule": "Lennuvälja liiklustsoon (ATZ) — Kuressaare, Pärnu ja Kärdla. Enne lendu tuleb kohaliku lennujuhtimisüksuse tööajal küsida lennuinformaatorilt teavet mehitatud õhusõidukite kohta. Kuressaares on üle 40 m kõrgusel vaja erikategooria käitamisluba või koostöökokkulepet. Loe tsooni teadet äpist enne lendu.",
+      "source": "EANS / Transpordiamet droonikaart (utm.eans.ee)",
+      "verified": "2026-12-24"
     },
     "EE:CTR": {
-      "rule": "CTR-tüüpi tsoonid: lennuväljade lähialad, ajutised NOTAM-põhised ohualad ja õhusõidukite treeningalad. Droonilennuks on tavaliselt vaja luba lennujuhtimiselt või tegevusluba tsoonis määratud kõrgusest kõrgemal. Kontrolli tsooni teadet äpist enne lendu.",
+      "rule": "Lennuväljade lähialad (CTR). Avatud kategoorias tohib lennata kuni tsooni teates märgitud kõrguseni. Kõrgemal on vaja erikategooria käitamisluba või tsooni teates nimetatud kokkulepet. Kui piirang algab maapinnalt, kehtib see igal kõrgusel. Kopteriplatside tsoonides (EEGZ22–EEGZ25) on Tallinna lennujuhtimistorni luba vaja ka sellest madalamal. Loe tsooni teadet äpist enne lendu.",
       "source": "EANS / Transpordiamet droonikaart (utm.eans.ee) — ED-269 CTR-rühm",
-      "verified": "2026-08-01"
+      "verified": "2026-12-24"
     },
     "EE:DNGA": {
       "rule": "Ohuala (DNGA): NOTAM-iga AKTIVEERITUD ohuala, kus toimub laske- või õppetegevus. Kontrolli kehtivaid NOTAM-eid ja ala aktiivsust enne lendu; ära lenda alale selle aktiivsuse ajal.",
@@ -387,9 +387,9 @@
       "verified": "2026-08-22"
     },
     "EE:RSTA": {
-      "rule": "RSTA-tsoonid hõlmavad UAS-piirangutsoone ja endisi ICAO piirangualasid — nt piirivöönd, looduskaitsealad, vanglad. Droonilennuks on tavaliselt vaja kirjalik luba vastutavalt asutuselt (Kaitsevägi, PPA, Keskkonnaamet, Kaitsepolitsei või Päästeamet). Täpne kontakt on tsooni teates.",
-      "source": "EANS / Transpordiamet droonikaart (utm.eans.ee) — ED-269 RSTA",
-      "verified": "2026-08-01"
+      "rule": "RSTA-tsoonid hõlmavad UAS-piirangutsoone ja endisi ICAO piirangualasid — nt piirivöönd, looduskaitsealad, vanglad. Droonilennuks on tavaliselt vaja kirjalik luba vastutavalt asutuselt (Kaitsevägi, PPA, Keskkonnaamet, Kaitsepolitsei või Päästeamet). Kontaktaadress on tavaliselt tsooni teates. Lennujaamade tsoonides EEGZ2, EEGZ7, EEGZ10, EEGZ13 ja EEGZ16 on vaja erikategooria käitamisluba, mille annab Transpordiamet; selle kontakti tsooni teates ei ole. Tsoonis EEGZ1 tohib lennata ainult lennujaama vajaduste ja Tallinna Lennujaama kehtestatud korra järgi; küsi lennujaamalt (info@tll.aero).",
+      "source": "EANS / Transpordiamet droonikaart (utm.eans.ee) — ED-269 RSTA · Transpordiamet — erikategooria (transpordiamet.ee)",
+      "verified": "2026-12-24"
     },
     "EFD_FI": {
       "rule": "Vaara-alue (EFD) AIS Finland eAIP ENR 5.1:n mukaan: määritellyn kokoinen ilmatila, jossa voi tiettyinä aikoina esiintyä ilma-aluksille vaarallista toimintaa — esimerkiksi miehittämätöntä ilmailua, purjelentoa tai muuta usein toistuvaa harrasteilmailua. Joillakin alueilla esiintyy myös sotilastoimintaa. Alueet aktivoidaan NOTAMilla: tarkista aktivointitilanne aina ais.fi-sivulta tai NOTAM-näkymästä ennen lentoa ja koordinoi lento alueella toimivan tahon kanssa.",
@@ -463,9 +463,9 @@
       "verified": "2026-08-08"
     },
     "FI:GRON_NATUR_FI": {
-      "rule": "Natura 2000 -alue (SAC luontodirektiivin tai SPA lintudirektiivin mukaan); aineisto Sykeltä (Suomen ympäristökeskus). Se, että alue kuuluu Natura 2000 -verkostoon, ei sinänsä kerro, onko dronen lennättäminen siellä sallittua. Luonnonsuojelualueilla, kuten kansallispuistoissa, voi olla rajoitusalueita, joilla liikkuminen on kielletty ainakin osan vuodesta; liikkumiskielto voi olla myös pysyvä ja ympärivuotinen, ja se koskee myös pudonneen dronen noutamista. Rajoitukset löytyvät kohteiden kartoilta sekä järjestyssäännöstä — tarkista ne Metsähallitukselta ennen lentoa. Herkintä on muutto- ja pesintäaika, maaliskuun alusta lokakuun loppuun.",
-      "source": "Syke (Suomen ympäristökeskus) — Natura 2000, INSPIRE-aineisto; Metsähallitus",
-      "verified": "2026-08-08"
+      "rule": "Natura 2000 -alue (SAC luontodirektiivin tai SPA lintudirektiivin mukaan); aineisto Sykeltä (Suomen ympäristökeskus). Se, että alue kuuluu Natura 2000 -verkostoon, ei sinänsä kerro, onko dronen lennättäminen siellä sallittua. Luonnonsuojelualueilla, kuten kansallispuistoissa, voi olla rajoitusalueita, joilla liikkuminen on kielletty ainakin osan vuodesta; liikkumiskielto voi olla myös pysyvä ja ympärivuotinen, ja se koskee myös pudonneen dronen noutamista. Saaristomeren kansallispuistossa järjestyssääntö kieltää miehittämättömien ilma-alusten (droonit) lennättämisen osassa saaria: ympäri vuoden esimerkiksi Jurmon länsiosassa ja Trunsön, Sandholmin, Borstön ja Grimsörarnan rajoitusosissa, joillakin muilla saarilla vain osan vuotta, usein 1.4.–31.7. Rajoitukset löytyvät kohteiden kartoilta sekä järjestyssäännöstä — tarkista ne Metsähallitukselta ennen lentoa. Herkintä on muutto- ja pesintäaika, maaliskuun alusta lokakuun loppuun.",
+      "source": "Syke (Suomen ympäristökeskus) — Natura 2000, INSPIRE-aineisto; Metsähallitus — Saaristomeren kansallispuiston järjestyssääntö (2025)",
+      "verified": "2026-12-24"
     },
     "FI:HEMS_FI": {
       "rule": "UAS-vyöhyke sairaala-alueella. Traficom on perustanut vyöhykkeen arkaluonteisuuden perusteella (SENSITIVE) ja luokittelee sen REQ_AUTHORISATION-vyöhykkeeksi — lennättäminen vyöhykkeellä vaatii luvan. Vyöhykkeestä vastaava viranomainen on Traficom: tarkista vyöhykkeen ehdot äläkä lennä ilman vyöhykkeen edellyttämää lupaa.",
@@ -663,9 +663,9 @@
       "verified": "2026-08-08"
     },
     "IS:RSTA": {
-      "rule": "Þú ert innan skilgreinds drónabannsvæðis (RSTA) hjá Samgöngustofu — oftast lögreglu-, sendiráðs-, fangelsis-, virkjunar- eða flugvallarsvæði. Flug er óheimilt án leyfis frá ábyrgu yfirvaldi. Friðlýst svæði eru að langmestu leyti EKKI í þessu lagi. Fimm þeirra (Mývatn, Snæfellsjökull, Dimmuborgir, Grótta og Skútustaðagígar) eru nú teiknuð eftir friðlýsingarmörkum Náttúruverndarstofnunar. Á 27 friðlýstum svæðum sem Náttúruverndarstofnun telur upp í reglum sínum (15 allt árið, m.a. Gullfoss, Geysir, Goðafoss, Skógafoss, Dyrhólaey og Látrabjarg; 11 frá 1. maí til 15. september; Friðlandið að Fjallabaki 15. júní–15. september) er flug dróna óheimilt og stofnunin veitir einungis leyfi í atvinnuskyni — ekki fyrir tómstundaflug. Á öðrum friðlýstum svæðum fer leyfisskylda eftir reglum viðkomandi svæðis; flettu upp reglum svæðisins áður en þú flýgur.",
-      "source": "Samgöngustofa (ICETRA) — RSTA drónabannsvæði, LMÍ kort (uppfært vikulega) · Náttúruverndarstofnun — reglur um notkun dróna á friðlýstum svæðum",
-      "verified": "2026-09-05"
+      "rule": "Þú ert innan skilgreinds drónabannsvæðis (RSTA) hjá Samgöngustofu — oftast lögreglu-, sendiráðs-, fangelsis-, virkjunar- eða flugvallarsvæði. Flug er óheimilt án leyfis frá ábyrgu yfirvaldi. Friðlýst svæði eru að langmestu leyti EKKI í þessu lagi. Fimm þeirra (Mývatn, Snæfellsjökull, Dimmuborgir, Grótta og Skútustaðagígar) eru nú teiknuð eftir friðlýsingarmörkum Náttúruverndarstofnunar. Á 27 friðlýstum svæðum sem Náttúruverndarstofnun telur upp í reglum sínum (15 allt árið, m.a. Gullfoss, Geysir, Goðafoss, Skógafoss, Dyrhólaey og Látrabjarg; 11 frá 1. maí til 15. september; Friðlandið að Fjallabaki 15. júní–15. september) er flug dróna óheimilt og stofnunin veitir einungis leyfi í atvinnuskyni — ekki fyrir tómstundaflug. Í Gróttu gilda nýjar reglur (nr. 810/2026): flug ómannaðra loftfara er óheimilt í friðlandinu á varptíma (1. maí – 31. júlí), en stofnunin telur Gróttu enn upp með banni til 15. september. Friðlandið nær nú einnig yfir Seltjörn, sem er ekki teiknuð hér. Í Vatnajökulsþjóðgarði gilda sérreglur um dróna: sums staðar þarf leyfi landvarðar, t.d. við Drekagil, Snæfell og Laka, við Jökulsárlón og Fellsfjöru er bannað að fljúga 15. apríl – 15. júlí (utan þess tíma aðeins leyft á ákveðnum tímum dags) og í Skaftafelli, Jökulsárgljúfrum og Öskju er tómstundaflug bannað með fáum undantekningum. Sjá vatnajokulsthjodgardur.is. Á öðrum friðlýstum svæðum fer leyfisskylda eftir reglum viðkomandi svæðis; flettu upp reglum svæðisins áður en þú flýgur.",
+      "source": "Samgöngustofa (ICETRA) — RSTA drónabannsvæði, LMÍ kort (uppfært vikulega) · Náttúruverndarstofnun — reglur um notkun dróna á friðlýstum svæðum · auglýsing nr. 810/2026 (Grótta) · Vatnajökulsþjóðgarður",
+      "verified": "2026-12-24"
     },
     "IS:DNGA": {
       "rule": "Hættusvæði (D) samkvæmt AIP Íslands ENR 5.1. Svæðið er ekki alltaf virkt — virknitími og skilyrði koma fram í upplýsingum svæðisins, t.d. BID12 Mosfellsbær: «Svæðið er einungis virkt þegar flugturninn í Reykjavík hefur samþykkt listflug í svæðinu. Virkjun svæðisins er auglýst með BIRK ATIS á 128.100 MHZ eða í síma +354 424 4049.»",
@@ -688,14 +688,14 @@
       "verified": "2026-09-02"
     },
     "LU:ATZ": {
-      "rule": "Zone conditionnelle (ATZ) — les six secteurs A1 de l'aéroport du Findel et les hélistations d'hôpitaux. Chaque vol doit être notifié par courrier électronique au moins 24 heures avant le début du vol : à l'ANA pour les secteurs du Findel, et aux destinataires désignés pour chaque hélistation (par exemple Hôpitaux Robert Schuman et Luxembourg Air Rescue) — l'adresse figure dans les informations de la zone (règlement ministériel du 16 décembre 2020, art. 4 à 7, 9 et 11 pour les secteurs du Findel, art. 16 à 25 pour les hélistations). Sans notification dans ce délai, le vol n'est pas conforme.",
+      "rule": "Zone conditionnelle (ATZ) — les six secteurs A1 de l'aéroport du Findel, les hélistations d'hôpitaux et deux zones du Findel soumises à autorisation préalable de l'ANA (art. 8 et 10 : demande au moins 10 jours ouvrables avant le vol). Dans les secteurs et les hélistations, chaque vol doit être notifié par courrier électronique au moins 24 heures avant le début du vol : à l'ANA pour les secteurs du Findel, et aux destinataires désignés pour chaque hélistation (par exemple Hôpitaux Robert Schuman et Luxembourg Air Rescue) — ils sont indiqués dans l'article correspondant (règlement ministériel du 16 décembre 2020, art. 4 à 7, 9 et 11 pour les secteurs du Findel, art. 16 à 25 pour les hélistations). Sans notification dans ce délai, le vol n'est pas conforme. Dans toutes ces zones, même avec un drone de moins de 250 g, le pilote à distance doit disposer d'une attestation de formation valable (UAS.OPEN.020, paragraphe 4 (b)). Dans les secteurs et les hélistations, les vols de nuit sont interdits sauf autorisation préalable de l'ANA (Findel) ou de la DAC (hélistations), à demander au moins 10 jours ouvrables avant, et le pilote atterrit dès qu'un aéronef habité s'approche. Le début et la fin des activités sont à notifier par téléphone dans les zones des art. 5, 7 et 11 et aux hélistations. Au Findel, la notification ou la demande indique aussi le numéro de série de l'UAS depuis le 2 novembre 2026.",
       "source": "Règlement ministériel du 16 décembre 2020 (Legilux) · DAC Luxembourg — geoportail.lu/zones (CC0)",
-      "verified": "2026-09-02"
+      "verified": "2026-12-24"
     },
     "LU:CTR": {
-      "rule": "Zone d'approche de l'aéroport de Luxembourg — vol de drones soumis à autorisation de l'Administration de la Navigation Aérienne (ANA). Consultez g-o.lu/uas avant de voler.",
+      "rule": "Zone d'approche de l'aéroport de Luxembourg — vol de drones soumis à autorisation de l'Administration de la Navigation Aérienne (ANA). Consultez g-o.lu/uas avant de voler. Si cette page est indisponible, le texte du règlement ministériel du 16 décembre 2020 est publié sur Legilux.",
       "source": "DAC/ANA Luxembourg — geoportail.lu/zones (CC0)",
-      "verified": "2026-08-01"
+      "verified": "2026-12-24"
     },
     "LU:P": {
       "rule": "Zone interdite au vol de drones (ex. stades, aérodromes locaux, zones militaires), définie par la DAC. Consultez g-o.lu/uas pour connaître les conditions d'accès aux zones géographiques UAS avant de voler.",
@@ -703,9 +703,9 @@
       "verified": "2026-08-01"
     },
     "LU:RSTA": {
-      "rule": "Zone soumise à autorisation préalable (ex. prisons, Palais grand-ducal, sites sensibles). Le vol de drones y nécessite une autorisation de l'autorité compétente — consultez g-o.lu/uas pour la procédure.",
+      "rule": "Zone soumise à autorisation préalable (ex. prisons, Palais grand-ducal, sites sensibles). Le vol de drones y nécessite une autorisation de l'autorité compétente — consultez g-o.lu/uas pour la procédure. Si cette page est indisponible, le texte du règlement ministériel du 16 décembre 2020 est publié sur Legilux.",
       "source": "DAC Luxembourg — geoportail.lu/zones (CC0)",
-      "verified": "2026-08-01"
+      "verified": "2026-12-24"
     },
     "MIL_FI": {
       "rule": "Puolustusvoimien alue — pysyvä tai tilapäinen rajoitusalue. Pysyvien ja tilapäisten rajoitusalueiden sisällä lennättäminen on kiellettyä ilman erillistä lupaa Puolustusvoimilta. Lisäksi maanpuolustukseen liittyvien harjoitusten, varikkojen tai muun toiminnan kuvaaminen on kiellettyä ilman erillistä lupaa, jota tulee hakea Pääesikunnalta — kielto koskee myös kartalla näkyvien vyöhykkeiden ulkopuolisia kohteita. Ilmakuvauslupaa haetaan osoitteesta puolustusvoimat.fi/ilmakuvauslupa.",
@@ -1013,9 +1013,9 @@
       "verified": "2026-09-01"
     },
     "SE:SE_NP": {
-      "rule": "Start- och landningsförbud kan gälla enligt nationalparkens föreskrifter. För flygning inom restriktionsområde upprättat över en nationalpark krävs separat ansökan till Länsstyrelsen om undantagstillstånd. Även med tillstånd gäller samma avståndsregler som vanligt i öppen kategori.",
-      "source": "Transportstyrelsen — Drönarflygguiden · Naturvårdsverket",
-      "verified": "2026-08-09"
+      "rule": "Start- och landningsförbud kan gälla enligt nationalparkens föreskrifter, och några parker förbjuder själva flygningen. Fulufjället: förbjudet att landa och att flyga lägre än 610 meter över marken. Färnebofjärden: förbjudet att flyga närmare marken än 300 meter och att starta eller landa, hela året. Garphyttan: förbjudet att köra med drönare. Tiveden: förbjudet att köra drönare eller liknande. Fler parker kan ha egna förbud — läs parkens föreskrifter före flygning. För flygning inom restriktionsområde upprättat över en nationalpark krävs separat ansökan till Länsstyrelsen om undantagstillstånd. Även med tillstånd gäller samma avståndsregler som vanligt i öppen kategori.",
+      "source": "Transportstyrelsen — Drönarflygguiden · Naturvårdsverket — NFS 2014:16 (Färnebofjärden) och NFS 2002:21 (Fulufjället), sverigesnationalparker.se",
+      "verified": "2026-12-24"
     },
     "SE:SE_NR": {
       "rule": "Start- och landningsförbud kan råda i naturreservat. Det är Länsstyrelsen som beslutar om tillstånd för start och landning — en ansökan kan därför behöva skickas dit. Är du osäker på vad som gäller, kontakta berörd länsstyrelse.",
@@ -1043,14 +1043,14 @@
       "verified": "2026-08-09"
     },
     "SFRA_DC": {
-      "rule": "Washington DC Special Flight Rules Area (14 CFR part 93, subpart V): a 30 NM ring around the DCA VOR/DME as the FAA describes it (14 CFR 93.335 writes '30-mile radius'). Inside the 15 NM Flight Restricted Zone unmanned aircraft are prohibited without specific FAA authorization; between 15 and 30 NM recreational flying is allowed under 49 USC 44809 and the conditions of the NOTAM, and Part 107 flying under the operator's certificate, exemption or waiver. Read the current NOTAM before you fly.",
-      "source": "FAA — 14 CFR 93 subpart V (DC SFRA / FRZ) + FAA DC No Drone Zone NOTAM",
-      "verified": "2026-09-02"
+      "rule": "Washington DC Special Flight Rules Area (14 CFR part 93, subpart V): a 30 NM ring around the DCA VOR/DME as the FAA describes it (14 CFR 93.335 writes '30-mile radius'). Inside the 15 NM Flight Restricted Zone unmanned aircraft are prohibited without specific FAA authorization. Between 15 and 30 NM recreational flying is allowed under 49 USC 44809 only if every condition of FAA NOTAM FDC 5/7224 is met: the drone is registered and marked and weighs less than 55 lb (24.9 kg) with everything attached; you fly at or below 400 ft above the ground, within visual line of sight and in visual weather (VMC); you never fly at night (14 CFR 1.1: from the end of evening civil twilight to the beginning of morning civil twilight); and you give way to manned aircraft. Non-recreational flying needs Part 107 or the operator's FAA exemption, certificate of authorization or waiver. Read the current NOTAM before you fly.",
+      "source": "FAA — 14 CFR 93 subpart V (DC SFRA / FRZ) + NOTAM FDC 5/7224 (UAS special security instructions, permanent since 2025-09-03)",
+      "verified": "2026-12-24"
     },
     "SI:ATZ": {
-      "rule": "Prometna cona letališča (ATZ). Za let z dronom je praviloma potrebna predhodna najava oziroma dovoljenje pristojnega letališča (TWR/AFIS) — preverite pogoje za posamezno cono.",
-      "source": "CAA Slovenija — geografske omejitve UAS (caa.si)",
-      "verified": "2026-08-01"
+      "rule": "Cona okoli letališča, heliporta ali vzletišča (ATZ). Operacije z droni so tu v odprti in posebni kategoriji prepovedane: na letališčih brez letališke kontrole v radiju 2600 metrov od obeh pragov vzletno-pristajalne steze in v pasu 2600 metrov vzporedno od njene središčne črte, na heliportih znotraj radija 1850 metrov, na vzletiščih znotraj radija 500 metrov. Prepoved ne velja, če operator pridobi predhodno odobritev obratovalca letališča, heliporta oziroma vzletišča; sama najava ne zadošča. Na heliportih mora imeti operator v odprti kategoriji tudi certifikat usposobljenosti za podkategorijo A2. Krog na zemljevidu je približen: uradno območje lahko ponekod sega tudi zunaj njega, zlasti ob podaljšku steze.",
+      "source": "Uredba, Uradni list RS, št. 39/24, 13. člen · CAA Slovenija — geografske omejitve UAS (caa.si)",
+      "verified": "2026-12-24"
     },
     "SI:CTR": {
       "rule": "Nadzorovana cona (CTR), npr. okoli Ljubljane. V odprti kategoriji je let z dronom prepovedan znotraj 5 km od referenčne točke letališča (ARP); v preostalem delu CTR je prepovedan na višini 50 m ali več. V posebni kategoriji je potrebna predhodna odobritev izvajalca služb zračnega prometa (Uredba, Ur. l. RS 39/24, 13. člen).",
@@ -1082,20 +1082,25 @@
       "source": "Dopravný úrad SR — Riadené okrsky CTR a Postup koordinácie UAS v CTR (letectvo.nsat.sk) · LPS SR — gis.lps.sk",
       "verified": "2026-09-05"
     },
+    "SK:ATZ": {
+      "rule": "Okrsok letiska (ATZ). V rámci jeho horizontálnych a vertikálnych hraníc možno vykonať let bezpilotného lietadla alebo bezpilotného leteckého systému len po koordinácii s prevádzkovateľom daného letiska. Pilot na diaľku vykoná let pri zachovaní priameho vizuálneho kontaktu (VLOS) a je povinný dať prednosť lietadlu s posádkou na palube.",
+      "source": "Dopravný úrad SR — rozhodnutie č. 1/2024, druhá časť, čl. 1 (letectvo.nsat.sk)",
+      "verified": "2026-12-24"
+    },
     "SK:D": {
       "rule": "Nebezpečné priestory (D) — AIP SR ENR 5.1.4 publikuje dva. LZD1 Sklené: kruh s polomerom 1 km so stredom v bode 484417N 0184952E, 6 500 ft AMSL / GND; «Aktivovaný: MON-THU: 0500-1100 (0400-1000), 1200-1700 (1100-1600); FRI: 0500-1100 (0400-1000), 1200-1300 (1100-1200); EXC HOL» — «Likvidácia vojenskej nevybuchnutej munície. Odporúčané opatrenie: vyhnúť sa». LZD2 Slovnaft: kruh s polomerom 300 m so stredom v bode 480629N 0171138E, 1 500 ft AMSL / GND; «Aktivovaný: H24» — «Ropná rafinéria. Vypúšťanie plynov. Nebezpečenstvo výbuchu.»; AIP dodáva: «Kvôli vyhnutiu sa nebezpečnému priestoru sa všetkým štandardným prístrojovým odletom z RWY 22 AD LZIB odporúča dodržiavať nominálnu trať.» Časové údaje sú uvedené tak, ako ich publikuje AIP, vrátane údajov v zátvorkách. Podľa AIP SR ENR 5.1.1.3 je nebezpečný priestor vymedzený vzdušný priestor, v ktorom sa môžu v určenom čase vykonávať činnosti nebezpečné pre let lietadla. Doba činnosti a povaha nebezpečenstva sú uvedené pri každom priestore — prečítajte si ich pred letom a skontrolujte aktuálne NOTAM.",
       "source": "LPS SR, š. p. — AIP SR ENR 5.1.4 (AIP_SR_EFF_03SEP2026, aim.lps.sk)",
       "verified": "2026-09-05"
     },
     "SK:P": {
-      "rule": "Zakázaná zóna (P), napr. vojenský priestor (MOSR) alebo PUAS-zóna — ako zákaz dronov v okruhu 5 km okolo letiska M. R. Štefánika (PUAS0103M). Platnosť je väčšinou trvalá; niektoré zóny platia len počas uvedeného obdobia. Do tejto kategórie patria aj zakázané priestory, ktoré v AIP SR ENR 5.1.2 publikuje LPS SR, š. p.: LZP1 Mochovce a LZP29 Jaslovské Bohunice (jadrové elektrárne, 5 000 ft AMSL / GND) a LZP23 Šaľa (chemický závod, 4 000 ft AMSL / GND) — kruh s polomerom 2 km, H24. Podľa AIP SR ENR 5.1.1.1 je zakázaný priestor vymedzený vzdušný priestor, v ktorom je letová činnosť zakázaná.",
+      "rule": "Zakázaná zóna (P), napr. vojenský priestor (MOSR) alebo PUAS-zóna. Zákaz okolo letiska M. R. Štefánika je teraz v obmedzenej zóne RUAS098M (3 km). Platnosť je väčšinou trvalá; niektoré zóny platia len počas uvedeného obdobia. Do tejto kategórie patria aj zakázané priestory, ktoré v AIP SR ENR 5.1.2 publikuje LPS SR, š. p.: LZP1 Mochovce a LZP29 Jaslovské Bohunice (jadrové elektrárne, 5 000 ft AMSL / GND) a LZP23 Šaľa (chemický závod, 4 000 ft AMSL / GND) — kruh s polomerom 2 km, H24. Podľa AIP SR ENR 5.1.1.1 je zakázaný priestor vymedzený vzdušný priestor, v ktorom je letová činnosť zakázaná.",
       "source": "Dopravný úrad SR — zóny PUAS (letectvo.nsat.sk); LPS SR, š. p. — AIP SR ENR 5.1.2 (aim.lps.sk)",
-      "verified": "2026-09-05"
+      "verified": "2026-12-24"
     },
     "SK:RSTA": {
-      "rule": "Obmedzená zóna (RSTA) — dve rodiny s rôznymi adresátmi; podmienky sú vždy uvedené v údajoch zóny. (1) Priestory RUAS Dopravného úradu s trvalou platnosťou: let UAS je povolený iba na základe predchádzajúceho súhlasu — pri väčšine zón Ministerstva obrany Slovenskej republiky (žiadosť na MOSR.UAS@mod.gov.sk najmenej 20 pracovných dní vopred; UAS musí byť vybavený systémom diaľkovej identifikácie), pri ostatných správcu príslušného chráneného objektu. (2) Priestory R publikované v AIP SR ENR 5.1 (LPS SR): podmienka je uvedená pri každom priestore — spravidla súhlas AMC alebo príslušného vojenského stanovišťa, s lehotou a spojením podľa AIP. LZR55: «Vstup len so súhlasom AMC, TEL: +421/960/46 22 31. Žiadosť o povolenie sa predkladá najmenej 30 minút vopred v slovenskom jazyku.» LZR225/LZR314/LZR315: «Vstup len so súhlasom stanovišťa MIL TWR …; súhlas musí byť získaný minimálne 3 minúty vopred na … FREQ …». Pri priestoroch spravovaných AMC (napr. LZR24) je plánovaná doba činnosti dostupná v správe AUP/UUP a skutočná doba činnosti od príslušného stanovišťa ATS.",
-      "source": "Dopravný úrad SR — zemepisné oblasti UAS (KML 2026-08) · MO SR — žiadosť o súhlas · AIP SR ENR 5.1 (AIP_SR_EFF_03SEP2026)",
-      "verified": "2026-09-05"
+      "rule": "Obmedzená zóna (RSTA) — dve rodiny s rôznymi adresátmi; podmienky sú vždy uvedené v údajoch zóny. (1) Priestory RUAS Dopravného úradu s trvalou platnosťou: let UAS je povolený iba na základe predchádzajúceho súhlasu — kto ho udeľuje, uvádza zóna: pri väčšine zón príslušný kritický subjekt (formulár a prehľad zón podľa rozhodnutia ministra dopravy SR č. 146/2026 zverejňuje Ministerstvo vnútra SR na minv.sk; podanie žiadosti automaticky neznamená udelenie súhlasu), pri vojenských zónach Ministerstvo obrany Slovenskej republiky (žiadosť na MOSR.UAS@mod.gov.sk najmenej 20 pracovných dní vopred; UAS musí byť vybavený systémom diaľkovej identifikácie), pri ostatných správca príslušného chráneného objektu. (2) Priestory R publikované v AIP SR ENR 5.1 (LPS SR): podmienka je uvedená pri každom priestore — spravidla súhlas AMC alebo príslušného vojenského stanovišťa, s lehotou a spojením podľa AIP. LZR55: «Vstup len so súhlasom AMC, TEL: +421/960/46 22 31. Žiadosť o povolenie sa predkladá najmenej 30 minút vopred v slovenskom jazyku.» LZR225/LZR314/LZR315: «Vstup len so súhlasom stanovišťa MIL TWR …; súhlas musí byť získaný minimálne 3 minúty vopred na … FREQ …». Pri priestoroch spravovaných AMC (napr. LZR24) je plánovaná doba činnosti dostupná v správe AUP/UUP a skutočná doba činnosti od príslušného stanovišťa ATS.",
+      "source": "Dopravný úrad SR — zemepisné oblasti UAS (KML 2026-08) · MO SR — žiadosť o súhlas · AIP SR ENR 5.1 (AIP_SR_EFF_03SEP2026) · MV SR — rozhodnutie č. 146/2026 (minv.sk)",
+      "verified": "2026-12-24"
     },
     "SK:PARAGLIDER": {
       "rule": "Priestor padákového a závesného lietania (AIP SR ENR 5.5.2.2). Mapová značka má podľa AIP SR «význam navigačnej výstrahy na vykonávanie padákového a závesného lietania» v kruhu s polomerom 1,5 NM od stredu vzletovej plochy, vertikálne od GND do hornej hranice vzdušného priestoru triedy G; «Táto navigačná výstraha platí od BMCT do EECT celoročne.» Pilotom sa odporúča obletieť priestor «vo vzdialenosti najmenej 1 NM od publikovaného priestoru». Prekrytie s TRA/R a ďalšie podmienky sú v údajoch zóny.",

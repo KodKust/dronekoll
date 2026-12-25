@@ -1,5 +1,5 @@
 {
-  "version": 272,
+  "version": 273,
   "touristContent": {
     "baseUrl": "https://dronekoll.com"
   },
@@ -6047,7 +6047,7 @@
       ],
       "importantNotes": [
         "Spletni tečaj usposabljanja in izpit A1/A3 sta vključena v ceno registracije operatorja pri CAA Slovenija — nista ločena brezplačna storitev.",
-        "Letenje nad naseljenimi območji zahteva dodatna dovoljenja",
+        "Letenje nad naseljenimi območji zahteva dodatna dovoljenja. Aplikacija ne prikazuje vseh območij CAA: manjkajo na primer varovalni pasovi daljnovodov, zapori, pristanišče, industrijska in vojaška območja — pred letom preverite uradno karto CAA Slovenija.",
         "Registracija operatorja stane 50,00 € pri spletni registraciji oziroma 70,00 € sicer, in v ceno sta vključena spletni tečaj usposabljanja ter izpit A1 in A3. Znesek 40,00 € velja za izpit A2 (Tarifa CAA, Uradni list RS, št. 38/17, 40/17 – popr., 202/20, 82/24, 80/25 in 1994/26).",
         "Triglavski narodni park ima omejitve za drone",
         "GDPR velja pri zajemanju prepoznavnih oseb"
@@ -6155,7 +6155,7 @@
         },
         {
           "title": "Ali lahko letiš tukaj?",
-          "body": "Uradne cone CAA neposredno na zemljevidu — letališča, prepovedane cone in omejitve po vsej Sloveniji, vključno s Triglavskim narodnim parkom. Poleg tega push-opozorilo, ko se približujejo zrakoplovi.",
+          "body": "Letališča, prepovedane cone, pozidana zemljišča in Triglavski narodni park na zemljevidu. Uradna karta CAA ima še druga območja. Poleg tega push-opozorilo, ko se približujejo zrakoplovi.",
           "tag": "Zračni prostor in opozorilo",
           "icon": "airplanemode_active",
           "iconColor": "448AFF",
@@ -10527,7 +10527,7 @@
       "lonMax": -6.0,
       "dataSourceName": "ANAC",
       "dataSourceUrl": "https://www.anac.pt/vPT/Generico/drones/legislacao_regulamentacao_uas/Paginas/LegislacaoeRegulamentacaoEspecifica.aspx",
-      "airspaceMapUrl": "https://dnt.anac.pt/",
+      "airspaceMapUrl": "https://www.anac.pt/vPT/Generico/drones/zona_proibidas_condicionadas/Paginas/Zonasproibidasoucondicionadas.aspx",
       "airspaceMapLabel": "Open ANAC UAS geozones map ↗",
       "primaryLinks": [
         {
@@ -10538,7 +10538,7 @@
         },
         {
           "title": "ANAC — Mapa de geozonas UAS",
-          "url": "https://dnt.anac.pt/"
+          "url": "https://www.anac.pt/vPT/Generico/drones/zona_proibidas_condicionadas/Paginas/Zonasproibidasoucondicionadas.aspx"
         },
         {
           "id": "anac_register",
@@ -10587,7 +10587,7 @@
         "Proibido sobrevoar órgãos de soberania, embaixadas e consulados, instalações militares, instalações das forças e serviços de segurança e estabelecimentos prisionais, salvo autorização da entidade responsável (Regulamento n.º 1093/2016 da ANAC, mantido em vigor pelo Decreto-Lei n.º 87/2021). O Parque Natural de Sintra-Cascais exige autorização do ICNF.",
         "Na categoria aberta, deve manter o drone dentro do seu próprio contacto visual direto, a olho nu (óculos/lentes de contacto são aceitáveis; binóculos ou ecrã não contam) — ou voar com a ajuda de um observador, mantendo uma comunicação clara e eficaz entre vocês em todos os momentos, para que possam juntos vigiar o espaço aéreo e evitar colisões. O modo «follow-me» é uma exceção separada, permitida até 50 m do piloto.",
         "Não sobrevoe aglomerações de pessoas. As regras aplicáveis a pessoas não envolvidas dependem da subcategoria, da marca de classe e das condições de operação; consulte a matriz oficial.",
-        "Não voe nas zonas de proteção de aeroportos e heliportos (CTR/ATZ) sem autorização — verifique as zonas no mapa da app e em dnt.anac.pt.",
+        "Não voe nas zonas de proteção de aeroportos e heliportos (CTR/ATZ) sem autorização — verifique as zonas no mapa da app e na página de zonas da ANAC (anac.pt).",
         "Voo noturno permitido na Categoria Aberta sem autorização da ANAC — ative uma luz verde intermitente no drone.",
         "Açores e Madeira: podem aplicar-se restrições regionais adicionais.",
         "Captação de imagens aéreas exige autorização prévia da Autoridade Aeronáutica Nacional (AAN) através da plataforma e-AAN — via exclusiva para levantamentos aéreos. O requerimento deve ser submetido com uma antecedência mínima de 10 dias antes do início da atividade; o período máximo a conceder é de 30 dias consecutivos (Guia Rápido e-AAN da AAN)."
@@ -10625,7 +10625,7 @@
           "items": [
             "Espaço aéreo verificado através das fontes da ANAC e NAV Portugal",
             "Fora da zona militar de Sintra ou de outras áreas restritas",
-            "Fora das zonas de aeroportos e heliportos (ver dnt.anac.pt)",
+            "Fora das zonas de aeroportos e heliportos (ver anac.pt)",
             "Seguro válido se o drone tiver mais de 900 g",
             "Registo de operador da ANAC e certificado A1/A3 no local",
             "Visibilidade e condições de luz suficientes (ao operar à noite, o drone tem ativada uma luz intermitente verde)",
@@ -11825,7 +11825,7 @@
           "sourceLabel": "EANS — Eesti droonikaart",
           "authority": "EANS / Transpordiamet",
           "bundled": "assets/airspace/ee-zones.geojson",
-          "defaultDescription": "Eesti ametlikud UAS-geotsoonid (EANS droonikaart) — lennuväljatsoonid, piirangualad, ohualad ja püsivad geotsoonid, uuendatakse iganädalaselt."
+          "defaultDescription": "Eesti ametlikud UAS-geotsoonid (EANS droonikaart) — lennuväljatsoonid, piirangualad, ohualad ja püsivad geotsoonid, uuendatakse iga päev."
         }
       ],
       "overlayInfo": {
@@ -11834,9 +11834,7 @@
           "Piirangualad (RSTA) — sh UAS-piirangutsoonid ja piiriala",
           "Ohualad (DNGA) ja keelualad (P)"
         ],
-        "notShown": [
-          "Lühiajalised piirangud — kontrolli NOTAM-eid äpis"
-        ],
+        "notShown": [],
         "source": "EANS / utm.eans.ee, uuendatakse iganädalaselt"
       }
     },
@@ -15711,7 +15709,7 @@
       ],
       "importantNotes": [
         "Itärajan (EFR100) vyöhyke on aktiivinen H24 — näkyy nyt kartalla",
-        "Traficomin UAS-vyöhykkeet ja Natura 2000 -alueet näkyvät kartalla",
+        "Traficomin UAS-vyöhykkeet ja Natura 2000 -alueet näkyvät kartalla. Ahvenanmaan omat luonnonsuojelualueet eivät näy kartalla. Esimerkiksi Karlbybådarnan suojelualueella Kökarissa oleskelu on kielletty koko vuoden, ja kielto koskee myös ylilentoa alle 500 metrin korkeudella.",
         "Talvella akkujen kapasiteetti heikkenee pakkasessa",
         "Yötön yö: pitkät lentoajat, mutta tarkista rajoitusalueet",
         "Tietosuojalainsäädäntö (GDPR) koskee tunnistettavien henkilöiden kuvaamista"
@@ -17007,7 +17005,7 @@
       ],
       "importantNotes": [
         "Sedan 1 januari 2026 är det straffbart att flyga en drönare på 250 g eller mer utan giltigt drönarkort — böter eller upp till sex månaders fängelse.",
-        "Naturreservat och nationalparker har ofta egna restriktioner — kontrollera Länsstyrelsen för det aktuella området.",
+        "Naturreservat och nationalparker har ofta egna restriktioner — kontrollera Länsstyrelsen för det aktuella området. Fågel- och sälskyddsområden visas inte på kartan: där kan det vara förbjudet att vistas under delar av året.",
         "Skyddsobjekt kan omfattas av tillträdes- och avbildningsförbud och kan även ligga i restriktionsområde. Kontrollera skyltning, beslut och aktuell luftrumsinformation för platsen.",
         "Alla som flyger drönare måste rapportera händelser där någon skadats allvarligt, en dödsolycka inträffat eller ett bemannat luftfartyg varit inblandat. Andra krav kan gälla för tillståndspliktig verksamhet. Transportstyrelsen uppmuntrar även frivillig rapportering av andra säkerhetshändelser.",
         "Försäkring rekommenderas starkt — vissa hemförsäkringar täcker drönarflygning, andra inte."
