@@ -1,5 +1,5 @@
 {
-  "version": 273,
+  "version": 275,
   "touristContent": {
     "baseUrl": "https://dronekoll.com"
   },
@@ -344,7 +344,58 @@
           "iconColor": "00E676"
         }
       ],
-      "dronePilotCredentialName": "Certificado piloto remoto"
+      "dronePilotCredentialName": "Certificado piloto remoto",
+      "excludeBboxes": [
+        {
+          "namn": "Franska Guyana 1",
+          "latMin": 2.4,
+          "latMax": 5.3,
+          "lonMin": -54.6,
+          "lonMax": -52.7
+        },
+        {
+          "namn": "Franska Guyana 2",
+          "latMin": 3.6,
+          "latMax": 5.3,
+          "lonMin": -54.7,
+          "lonMax": -52.05
+        },
+        {
+          "namn": "Franska Guyana 3",
+          "latMin": 2.9,
+          "latMax": 5.3,
+          "lonMin": -54.7,
+          "lonMax": -52.45
+        },
+        {
+          "namn": "Franska Guyana 4",
+          "latMin": 4.1,
+          "latMax": 5.3,
+          "lonMin": -54.7,
+          "lonMax": -51.65
+        },
+        {
+          "namn": "Franska Guyana 5",
+          "latMin": 3.3,
+          "latMax": 5.3,
+          "lonMin": -54.7,
+          "lonMax": -52.25
+        },
+        {
+          "namn": "Franska Guyana 6",
+          "latMin": 2.3,
+          "latMax": 5.3,
+          "lonMin": -54.5,
+          "lonMax": -53.9
+        },
+        {
+          "namn": "Franska Guyana 7",
+          "latMin": 3.9,
+          "latMax": 5.3,
+          "lonMin": -54.7,
+          "lonMax": -51.85
+        }
+      ]
     },
     {
       "isoCode": "TR",
@@ -1045,9 +1096,9 @@
         "NW",
         "NNW"
       ],
-      "latMin": 35.83,
-      "latMax": 35.96,
-      "lonMin": 14.22,
+      "latMin": 35.79,
+      "latMax": 36.09,
+      "lonMin": 14.17,
       "lonMax": 14.58,
       "dataSourceName": "TM-CAD",
       "dataSourceUrl": "https://www.transport.gov.mt/aviation/drones-4444",
@@ -1646,7 +1697,16 @@
           "iconColor": "00E676"
         }
       ],
-      "dronePilotCredentialName": "Autorización de piloto de RPAS"
+      "dronePilotCredentialName": "Autorización de piloto de RPAS",
+      "extraBboxes": [
+        {
+          "namn": "Los Algodones",
+          "latMin": 32.7,
+          "latMax": 32.72,
+          "lonMin": -114.9,
+          "lonMax": -114.71
+        }
+      ]
     },
     {
       "isoCode": "AR",
@@ -2642,7 +2702,16 @@
           "iconColor": "00E676"
         }
       ],
-      "dronePilotCredentialName": "Certificado de idoneidad"
+      "dronePilotCredentialName": "Certificado de idoneidad",
+      "excludeBboxes": [
+        {
+          "namn": "Bonaire",
+          "latMin": 11.95,
+          "latMax": 12.4,
+          "lonMin": -68.5,
+          "lonMax": -68.1
+        }
+      ]
     },
     {
       "isoCode": "PE",
@@ -4348,7 +4417,7 @@
         "NNO"
       ],
       "latMin": 17.5,
-      "latMax": 19.9,
+      "latMax": 19.95,
       "lonMin": -72.0,
       "lonMax": -68.3,
       "dataSourceName": "IDAC + RAD-107 + RAD-48",
@@ -5667,7 +5736,7 @@
       ],
       "latMin": 34.5,
       "latMax": 35.7,
-      "lonMin": 32.3,
+      "lonMin": 32.26,
       "lonMax": 34.6,
       "dataSourceName": "DCAD",
       "dataSourceUrl": "https://drones.gov.cy",
@@ -8184,7 +8253,58 @@
           "Krátkodobé obmedzenia — skontrolujte NOTAM v aplikácii"
         ],
         "source": "Dopravný úrad SR / NSAT, aktualizované týždenne"
-      }
+      },
+      "excludeBboxes": [
+        {
+          "namn": "Ungern (söder)",
+          "latMin": 47.6,
+          "latMax": 47.7,
+          "lonMin": 16.7,
+          "lonMax": 22.7
+        },
+        {
+          "namn": "Ungern (Győr)",
+          "latMin": 47.6,
+          "latMax": 47.95,
+          "lonMin": 16.7,
+          "lonMax": 17.3
+        },
+        {
+          "namn": "Ungern (Budapest)",
+          "latMin": 47.6,
+          "latMax": 48.0,
+          "lonMin": 18.9,
+          "lonMax": 22.7
+        },
+        {
+          "namn": "Ungern (Eger)",
+          "latMin": 47.6,
+          "latMax": 48.05,
+          "lonMin": 19.45,
+          "lonMax": 22.7
+        },
+        {
+          "namn": "Ungern (Nyíregyháza)",
+          "latMin": 47.6,
+          "latMax": 48.25,
+          "lonMin": 20.4,
+          "lonMax": 22.7
+        },
+        {
+          "namn": "Ungern (Miskolc)",
+          "latMin": 47.6,
+          "latMax": 48.39,
+          "lonMin": 20.45,
+          "lonMax": 21.55
+        },
+        {
+          "namn": "Hollóháza",
+          "latMin": 48.4,
+          "latMax": 48.545,
+          "lonMin": 21.41,
+          "lonMax": 21.435
+        }
+      ]
     },
     {
       "isoCode": "NL",
@@ -8544,7 +8664,51 @@
           "iconColor": "00E676"
         }
       ],
-      "dronePilotCredentialName": "Vliegbewijs A1/A3"
+      "dronePilotCredentialName": "Vliegbewijs A1/A3",
+      "extraBboxes": [
+        {
+          "namn": "Waddenzee och Nordsjön",
+          "latMin": 53.5,
+          "latMax": 54.3,
+          "lonMin": 2.7,
+          "lonMax": 6.6
+        },
+        {
+          "namn": "Nordsjön (Doggersbank)",
+          "latMin": 54.3,
+          "latMax": 55.7,
+          "lonMin": 2.7,
+          "lonMax": 5.0
+        },
+        {
+          "namn": "Nordsjön (väst)",
+          "latMin": 52.0,
+          "latMax": 53.5,
+          "lonMin": 2.9,
+          "lonMax": 3.4
+        },
+        {
+          "namn": "Zeeland (havet)",
+          "latMin": 51.38,
+          "latMax": 52.0,
+          "lonMin": 3.1,
+          "lonMax": 3.4
+        },
+        {
+          "namn": "Zwin",
+          "latMin": 51.34,
+          "latMax": 51.38,
+          "lonMin": 3.363,
+          "lonMax": 3.4
+        },
+        {
+          "namn": "Eems",
+          "latMin": 53.5,
+          "latMax": 53.6,
+          "lonMin": 6.6,
+          "lonMax": 6.95
+        }
+      ]
     },
     {
       "isoCode": "LT",
@@ -8904,7 +9068,7 @@
         "ZZR"
       ],
       "latMin": 55.7,
-      "latMax": 57.8,
+      "latMax": 58.09,
       "lonMin": 20.5,
       "lonMax": 28.2,
       "dataSourceName": "CAA Latvia",
@@ -9188,7 +9352,30 @@
           "iconColor": "00E676"
         }
       ],
-      "dronePilotCredentialName": "Tālvadības pilota apliecinājums"
+      "dronePilotCredentialName": "Tālvadības pilota apliecinājums",
+      "excludeBboxes": [
+        {
+          "namn": "Pskov (norr om 57,8)",
+          "latMin": 57.8,
+          "latMax": 58.09,
+          "lonMin": 27.85,
+          "lonMax": 28.2
+        },
+        {
+          "namn": "Pskov",
+          "latMin": 57.4,
+          "latMax": 57.75,
+          "lonMin": 27.7,
+          "lonMax": 28.3
+        },
+        {
+          "namn": "Pskov (norr)",
+          "latMin": 57.4,
+          "latMax": 57.8,
+          "lonMin": 27.85,
+          "lonMax": 28.3
+        }
+      ]
     },
     {
       "isoCode": "HU",
@@ -9228,7 +9415,7 @@
         "NNW"
       ],
       "latMin": 45.85,
-      "latMax": 48.39,
+      "latMax": 48.59,
       "lonMin": 16.27,
       "lonMax": 22.68,
       "dataSourceName": "HungaroControl",
@@ -10482,7 +10669,37 @@
           "iconColor": "00E676"
         }
       ],
-      "dronePilotCredentialName": "Pilot Competency Cert"
+      "dronePilotCredentialName": "Pilot Competency Cert",
+      "extraBboxes": [
+        {
+          "namn": "Wicklow Head",
+          "latMin": 52.9,
+          "latMax": 53.0,
+          "lonMin": -6.0,
+          "lonMax": -5.97
+        },
+        {
+          "namn": "Söder om Cork och Kerry",
+          "latMin": 51.25,
+          "latMax": 51.4,
+          "lonMin": -11.0,
+          "lonMax": -8.4
+        },
+        {
+          "namn": "Väster om Kerry",
+          "latMin": 51.35,
+          "latMax": 52.25,
+          "lonMin": -11.0,
+          "lonMax": -10.5
+        },
+        {
+          "namn": "Irländska sjön",
+          "latMin": 52.9,
+          "latMax": 53.85,
+          "lonMin": -6.0,
+          "lonMax": -5.8
+        }
+      ]
     },
     {
       "isoCode": "PT",
@@ -10835,7 +11052,16 @@
           "Restrições temporárias de última hora — verifique os NOTAM na app"
         ],
         "source": "ANAC / dnt.anac.pt (ED-269), atualizado semanalmente"
-      }
+      },
+      "excludeBboxes": [
+        {
+          "namn": "Marocko",
+          "latMin": 29.8,
+          "latMax": 35.6,
+          "lonMin": -14.0,
+          "lonMax": -6.0
+        }
+      ]
     },
     {
       "isoCode": "BG",
@@ -11836,7 +12062,46 @@
         ],
         "notShown": [],
         "source": "EANS / utm.eans.ee, uuendatakse iganädalaselt"
-      }
+      },
+      "extraBboxes": [
+        {
+          "namn": "Finska viken",
+          "latMin": 59.9,
+          "latMax": 59.94,
+          "lonMin": 26.0,
+          "lonMax": 26.75
+        }
+      ],
+      "excludeBboxes": [
+        {
+          "namn": "Pskov (söder)",
+          "latMin": 57.4,
+          "latMax": 57.75,
+          "lonMin": 27.7,
+          "lonMax": 28.4
+        },
+        {
+          "namn": "Pskov (mitt)",
+          "latMin": 57.4,
+          "latMax": 59.1,
+          "lonMin": 27.85,
+          "lonMax": 28.4
+        },
+        {
+          "namn": "Pskov (öster om Peipus)",
+          "latMin": 58.2,
+          "latMax": 58.85,
+          "lonMin": 27.6,
+          "lonMax": 28.4
+        },
+        {
+          "namn": "Ryssland öster om Narva",
+          "latMin": 57.4,
+          "latMax": 59.45,
+          "lonMin": 28.25,
+          "lonMax": 28.4
+        }
+      ]
     },
     {
       "isoCode": "AT",
@@ -12573,7 +12838,65 @@
           "TSA/TRA — Midlertidigt segregerede militære områder (tjek NOTAM)"
         ],
         "source": "Trafikstyrelsen DroneZoner 2025 + NaturOmraader § 14 (officielt, dagligt opdateret)"
-      }
+      },
+      "extraBboxes": [
+        {
+          "namn": "Gedser",
+          "latMin": 54.55,
+          "latMax": 54.6,
+          "lonMin": 11.85,
+          "lonMax": 12.05
+        },
+        {
+          "namn": "Blåvandshuk",
+          "latMin": 55.5,
+          "latMax": 55.62,
+          "lonMin": 8.05,
+          "lonMax": 8.1
+        },
+        {
+          "namn": "Nordsjön",
+          "latMin": 54.9,
+          "latMax": 57.5,
+          "lonMin": 3.9,
+          "lonMax": 8.1
+        },
+        {
+          "namn": "Skagerrak",
+          "latMin": 57.8,
+          "latMax": 58.0,
+          "lonMin": 8.2,
+          "lonMax": 11.2
+        },
+        {
+          "namn": "Skagerrak (öst)",
+          "latMin": 57.8,
+          "latMax": 58.5,
+          "lonMin": 10.0,
+          "lonMax": 10.95
+        },
+        {
+          "namn": "Öster om Bornholm",
+          "latMin": 54.9,
+          "latMax": 55.55,
+          "lonMin": 15.2,
+          "lonMax": 15.9
+        },
+        {
+          "namn": "Femern Bælt",
+          "latMin": 54.55,
+          "latMax": 54.6,
+          "lonMin": 11.2,
+          "lonMax": 12.05
+        },
+        {
+          "namn": "Skagerrak (väst)",
+          "latMin": 57.5,
+          "latMax": 57.95,
+          "lonMin": 6.7,
+          "lonMax": 8.2
+        }
+      ]
     },
     {
       "isoCode": "HR",
@@ -13220,7 +13543,7 @@
           "url": "https://pappilappi.com/airspace/ro-zones.geojson?cb=20260827a",
           "ttlMinutes": 1440,
           "label": "ro-zones",
-          "sourceLabel": "ROMATSA — zone restricționate UAV",
+          "sourceLabel": "ROMATSA",
           "authority": "ROMATSA",
           "bundled": "assets/airspace/ro-zones.geojson",
           "viewportCull": true,
@@ -13238,7 +13561,51 @@
           "Restricții temporare de ultimă oră — verificați NOTAM în aplicație"
         ],
         "source": "ROMATSA / flightplan.romatsa.ro, actualizat săptămânal"
-      }
+      },
+      "excludeBboxes": [
+        {
+          "namn": "Serbien (öst)",
+          "latMin": 44.12,
+          "latMax": 44.29,
+          "lonMin": 20.1,
+          "lonMax": 22.36
+        },
+        {
+          "namn": "Serbien (Đerdap)",
+          "latMin": 44.12,
+          "latMax": 44.45,
+          "lonMin": 20.1,
+          "lonMax": 22.09
+        },
+        {
+          "namn": "Serbien (mitt)",
+          "latMin": 44.12,
+          "latMax": 44.6,
+          "lonMin": 20.1,
+          "lonMax": 21.95
+        },
+        {
+          "namn": "Serbien (Belgrad och Vršac)",
+          "latMin": 44.12,
+          "latMax": 45.15,
+          "lonMin": 20.1,
+          "lonMax": 21.3
+        },
+        {
+          "namn": "Serbien (Banatet)",
+          "latMin": 44.12,
+          "latMax": 45.8,
+          "lonMin": 20.1,
+          "lonMax": 20.6
+        },
+        {
+          "namn": "Vršac",
+          "latMin": 45.05,
+          "latMax": 45.14,
+          "lonMin": 21.25,
+          "lonMax": 21.33
+        }
+      ]
     },
     {
       "isoCode": "PL",
@@ -13560,7 +13927,16 @@
           "iconColor": "00E676"
         }
       ],
-      "dronePilotCredentialName": "Kwalifikacje pilota drona"
+      "dronePilotCredentialName": "Kwalifikacje pilota drona",
+      "extraBboxes": [
+        {
+          "namn": "Zosin",
+          "latMin": 50.82,
+          "latMax": 50.89,
+          "lonMin": 24.1,
+          "lonMax": 24.15
+        }
+      ]
     },
     {
       "isoCode": "DE",
@@ -14176,6 +14552,50 @@
           "zoneKeyDefault": "DE_INDUSTRY",
           "viewportCullMaxDeg": 0.3
         }
+      ],
+      "extraBboxes": [
+        {
+          "namn": "Selfkant",
+          "latMin": 51.0,
+          "latMax": 51.1,
+          "lonMin": 5.86,
+          "lonMax": 5.9
+        },
+        {
+          "namn": "Nordsjön (väst)",
+          "latMin": 54.2,
+          "latMax": 55.4,
+          "lonMin": 5.7,
+          "lonMax": 5.9
+        },
+        {
+          "namn": "Nordsjön (norr)",
+          "latMin": 55.1,
+          "latMax": 55.4,
+          "lonMin": 5.7,
+          "lonMax": 8.0
+        },
+        {
+          "namn": "Haldenwanger Eck",
+          "latMin": 47.27,
+          "latMax": 47.3,
+          "lonMin": 10.14,
+          "lonMax": 10.24
+        },
+        {
+          "namn": "Doggerbank",
+          "latMin": 55.1,
+          "latMax": 55.85,
+          "lonMin": 3.3,
+          "lonMax": 5.7
+        },
+        {
+          "namn": "Allgäu",
+          "latMin": 47.285,
+          "latMax": 47.3,
+          "lonMin": 10.24,
+          "lonMax": 10.32
+        }
       ]
     },
     {
@@ -14525,6 +14945,94 @@
           "zoneKeyDefault": "PARQUE_NACIONAL_ES",
           "authority": "OAPN — Organismo Autónomo Parques Nacionales",
           "defaultDescription": "Vuelo de drones prohibido en los 16 parques nacionales según la Ley 30/2014 (art. 7.3.e: sobrevuelo a menos de 3 000 m sobre el terreno solo con autorización expresa; el RD 493/2021 fija límites propios, más bajos, para determinados parques — en todos los casos muy por encima del techo de la categoría abierta). Las zonas periféricas de protección (ZPP) están fuera del parque: consulte al organismo gestor y la normativa autonómica."
+        }
+      ],
+      "extraBboxes": [
+        {
+          "namn": "Islas Canarias",
+          "latMin": 27.6,
+          "latMax": 29.5,
+          "lonMin": -18.3,
+          "lonMax": -13.32
+        },
+        {
+          "namn": "Ceuta",
+          "latMin": 35.882,
+          "latMax": 35.917,
+          "lonMin": -5.371,
+          "lonMax": -5.279
+        },
+        {
+          "namn": "Ceuta (sydväst)",
+          "latMin": 35.877,
+          "latMax": 35.882,
+          "lonMin": -5.359,
+          "lonMax": -5.326
+        },
+        {
+          "namn": "Ceuta (väst)",
+          "latMin": 35.896,
+          "latMax": 35.916,
+          "lonMin": -5.376,
+          "lonMax": -5.371
+        },
+        {
+          "namn": "Melilla",
+          "latMin": 35.277,
+          "latMax": 35.315,
+          "lonMin": -2.96,
+          "lonMax": -2.926
+        },
+        {
+          "namn": "Melilla (norr och söder)",
+          "latMin": 35.27,
+          "latMax": 35.319,
+          "lonMin": -2.952,
+          "lonMax": -2.935
+        },
+        {
+          "namn": "Melilla (väst)",
+          "latMin": 35.28,
+          "latMax": 35.307,
+          "lonMin": -2.964,
+          "lonMax": -2.925
+        },
+        {
+          "namn": "Costa da Morte",
+          "latMin": 42.2,
+          "latMax": 43.4,
+          "lonMin": -9.35,
+          "lonMax": -9.0
+        },
+        {
+          "namn": "Menorca (östspetsen)",
+          "latMin": 39.8,
+          "latMax": 40.0,
+          "lonMin": 4.29,
+          "lonMax": 4.34
+        }
+      ],
+      "excludeBboxes": [
+        {
+          "namn": "Gibraltar",
+          "latMin": 36.105,
+          "latMax": 36.1525,
+          "lonMin": -5.37,
+          "lonMax": -5.335
+        },
+        {
+          "namn": "Gibraltar (flygplatsen)",
+          "latMin": 36.15,
+          "latMax": 36.1545,
+          "lonMin": -5.37,
+          "lonMax": -5.3445
+        },
+        {
+          "namn": "Algeria",
+          "latMin": 35.9,
+          "latMax": 37.4,
+          "lonMin": -0.5,
+          "lonMax": 4.5
         }
       ]
     },
@@ -14943,7 +15451,7 @@
       ],
       "latMin": 41.0,
       "latMax": 51.5,
-      "lonMin": -5.0,
+      "lonMin": -5.5,
       "lonMax": 10.0,
       "dataSourceName": "DGAC / IGN Géoplateforme · Etalab 2.0",
       "dataSourceUrl": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/DGAC_RESTRICTIONS-UAS",
@@ -15222,7 +15730,51 @@
           "iconColor": "00E676"
         }
       ],
-      "dronePilotCredentialName": "Attestation A1/A3"
+      "dronePilotCredentialName": "Attestation A1/A3",
+      "excludeBboxes": [
+        {
+          "namn": "Nordvästra Spanien",
+          "latMin": 41.0,
+          "latMax": 47.0,
+          "lonMin": -5.5,
+          "lonMax": -5.0
+        },
+        {
+          "namn": "Cornwall",
+          "latMin": 49.5,
+          "latMax": 51.5,
+          "lonMin": -5.5,
+          "lonMax": -5.0
+        },
+        {
+          "namn": "Jersey",
+          "latMin": 49.15,
+          "latMax": 49.27,
+          "lonMin": -2.27,
+          "lonMax": -2.0
+        },
+        {
+          "namn": "Guernsey",
+          "latMin": 49.41,
+          "latMax": 49.515,
+          "lonMin": -2.69,
+          "lonMax": -2.49
+        },
+        {
+          "namn": "Herm och Sark",
+          "latMin": 49.39,
+          "latMax": 49.5,
+          "lonMin": -2.49,
+          "lonMax": -2.32
+        },
+        {
+          "namn": "Alderney",
+          "latMin": 49.69,
+          "latMax": 49.74,
+          "lonMin": -2.24,
+          "lonMax": -2.15
+        }
+      ]
     },
     {
       "isoCode": "IT",
@@ -15925,7 +16477,65 @@
           "iconColor": "00E676"
         }
       ],
-      "dronePilotCredentialName": "Kauko-ohjaajan todistus"
+      "dronePilotCredentialName": "Kauko-ohjaajan todistus",
+      "excludeBboxes": [
+        {
+          "namn": "Viborg och Karelska näset",
+          "latMin": 58.84,
+          "latMax": 60.9,
+          "lonMin": 28.6,
+          "lonMax": 31.59
+        },
+        {
+          "namn": "Karelska näset (norr)",
+          "latMin": 58.84,
+          "latMax": 61.3,
+          "lonMin": 29.4,
+          "lonMax": 31.59
+        },
+        {
+          "namn": "Ladoga-Karelen",
+          "latMin": 58.84,
+          "latMax": 61.9,
+          "lonMin": 30.3,
+          "lonMax": 31.59
+        },
+        {
+          "namn": "Ryska Karelen (Kostomuksja)",
+          "latMin": 63.5,
+          "latMax": 64.4,
+          "lonMin": 30.7,
+          "lonMax": 31.59
+        },
+        {
+          "namn": "Ryska Karelen (norr)",
+          "latMin": 64.4,
+          "latMax": 69.3,
+          "lonMin": 30.3,
+          "lonMax": 31.59
+        },
+        {
+          "namn": "Kovdor",
+          "latMin": 66.3,
+          "latMax": 67.4,
+          "lonMin": 29.8,
+          "lonMax": 31.59
+        },
+        {
+          "namn": "Murmansk (väst)",
+          "latMin": 68.2,
+          "latMax": 68.9,
+          "lonMin": 29.0,
+          "lonMax": 31.59
+        },
+        {
+          "namn": "Murmansk (nordväst)",
+          "latMin": 68.2,
+          "latMax": 69.3,
+          "lonMin": 29.8,
+          "lonMax": 31.59
+        }
+      ]
     },
     {
       "isoCode": "GR",
@@ -16596,9 +17206,9 @@
         "NNW"
       ],
       "latMin": 4.6,
-      "latMax": 21.1,
+      "latMax": 21.14,
       "lonMin": 116.9,
-      "lonMax": 126.6,
+      "lonMax": 126.63,
       "dataSourceName": "CAAP",
       "dataSourceUrl": "https://www.caap.gov.ph/rpas-regulations/",
       "airspaceMapUrl": "",
@@ -17242,7 +17852,23 @@
           "iconColor": "00E676"
         }
       ],
-      "dronePilotCredentialName": "Drönarkort"
+      "dronePilotCredentialName": "Drönarkort",
+      "extraBboxes": [
+        {
+          "namn": "Kosterhavet",
+          "latMin": 58.65,
+          "latMax": 59.02,
+          "lonMin": 10.75,
+          "lonMax": 10.9
+        },
+        {
+          "namn": "Falsterbo (havet)",
+          "latMin": 55.25,
+          "latMax": 55.3,
+          "lonMin": 12.6,
+          "lonMax": 13.1
+        }
+      ]
     },
     {
       "isoCode": "ZA",
@@ -17281,7 +17907,7 @@
         "NW",
         "NNW"
       ],
-      "latMin": -34.8,
+      "latMin": -34.84,
       "latMax": -22.1,
       "lonMin": 16.5,
       "lonMax": 32.9,
@@ -17927,6 +18553,192 @@
           "label": "no-nsm-sensor",
           "sourceLabel": "NSM-forbudsområder (Nasjonal sikkerhetsmyndighet)",
           "authority": "Nasjonal sikkerhetsmyndighet (NSM)"
+        }
+      ],
+      "extraBboxes": [
+        {
+          "namn": "Svalbard",
+          "latMin": 76.0,
+          "latMax": 81.1,
+          "lonMin": 9.0,
+          "lonMax": 35.0
+        },
+        {
+          "namn": "Marstein",
+          "latMin": 59.6,
+          "latMax": 60.2,
+          "lonMin": 4.0,
+          "lonMax": 4.5
+        },
+        {
+          "namn": "Utvær",
+          "latMin": 61.0,
+          "latMax": 61.1,
+          "lonMin": 4.45,
+          "lonMax": 4.5
+        },
+        {
+          "namn": "Lista (havet)",
+          "latMin": 57.2,
+          "latMax": 57.9,
+          "lonMin": 5.9,
+          "lonMax": 7.3
+        },
+        {
+          "namn": "Skagerrak",
+          "latMin": 57.8,
+          "latMax": 57.9,
+          "lonMin": 8.6,
+          "lonMax": 9.5
+        },
+        {
+          "namn": "Vardø (öst)",
+          "latMin": 70.1,
+          "latMax": 70.6,
+          "lonMin": 31.2,
+          "lonMax": 31.5
+        },
+        {
+          "namn": "Nordkapp (havet)",
+          "latMin": 71.2,
+          "latMax": 71.45,
+          "lonMin": 25.2,
+          "lonMax": 28.2
+        },
+        {
+          "namn": "Bjørnøya",
+          "latMin": 74.1,
+          "latMax": 74.75,
+          "lonMin": 17.9,
+          "lonMax": 20.1
+        },
+        {
+          "namn": "Jan Mayen",
+          "latMin": 70.6,
+          "latMax": 71.4,
+          "lonMin": -9.7,
+          "lonMax": -7.3
+        },
+        {
+          "namn": "Solund (havet)",
+          "latMin": 60.95,
+          "latMax": 61.3,
+          "lonMin": 3.8,
+          "lonMax": 4.5
+        },
+        {
+          "namn": "Karmøy till Jæren (havet)",
+          "latMin": 58.6,
+          "latMax": 59.1,
+          "lonMin": 4.2,
+          "lonMax": 4.5
+        },
+        {
+          "namn": "Skagerrak (väst)",
+          "latMin": 57.65,
+          "latMax": 57.9,
+          "lonMin": 7.3,
+          "lonMax": 8.6
+        },
+        {
+          "namn": "Ingøy (havet)",
+          "latMin": 71.2,
+          "latMax": 71.45,
+          "lonMin": 23.5,
+          "lonMax": 25.2
+        }
+      ],
+      "excludeBboxes": [
+        {
+          "namn": "Estland",
+          "latMin": 57.9,
+          "latMax": 59.95,
+          "lonMin": 25.8,
+          "lonMax": 27.35
+        },
+        {
+          "namn": "Finland (söder)",
+          "latMin": 60.15,
+          "latMax": 68.9,
+          "lonMin": 25.8,
+          "lonMax": 27.6
+        },
+        {
+          "namn": "Finland (mitt)",
+          "latMin": 61.3,
+          "latMax": 67.6,
+          "lonMin": 25.8,
+          "lonMax": 28.75
+        },
+        {
+          "namn": "Pskov (öster om Peipus)",
+          "latMin": 58.2,
+          "latMax": 58.84,
+          "lonMin": 27.6,
+          "lonMax": 31.2
+        },
+        {
+          "namn": "Pskov",
+          "latMin": 57.9,
+          "latMax": 58.84,
+          "lonMin": 27.85,
+          "lonMax": 31.2
+        },
+        {
+          "namn": "Viborg och Karelska näset",
+          "latMin": 58.84,
+          "latMax": 60.9,
+          "lonMin": 28.6,
+          "lonMax": 31.2
+        },
+        {
+          "namn": "Karelska näset (norr)",
+          "latMin": 58.84,
+          "latMax": 61.3,
+          "lonMin": 29.4,
+          "lonMax": 31.2
+        },
+        {
+          "namn": "Ladoga-Karelen",
+          "latMin": 58.84,
+          "latMax": 61.9,
+          "lonMin": 30.3,
+          "lonMax": 31.2
+        },
+        {
+          "namn": "Ryska Karelen (Kostomuksja)",
+          "latMin": 63.5,
+          "latMax": 64.4,
+          "lonMin": 30.7,
+          "lonMax": 31.2
+        },
+        {
+          "namn": "Ryska Karelen (norr)",
+          "latMin": 64.4,
+          "latMax": 69.3,
+          "lonMin": 30.3,
+          "lonMax": 31.2
+        },
+        {
+          "namn": "Kovdor",
+          "latMin": 66.3,
+          "latMax": 67.4,
+          "lonMin": 29.8,
+          "lonMax": 31.2
+        },
+        {
+          "namn": "Murmansk (väst)",
+          "latMin": 68.2,
+          "latMax": 68.9,
+          "lonMin": 29.0,
+          "lonMax": 31.2
+        },
+        {
+          "namn": "Murmansk (nordväst)",
+          "latMin": 68.2,
+          "latMax": 69.3,
+          "lonMin": 29.8,
+          "lonMax": 31.2
         }
       ]
     },
@@ -19022,7 +19834,207 @@
           "iconColor": "00E676"
         }
       ],
-      "dronePilotCredentialName": "Part 107"
+      "dronePilotCredentialName": "Part 107",
+      "extraBboxes": [
+        {
+          "namn": "U.S. Virgin Islands",
+          "latMin": 17.625,
+          "latMax": 18.365,
+          "lonMin": -65.15,
+          "lonMax": -64.67
+        },
+        {
+          "namn": "St. Croix (öster)",
+          "latMin": 17.66,
+          "latMax": 17.84,
+          "lonMin": -64.67,
+          "lonMax": -64.515
+        },
+        {
+          "namn": "St. Thomas (norr)",
+          "latMin": 18.365,
+          "latMax": 18.455,
+          "lonMin": -65.12,
+          "lonMax": -64.89
+        },
+        {
+          "namn": "St. John (norr)",
+          "latMin": 18.365,
+          "latMax": 18.39,
+          "lonMin": -64.89,
+          "lonMax": -64.78
+        },
+        {
+          "namn": "Aleuterna (väst)",
+          "latMin": 51.1,
+          "latMax": 53.1,
+          "lonMin": 172.3,
+          "lonMax": 180.0
+        },
+        {
+          "namn": "Marianerna (havet)",
+          "latMin": 10.4,
+          "latMax": 24.0,
+          "lonMin": 142.2,
+          "lonMax": 148.8
+        },
+        {
+          "namn": "Norra ishavet",
+          "latMin": 71.5,
+          "latMax": 82.1,
+          "lonMin": -152.4,
+          "lonMax": -147.3
+        },
+        {
+          "namn": "Papahanaumokuakea (väst)",
+          "latMin": 25.0,
+          "latMax": 31.9,
+          "lonMin": 176.9,
+          "lonMax": 180.0
+        },
+        {
+          "namn": "Papahanaumokuakea (datumlinjen)",
+          "latMin": 25.0,
+          "latMax": 31.9,
+          "lonMin": -180.0,
+          "lonMax": -179.5
+        },
+        {
+          "namn": "Rose Atoll",
+          "latMin": -15.5,
+          "latMax": -13.6,
+          "lonMin": -169.1,
+          "lonMax": -167.2
+        },
+        {
+          "namn": "Puerto Rico (havet söderut)",
+          "latMin": 16.4,
+          "latMax": 17.0,
+          "lonMin": -68.0,
+          "lonMax": -66.5
+        },
+        {
+          "namn": "Floridasundet",
+          "latMin": 24.0,
+          "latMax": 24.75,
+          "lonMin": -79.5,
+          "lonMax": -79.36
+        },
+        {
+          "namn": "St. Croix (havet)",
+          "latMin": 17.5,
+          "latMax": 17.9,
+          "lonMin": -65.0,
+          "lonMax": -64.5
+        },
+        {
+          "namn": "St. Thomas (havet)",
+          "latMin": 18.365,
+          "latMax": 18.51,
+          "lonMin": -65.15,
+          "lonMax": -64.88
+        },
+        {
+          "namn": "Line Islands (reservatet)",
+          "latMin": -3.75,
+          "latMax": 1.45,
+          "lonMin": -163.4,
+          "lonMax": -157.4
+        },
+        {
+          "namn": "Line Islands (väster om Kiritimati)",
+          "latMin": 1.45,
+          "latMax": 2.1,
+          "lonMin": -163.4,
+          "lonMax": -157.8
+        },
+        {
+          "namn": "Palmyra (reservatet)",
+          "latMin": 5.0,
+          "latMax": 7.3,
+          "lonMin": -163.2,
+          "lonMax": -161.2
+        },
+        {
+          "namn": "Baker och Howland (reservatet)",
+          "latMin": -0.7,
+          "latMax": 1.7,
+          "lonMin": -177.5,
+          "lonMax": -175.6
+        },
+        {
+          "namn": "Johnston (reservatet)",
+          "latMin": 13.3,
+          "latMax": 17.0,
+          "lonMin": -173.1,
+          "lonMax": -165.9
+        },
+        {
+          "namn": "Wake (hela reservatet)",
+          "latMin": 16.0,
+          "latMax": 22.7,
+          "lonMin": 163.0,
+          "lonMax": 170.2
+        }
+      ],
+      "excludeBboxes": [
+        {
+          "namn": "Cuba",
+          "latMin": 19.7,
+          "latMax": 23.5,
+          "lonMin": -85.1,
+          "lonMax": -74.0
+        },
+        {
+          "namn": "The Bahamas",
+          "latMin": 20.8,
+          "latMax": 27.0,
+          "lonMin": -79.5,
+          "lonMax": -72.6
+        },
+        {
+          "namn": "Haiti",
+          "latMin": 17.4,
+          "latMax": 20.2,
+          "lonMin": -74.6,
+          "lonMax": -72.0
+        },
+        {
+          "namn": "Dominikanska republiken",
+          "latMin": 17.4,
+          "latMax": 20.2,
+          "lonMin": -71.6,
+          "lonMax": -68.2
+        },
+        {
+          "namn": "Jamaica",
+          "latMin": 17.6,
+          "latMax": 18.6,
+          "lonMin": -78.5,
+          "lonMax": -76.1
+        },
+        {
+          "namn": "Cayman Islands",
+          "latMin": 19.2,
+          "latMax": 19.8,
+          "lonMin": -81.5,
+          "lonMax": -79.7
+        },
+        {
+          "namn": "Turks and Caicos Islands",
+          "latMin": 20.9,
+          "latMax": 22.2,
+          "lonMin": -72.7,
+          "lonMax": -70.8
+        },
+        {
+          "namn": "Chukotka",
+          "latMin": 64.0,
+          "latMax": 71.6,
+          "lonMin": -179.6,
+          "lonMax": -169.0
+        }
+      ]
     },
     {
       "isoCode": "CA",

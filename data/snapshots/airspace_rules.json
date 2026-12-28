@@ -22,9 +22,9 @@
       "verified": "2026-08-01"
     },
     "AT:RSTA": {
-      "rule": "Flugbeschränkungsgebiet (RSTA). Ein Flug ist nur mit Bewilligung oder Zustimmung der zuständigen Stelle erlaubt. Welche das ist, steht in den Angaben der Zone: bei vielen Gebieten der Bundesminister für Landesverteidigung, bei anderen die Austro Control GmbH (z. B. Wien, LO R 15). In den Sicherheitszonen der Militärflugplätze ist die Zustimmung der Militärflugleitung nötig. Einige Gebiete sind nur zeitweise aktiv und werden per NOTAM aktiviert; dann ist der Flug verboten. Eine Dronespace-Flugplanaktivierung bestätigt eine solche Bewilligung NICHT.",
+      "rule": "Flugbeschränkungsgebiet (RSTA). Ein Flug ist nur mit Bewilligung oder Zustimmung der zuständigen Stelle erlaubt. Welche das ist, steht in den Angaben der Zone: bei vielen Gebieten der Bundesminister für Landesverteidigung, bei anderen die Austro Control GmbH (z. B. Wien, LO R 15). In den Sicherheitszonen der Militärflugplätze ist die Zustimmung der Militärflugleitung nötig. Einige Gebiete sind nur zeitweise aktiv und werden per NOTAM aktiviert; dann ist der Flug verboten. Die App zeigt solche Gebiete immer als verboten, weil sie die Aktivierung nicht sicher kennt. Ausnahme: Liegt die Untergrenze höher als 120 m (z. B. 4500 ft über dem Meer), zeichnet die App das Gebiet nur ein und zeigt oben weiterhin 120 m. Auf Bergen kann es trotzdem schon am Boden beginnen; es gilt die Untergrenze in den Angaben der Zone. Prüfe vor dem Flug die aktuellen NOTAM bei Austro Control (homebriefing.com). Findest du dort keines, heißt das nicht, dass das Gebiet frei ist: Frage im Zweifel die Stelle, die in den Angaben der Zone steht. Die NOTAM-Liste der App kann älter als einen Tag sein. Eine Dronespace-Flugplanaktivierung bestätigt eine solche Bewilligung NICHT.",
       "source": "Austro Control — UAS-Geozonen (dronespace.at)",
-      "verified": "2026-12-24"
+      "verified": "2026-12-25"
     },
     "AT:TMA": {
       "rule": "Militärischer Nahkontrollbezirk (MTMA) Langenlebarn bzw. Zeltweg — freigabepflichtig. Der Zonentext von Austro Control lautet: «Holen Sie eine Zustimmung der örtlich zuständigen Militärflugleitung ein» (Militärflugleitung Langenlebarn bzw. Militärflugleitung Zeltweg). Rechtsgrundlage laut Datensatz: Luftverkehrsregeln 2014 i.d.g.F., § 18b Abs. 6. Der Nahkontrollbezirk beginnt laut Datensatz erst mehrere hundert Meter über Grund — die genaue Unter- und Obergrenze steht in den Angaben der Zone.",
@@ -37,7 +37,7 @@
       "verified": "2026-09-02"
     },
     "CH:CTA_CH": {
-      "rule": "Kontrollbezirk (CTA) — kontrollierter Luftraum um Flugplätze. Gestützt auf LFG Art. 40 und VFSD Art. 2 Abs. 1 legt das BAZL die Luftraumstruktur und die Luftraumklassen fest. Das Volumen beginnt erst auf der für die Zone angegebenen Höhe, und diese Untergrenzen liegen weit über 120 m über Grund; Drohnenflüge der offenen Kategorie unter 120 m finden deshalb unterhalb des kontrollierten Luftraums statt und sind von der Zone in der Regel nicht betroffen. Wer in den Luftraum aufsteigen will, braucht eine Koordination mit skyguide. Prüfe das angegebene Höhenband der Zone, NOTAM und weitere Zonen am Ort.",
+      "rule": "Kontrollbezirk (CTA) — kontrollierter Luftraum um Flugplätze. Gestützt auf LFG Art. 40 und VFSD Art. 2 Abs. 1 legt das BAZL die Luftraumstruktur und die Luftraumklassen fest. Das Volumen beginnt erst auf der für die Zone angegebenen Höhe. Im Flachland liegt die Untergrenze meist weit über 120 m über Grund; in den Bergen kann das Gelände bis an sie heranreichen. Drohnenflüge der offenen Kategorie bis 120 m über Grund sind von der Zone in der Regel nicht betroffen. Wer in den Luftraum aufsteigen will, braucht eine Koordination mit skyguide. Prüfe das angegebene Höhenband der Zone, NOTAM und weitere Zonen am Ort.",
       "source": "BAZL — CTA Kontrollbezirke",
       "verified": "2026-08-08"
     },
@@ -87,7 +87,7 @@
       "verified": "2026-08-08"
     },
     "CH:TMA_CH": {
-      "rule": "Nahkontrollbezirk (TMA) — kontrollierter Luftraum um Flugplätze. Gestützt auf LFG Art. 40 und VFSD Art. 2 Abs. 1 legt das BAZL die Luftraumstruktur und die Luftraumklassen fest. Das Volumen beginnt erst auf der für die Zone angegebenen Höhe, und diese Untergrenzen liegen weit über 120 m über Grund; Drohnenflüge der offenen Kategorie unter 120 m finden deshalb unterhalb des kontrollierten Luftraums statt und sind von der Zone in der Regel nicht betroffen. Wer in den Luftraum aufsteigen will, braucht eine Koordination mit skyguide. Prüfe das angegebene Höhenband der Zone, NOTAM und weitere Zonen am Ort.",
+      "rule": "Nahkontrollbezirk (TMA) — kontrollierter Luftraum um Flugplätze. Gestützt auf LFG Art. 40 und VFSD Art. 2 Abs. 1 legt das BAZL die Luftraumstruktur und die Luftraumklassen fest. Das Volumen beginnt erst auf der für die Zone angegebenen Höhe. Im Flachland liegt die Untergrenze meist weit über 120 m über Grund; in den Bergen kann das Gelände bis an sie heranreichen. Drohnenflüge der offenen Kategorie bis 120 m über Grund sind von der Zone in der Regel nicht betroffen. Wer in den Luftraum aufsteigen will, braucht eine Koordination mit skyguide. Prüfe das angegebene Höhenband der Zone, NOTAM und weitere Zonen am Ort.",
       "source": "BAZL — TMA Nahkontrollbezirke",
       "verified": "2026-08-08"
     },
@@ -102,7 +102,7 @@
       "verified": "2026-08-08"
     },
     "CTA_CH": {
-      "rule": "Kontrollbezirk (CTA) — kontrollierter Luftraum um Flugplätze. Gestützt auf LFG Art. 40 und VFSD Art. 2 Abs. 1 legt das BAZL die Luftraumstruktur und die Luftraumklassen fest. Das Volumen beginnt erst auf der für die Zone angegebenen Höhe, und diese Untergrenzen liegen weit über 120 m über Grund; Drohnenflüge der offenen Kategorie unter 120 m finden deshalb unterhalb des kontrollierten Luftraums statt und sind von der Zone in der Regel nicht betroffen. Wer in den Luftraum aufsteigen will, braucht eine Koordination mit skyguide. Prüfe das angegebene Höhenband der Zone, NOTAM und weitere Zonen am Ort.",
+      "rule": "Kontrollbezirk (CTA) — kontrollierter Luftraum um Flugplätze. Gestützt auf LFG Art. 40 und VFSD Art. 2 Abs. 1 legt das BAZL die Luftraumstruktur und die Luftraumklassen fest. Das Volumen beginnt erst auf der für die Zone angegebenen Höhe. Im Flachland liegt die Untergrenze meist weit über 120 m über Grund; in den Bergen kann das Gelände bis an sie heranreichen. Drohnenflüge der offenen Kategorie bis 120 m über Grund sind von der Zone in der Regel nicht betroffen. Wer in den Luftraum aufsteigen will, braucht eine Koordination mit skyguide. Prüfe das angegebene Höhenband der Zone, NOTAM und weitere Zonen am Ort.",
       "source": "BAZL — CTA Kontrollbezirke",
       "verified": "2026-08-08"
     },
@@ -978,14 +978,14 @@
       "verified": "2026-09-03"
     },
     "RO:P": {
-      "rule": "Zonă interzisă (P) — perimetrul unei centrale nuclearoelectrice, publicat de ROMATSA de la sol până la 4000 FT QNH. Pentru RZ 4434 textul zonei spune «NO ACCESS Nuclear Energy Plant»; pentru RZ 4435 excepțiile sunt rezervate exclusiv aeronavelor de stat românești (SAR, evacuare medicală, poliție aeriană, măsurători radiologice, intervenții la alerte nucleare sau radiologice reale ori de exercițiu). Datele zonei nu indică nicio cale de autorizare pentru drone. Verifică datele proprii ale zonei și NOTAM înainte de zbor.",
-      "source": "ROMATSA — zone restricționate UAV (flightplan.romatsa.ro), câmpul contact al zonei",
-      "verified": "2026-09-05"
+      "rule": "Zonă interzisă (P) publicată de ROMATSA, pe harta zonelor UAV sau în AIP România. Zborul cu drona nu este permis. Limitele de înălțime și sursa sunt cele din datele zonei. Unde sunt publicate excepții, ele se referă numai la aeronave de stat; datele zonei nu indică nicio cale de autorizare pentru drone. Verifică datele zonei și NOTAM înainte de zbor.",
+      "source": "ROMATSA — zone restricționate UAV (flightplan.romatsa.ro) și AIP România ENR 5.1",
+      "verified": "2026-12-25"
     },
     "RO:RSTA": {
-      "rule": "Zonă UAV restricționată (RSTA) — parte din spațiul aerian administrat de ROMATSA, de ex. lângă aeroporturi (Henri Coandă ș.a.) sau alte obiective. Zborul necesită autorizare, de regulă GND–120 m AGL; datele de contact pentru autorizare variază pe zonă și sunt indicate în date.",
-      "source": "AACR / ROMATSA — flightplan.romatsa.ro",
-      "verified": "2026-08-01"
+      "rule": "Zonă restricționată (RSTA) publicată de ROMATSA, pe harta zonelor UAV sau în AIP România, de ex. lângă aeroporturi (Henri Coandă ș.a.) sau alte obiective. Zborul necesită autorizare. Limitele de înălțime și sursa sunt cele din datele zonei, la fel și datele de contact, dacă au fost publicate. Dacă textul zonei spune «when activated by NOTAM», autorizarea este necesară când un NOTAM activează zona. Aplicația arată zona mereu ca interzisă, pentru că nu poate ști sigur când este activă. Mesajele NOTAM care activează zona nu menționează numărul RZ: dacă nu găsești niciunul, nu înseamnă că zona este liberă. Întreabă contactul zonei înainte de zbor. Lista NOTAM din aplicație poate fi mai veche de o zi.",
+      "source": "AACR / ROMATSA — flightplan.romatsa.ro, AIP România",
+      "verified": "2026-12-25"
     },
     "ROD_FLYG_DK": {
       "rule": "Flyvesikringskritisk zone (rød zone) efter dronebekendtgørelsen — kontrolzone omkring lufthavn eller militær flyveplads, helikopterzone eller flyvesikringsanlæg. I disse zoner er droneflyvning som udgangspunkt ikke tilladt, medmindre du har fået tilladelse fra Trafikstyrelsen gennem ansøgning. Det er en skriftlig ansøgning hos myndigheden — ikke en klarering, du kan få af lufttrafiktjenesten (ATC) på stedet. Der gælder dog nogle undtagelser for fjernpiloter med A2 kompetencecertifikat — se Trafikstyrelsens vejledning til dronezoner.",
@@ -993,9 +993,9 @@
       "verified": "2026-08-08"
     },
     "RSTA": {
-      "rule": "Restriktionsområde (R-område) enligt landets AIP ENR 5.1. Flygning förbjuden utan särskilt tillstånd från ansvarig myndighet — kontrollera zonens villkor och giltighet.",
+      "rule": "Restriktionsområde (R-område) enligt landets AIP ENR 5.1. Flygning förbjuden utan särskilt tillstånd från ansvarig myndighet — kontrollera zonens villkor och giltighet. Står det i zonens text att tillstånd bara krävs när det tillkännages genom NOTAM eller AIP SUP, gäller förbudet när området är aktiverat. Appen visar ändå området som förbjudet hela tiden, eftersom den inte säkert kan veta när det är aktivt. Läs dagens NOTAM och gällande AIP SUP före flygning.",
       "source": "AIP ENR 5.1",
-      "verified": "2026-09-01"
+      "verified": "2026-12-25"
     },
     "RWY5K": {
       "rule": "5 km-skyddszon kring landningsbana. Lågflygningslättnaden gäller inte här — i CTR krävs klarering vid varje tillfälle då tjänsten är öppen, i TIZ dubbelriktad radioförbindelse med AFIS. Kontakta flygplatsen före flygning.",
@@ -1123,7 +1123,7 @@
       "verified": "2026-09-01"
     },
     "TMA_CH": {
-      "rule": "Nahkontrollbezirk (TMA) — kontrollierter Luftraum um Flugplätze. Gestützt auf LFG Art. 40 und VFSD Art. 2 Abs. 1 legt das BAZL die Luftraumstruktur und die Luftraumklassen fest. Das Volumen beginnt erst auf der für die Zone angegebenen Höhe, und diese Untergrenzen liegen weit über 120 m über Grund; Drohnenflüge der offenen Kategorie unter 120 m finden deshalb unterhalb des kontrollierten Luftraums statt und sind von der Zone in der Regel nicht betroffen. Wer in den Luftraum aufsteigen will, braucht eine Koordination mit skyguide. Prüfe das angegebene Höhenband der Zone, NOTAM und weitere Zonen am Ort.",
+      "rule": "Nahkontrollbezirk (TMA) — kontrollierter Luftraum um Flugplätze. Gestützt auf LFG Art. 40 und VFSD Art. 2 Abs. 1 legt das BAZL die Luftraumstruktur und die Luftraumklassen fest. Das Volumen beginnt erst auf der für die Zone angegebenen Höhe. Im Flachland liegt die Untergrenze meist weit über 120 m über Grund; in den Bergen kann das Gelände bis an sie heranreichen. Drohnenflüge der offenen Kategorie bis 120 m über Grund sind von der Zone in der Regel nicht betroffen. Wer in den Luftraum aufsteigen will, braucht eine Koordination mit skyguide. Prüfe das angegebene Höhenband der Zone, NOTAM und weitere Zonen am Ort.",
       "source": "BAZL — TMA Nahkontrollbezirke",
       "verified": "2026-08-08"
     },
@@ -1194,7 +1194,7 @@
     },
     "ES:TMA": {
       "rule": "Área de control terminal (TMA) o área de control (CTA) cuyo límite inferior está por encima de 120 m sobre el suelo (por ejemplo 213 m o 305 m): en el suelo no limita el vuelo de drones en categoría abierta. Por encima de su límite inferior rigen las reglas del espacio aéreo controlado (Real Decreto 517/2024, artículo 42): operación prohibida salvo coordinación con el proveedor ATS conforme al artículo 43. Las TMA/CTA con límite inferior de 60 m se muestran como zona de control (CTR). Los límites verticales exactos figuran en los datos de la zona.",
-      "source": "Real Decreto 517/2024, artículos 42 y 43 (BOE-A-2024-11377) · ENAIRE INSIGNIA (TMA/CTA con límite inferior > 120 m; las cinco con 60 m se muestran como CTR — mätt 2026-09-02)",
+      "source": "Real Decreto 517/2024, artículos 42 y 43 (BOE-A-2024-11377) · ENAIRE INSIGNIA (TMA/CTA con límite inferior > 120 m; las cinco con 60 m se muestran como CTR)",
       "verified": "2026-09-02"
     },
     "SI:SI_NP": {
